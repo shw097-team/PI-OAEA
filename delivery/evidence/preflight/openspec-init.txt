@@ -1,0 +1,17 @@
+command=openspec init --tools none --no-copilot-cloud --no-animation <W>/PI-OAEA
+exit=0
+--copilot-cloud/--no-copilot-cloud was ignored because the github-copilot tool was not selected.
+- Creating OpenSpec structure...
+▌ OpenSpec structure created
+
+OpenSpec Setup Complete
+
+Config: openspec/config.yaml (schema: spec-driven)
+
+Getting started:
+  Start your first change: /openspec-propose "your idea"
+
+Learn more: https://github.com/Fission-AI/OpenSpec
+Feedback:   https://github.com/Fission-AI/OpenSpec/issues
+
+

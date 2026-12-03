@@ -1,0 +1,16 @@
+{
+  "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+  "arguments": [
+    "--no-daemon",
+    "plugin",
+    "marketplace",
+    "list",
+    "--json"
+  ],
+  "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile",
+  "working_directory": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+  "started_at": "2026-12-03T20:39:00.5223380+08:00",
+  "finished_at": "2026-12-03T20:39:00.7745954+08:00",
+  "exit_code": 0,
+  "network": "Local marketplace filter; discard proxies; stop if backend/network is required"
+}

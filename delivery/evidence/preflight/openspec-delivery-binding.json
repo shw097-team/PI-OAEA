@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-03T12:48:52.4131577Z",
+  "version": "2.0.0",
+  "exit": 0,
+  "change": "pi-oaea-mvp-skeleton",
+  "scope": "construction tool only, not product qualification",
+  "raw": "evidence/preflight/openspec-delivery-valid.txt",
+  "raw_sha256": "ba17bc4418734e587c0f0619e8dd72e9c85892e23e501927fba82765a41b3891",
+  "unchanged_during_validation": true,
+  "change_files": [
+    {
+      "relative": ".openspec.yaml",
+      "sha256": "c52bfa31539e92018f33587cc2945196ba2b1cd8be306e9a016a269a75d3a7c5",
+      "bytes": 40
+    },
+    {
+      "relative": "design.md",
+      "sha256": "cc768bca1f2efbd70b400607c6cc5a0692fcb6d6a3c5d63973bc293b0b5e0efd",
+      "bytes": 2068
+    },
+    {
+      "relative": "proposal.md",
+      "sha256": "d660efc6ca2cccb5db44416e6bf4e3904e671846a549b8e9284094adfa865e79",
+      "bytes": 1474
+    },
+    {
+      "relative": "tasks.md",
+      "sha256": "324fdd50f0e3629e634ed0afb66c8549223ddb0344a12bcbe83eb68e3bd513f8",
+      "bytes": 2449
+    },
+    {
+      "relative": "specs/source-bound-construction/spec.md",
+      "sha256": "2d56ad8822f079571f6176ff19c90a0f471fb353b786e36d9e8083a9f5e8f5c6",
+      "bytes": 1339
+    }
+  ]
+}

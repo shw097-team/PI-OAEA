@@ -1,0 +1,261 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "All evidence files present before creation of receipt-hashes.json and final-summary.md; excludes these two to avoid circular/self hashes.",
+  "files": [
+    {
+      "relative_path": "00-launch-failure.txt",
+      "bytes": 269,
+      "sha256": "a956f2eb14cdcaf3eda58ffbf1720c38a3f34dd1f763466de08692185265ba19"
+    },
+    {
+      "relative_path": "01-version.command.json",
+      "bytes": 643,
+      "sha256": "92d533cb016b18c46d738a8d6f9268feea7c639d3050e3fa75814d5bb960799e"
+    },
+    {
+      "relative_path": "01-version.output.txt",
+      "bytes": 19,
+      "sha256": "b59b0eae412ccb3e9e30427b20763f23ae8ca36561f33c96f606658cfa644780"
+    },
+    {
+      "relative_path": "02-help.command.json",
+      "bytes": 640,
+      "sha256": "7cd4e3a98a32f0240152a5051dd5da6e9165fe4dbd03ab1f2c198b4cc0c5afea"
+    },
+    {
+      "relative_path": "02-help.output.txt",
+      "bytes": 6082,
+      "sha256": "8f560453fac51865cd07d1a40540e72f9724471b04ad89a49864763d5bf1ca8e"
+    },
+    {
+      "relative_path": "03-plugin-help.command.json",
+      "bytes": 655,
+      "sha256": "d549a362985756fb5a4dc723e402077982db41eb3e8c799591034ab9f7aaa9ce"
+    },
+    {
+      "relative_path": "03-plugin-help.output.txt",
+      "bytes": 1222,
+      "sha256": "86577be218912ad29a65b9790fcdc543d4e5316a3ddd086aebf19b7c25a6eb93"
+    },
+    {
+      "relative_path": "04-marketplace-help.command.json",
+      "bytes": 645,
+      "sha256": "2965f794c52bc55c16dd5503da960bf4b2ee7e06564dbd6922fff357eee9fa79"
+    },
+    {
+      "relative_path": "04-marketplace-help.output.txt",
+      "bytes": 1260,
+      "sha256": "77580bfe8e2abb526b2475b3080c6219f77856ecc3d2316edd1daa998361a3ca"
+    },
+    {
+      "relative_path": "05-marketplace-add-help.command.json",
+      "bytes": 657,
+      "sha256": "253f419fb6277f36968a6151d9b8d4c2fe5e7d9af96b1ac32f1932caa4166f03"
+    },
+    {
+      "relative_path": "05-marketplace-add-help.output.txt",
+      "bytes": 1462,
+      "sha256": "9bd471bd66d8ba571035b1fd9089d6a2fa19ce521ba6f1a52f5dd709c357b276"
+    },
+    {
+      "relative_path": "06-marketplace-list-help.command.json",
+      "bytes": 658,
+      "sha256": "5c46be2d738b5bcdf65612940efadda3140a9271f99945ca56dc0cce4c99b219"
+    },
+    {
+      "relative_path": "06-marketplace-list-help.output.txt",
+      "bytes": 961,
+      "sha256": "9635d65220ef5ea65e5fadbac7a20c70abb85afde02c72884c80fc76885e8033"
+    },
+    {
+      "relative_path": "07-plugin-list-help.command.json",
+      "bytes": 638,
+      "sha256": "7c789c35a7a751903367c9ba151adcf22fa0935c0caefd794388be8b5076a009"
+    },
+    {
+      "relative_path": "07-plugin-list-help.output.txt",
+      "bytes": 1262,
+      "sha256": "c42db3e59a8bd233c6e7aa6371f0033e43d8aac2e4f7cc6a64bd76370a429885"
+    },
+    {
+      "relative_path": "08-plugin-add-help.command.json",
+      "bytes": 637,
+      "sha256": "8778b7ec56a2f3ab7f0c444da65fcd1fbc2be6680c31051612dd25d726e1688b"
+    },
+    {
+      "relative_path": "08-plugin-add-help.output.txt",
+      "bytes": 1383,
+      "sha256": "ddb444fca556a2bbbe0c1f66f37616f140427987e8dc1ac89ce17153986df131"
+    },
+    {
+      "relative_path": "09-marketplace-add-initial.command.json",
+      "bytes": 658,
+      "sha256": "4e7f8ae38365c9b06c800ff6310e9213482a025e620f82276ef689c476df9305"
+    },
+    {
+      "relative_path": "09-marketplace-add-initial.output.txt",
+      "bytes": 206,
+      "sha256": "9c6a23f7be44006b6941848e91b2c17b437d6844904b31827aa2fbafcd9cd959"
+    },
+    {
+      "relative_path": "10-catalog-input.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "relative_path": "10-marketplace-add-empty.command.json",
+      "bytes": 776,
+      "sha256": "3263be4c3e42accb9fa6d6cbff86f7f53b61ee8db7f2ddcdb104fb3520074614"
+    },
+    {
+      "relative_path": "10-marketplace-add-empty.output.txt",
+      "bytes": 220,
+      "sha256": "738fe6507046263e426be9b95ad811916cc38fec330206377c2c55961c40c9a9"
+    },
+    {
+      "relative_path": "11-catalog-input.json",
+      "bytes": 41,
+      "sha256": "d34c9040582e829f9626287529f836e3254ba24e26181313bb47fd211326486d"
+    },
+    {
+      "relative_path": "11-marketplace-add-name.command.json",
+      "bytes": 746,
+      "sha256": "7b0954851d87bb451e89bad03db3b7ea3420384ea84e1d6dbcda3da1b4da8d4b"
+    },
+    {
+      "relative_path": "11-marketplace-add-name.output.txt",
+      "bytes": 223,
+      "sha256": "a7bde30b8ed457384f0db34afefcab8fb995d7a06aabb22139dcc7cfc8d5c737"
+    },
+    {
+      "relative_path": "12-catalog-input.json",
+      "bytes": 63,
+      "sha256": "98ebf5a715e85e2b9ff0896ae78becdd1a4394a7cd0b38311f462f943cd3cdfa"
+    },
+    {
+      "relative_path": "12-marketplace-add.command.json",
+      "bytes": 781,
+      "sha256": "cfc65e816ee0909f5509e3356152e6f99057ebd8a2c33e69bd7155a245a20a1b"
+    },
+    {
+      "relative_path": "12-marketplace-add.output.txt",
+      "bytes": 240,
+      "sha256": "6091f1fda5c101e4f3c50086249fea6c6d48d296c9982c307d43e800edfa0220"
+    },
+    {
+      "relative_path": "13-catalog-input.json",
+      "bytes": 73,
+      "sha256": "a0b00fb68940e7a0ad49b061dbe15bfb3a0bb0d80b920aeb76a5706947e22fbe"
+    },
+    {
+      "relative_path": "13-marketplace-add.command.json",
+      "bytes": 792,
+      "sha256": "7363281d155a5bde3dec1dc2c429799d94edb6c718f64ec5f23ff53a3318e6c5"
+    },
+    {
+      "relative_path": "13-marketplace-add.output.txt",
+      "bytes": 220,
+      "sha256": "6ceba95f170a131f76c094475ca2227f7c2e56c186928e7883e435b9aae97212"
+    },
+    {
+      "relative_path": "14-catalog-input.json",
+      "bytes": 111,
+      "sha256": "5839045a1b14a9c7c35af872874abe0ec5c30bd85f8694bf11a1d202f5fc5cfe"
+    },
+    {
+      "relative_path": "14-marketplace-add.command.json",
+      "bytes": 770,
+      "sha256": "07142c15637d283ff63a563028c596dc455deb5624c70c9fe5acd1f0ee41b3cc"
+    },
+    {
+      "relative_path": "14-marketplace-add.output.txt",
+      "bytes": 222,
+      "sha256": "191e082643560c139900a088b3484da810466043ba372f575758332123ad170a"
+    },
+    {
+      "relative_path": "15-catalog-input.json",
+      "bytes": 134,
+      "sha256": "dd606edf01aafb16eab460fa31e44d927a166cc1027d554a24586608ddd5e56f"
+    },
+    {
+      "relative_path": "15-marketplace-add.command.json",
+      "bytes": 754,
+      "sha256": "a1eff2c2dc9afc3efb5392cf012edf9cd6e445c786f5fdfc57693002d7aede2d"
+    },
+    {
+      "relative_path": "15-marketplace-add.output.txt",
+      "bytes": 225,
+      "sha256": "ca9b16e23bb40298ac0e82b4649f5bb0f36d65301195f05c5be851986cb15a9c"
+    },
+    {
+      "relative_path": "16-catalog-input.json",
+      "bytes": 132,
+      "sha256": "5d7709102cd5c3d6d89ce178bb8bd93a218ac5284b13b8cac692c330d5029d27"
+    },
+    {
+      "relative_path": "16-marketplace-add.command.json",
+      "bytes": 806,
+      "sha256": "c402e631de2621d05bd614c8b1c77c043e3f6a59c7ee283ed03eaba1cee49217"
+    },
+    {
+      "relative_path": "16-marketplace-add.output.txt",
+      "bytes": 224,
+      "sha256": "694c5bf40a8053b3914c7735a37636438cffe67fabe071d262762f4d6e49ec16"
+    },
+    {
+      "relative_path": "16a-shell-parse-failure.txt",
+      "bytes": 223,
+      "sha256": "ad0e5e930133da620a5cd14f22aec9923b4e62aa4c46cd287319aa41511780e5"
+    },
+    {
+      "relative_path": "20-marketplace-list.command.json",
+      "bytes": 595,
+      "sha256": "e372aa39f0b72383c279220e4d6248ddef5db6102c1cd70fbd39ec07a06e1ce6"
+    },
+    {
+      "relative_path": "20-marketplace-list.output.txt",
+      "bytes": 227,
+      "sha256": "9587637f95ed4ec40dc2244afb16689441e374a99c5d46452f89ed259e476dfb"
+    },
+    {
+      "relative_path": "21-plugin-list.command.json",
+      "bytes": 650,
+      "sha256": "a781414e53fc132237bc28e801ba4e2e142ef61ec3a8c4e22e5d69bc5c6a1469"
+    },
+    {
+      "relative_path": "21-plugin-list.output.txt",
+      "bytes": 45,
+      "sha256": "3dd36df4448691a7101610365601f62f0cc277da3c3a0adbe4e86a58dcedd81c"
+    },
+    {
+      "relative_path": "22-plugin-add.command.json",
+      "bytes": 767,
+      "sha256": "0338fb57bbb3f7b297cb26acb6e75e3d88f2fb92fb2440d70c5c598391fd539d"
+    },
+    {
+      "relative_path": "22-plugin-add.output.txt",
+      "bytes": 88,
+      "sha256": "9021addc9e756f2c148f41a9940a9cd333b103ea76b7f28bfcbe22603399ea19"
+    },
+    {
+      "relative_path": "creator-sources.json",
+      "bytes": 1744,
+      "sha256": "3c171162565bc0314907cae643cbf0831fd9592c5a8a8ed0658ec484190d1c19"
+    },
+    {
+      "relative_path": "observed-readback.json",
+      "bytes": 10216,
+      "sha256": "c54c59770cb2db4c9eb721211e8bc7ebeaf1b4f9e2ae6ebb5d4b841185da20ba"
+    },
+    {
+      "relative_path": "package-hashes.json",
+      "bytes": 4758,
+      "sha256": "68723f12f683fb8fe190e74c2ec241aa96f304a79247663d1b98df310fca025d"
+    },
+    {
+      "relative_path": "packages.json",
+      "bytes": 1404,
+      "sha256": "40df78fbe7b5340fbff9d17ce89d0b7b142a45dd37a43f1d2e424dcccfca7c98"
+    }
+  ]
+}

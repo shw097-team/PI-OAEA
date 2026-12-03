@@ -1,0 +1,30 @@
+[
+  {
+    "path": "C:\\Users\\user\\.codex\\plugins\\cache\\openai-curated-remote\\plugin-creator\\0.1.28\\skills\\create-plugin\\SKILL.md",
+    "sha256": "38007567f009bcf9356bcc90312b9f47a3f0e48f02e5cebd4679d9ae7d6e2454"
+  },
+  {
+    "path": "C:\\Users\\user\\.codex\\plugins\\cache\\openai-curated-remote\\plugin-creator\\0.1.28\\skills\\create-plugin\\references\\local-plugins.md",
+    "sha256": "316e068c2be27d42dfb6f53614330c705ccce7b8f767f501533c8b3f162edc85"
+  },
+  {
+    "path": "C:\\Users\\user\\.codex\\plugins\\cache\\openai-curated-remote\\plugin-creator\\0.1.28\\skills\\create-plugin\\references\\plugin-packages.md",
+    "sha256": "4e35921e01795ac6a106249d5a7950f9fbc2dbfe20993cc97092d914e824b4d8"
+  },
+  {
+    "path": "C:\\Users\\user\\.codex\\plugins\\cache\\openai-curated-remote\\plugin-creator\\0.1.28\\skills\\create-plugin\\references\\zip-requirements.md",
+    "sha256": "7963a980c09a87c8782691ea38cc3d29c6e0ae9934ce8b10312f63a90a614f7e"
+  },
+  {
+    "path": "C:\\Users\\user\\.codex\\plugins\\cache\\openai-curated-remote\\plugin-creator\\0.1.28\\skills\\create-plugin\\assets\\starter-plugin\\plugin.json",
+    "sha256": "a363e514a3fd950bc13cc518381c6ac92d31328f4aaa4bd0c799c056f0a09ee4"
+  },
+  {
+    "path": "C:\\Users\\user\\.codex\\plugins\\cache\\openai-curated-remote\\plugin-creator\\0.1.28\\skills\\create-plugin\\assets\\starter-plugin\\skills\\starter-workflow\\SKILL.md",
+    "sha256": "b69d712258ce8a88203e911fc762bbc376da38f34851f2fc18ee978cfe0fc32f"
+  },
+  {
+    "path": "C:\\Users\\user\\.codex\\plugins\\cache\\openai-curated-remote\\plugin-creator\\0.1.28\\.codex-plugin\\plugin.json",
+    "sha256": "4beecc79ded3949e712347fc1280fe13e4152321c83cd414a0f1eb593913f35d"
+  }
+]

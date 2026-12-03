@@ -1,0 +1,122 @@
+{
+  "algorithm": "SHA-256",
+  "tree_method": "Ordinal-sort forward-slash relative paths; concatenate relative/path<TAB>lowercase_file_sha256<LF> for each file; SHA-256 of UTF-8 without BOM; inventory outside packages.",
+  "packages": [
+    {
+      "name": "probe-pi-maker",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-pi-maker",
+      "status": "MATERIALIZED_STATIC_ONLY",
+      "file_count": 4,
+      "tree_sha256": "c63a0a0a3a88e225be3db6873b5b83070ee182953e4eebc3f440a12b5f1eeb01",
+      "files": [
+        {
+          "relative_path": ".codex-plugin/plugin.json",
+          "bytes": 596,
+          "sha256": "271886b72cb3ed6b65d9dfe9d306b4667cedaf444ef6102b7c7f5d00aa9c3bdb"
+        },
+        {
+          "relative_path": "plugin.json",
+          "bytes": 731,
+          "sha256": "69e95f3b972935e386da1f215849eaa4a0b07820c75e6be025bd632df6ff9397"
+        },
+        {
+          "relative_path": "skills/probe-pi-maker/SKILL.md",
+          "bytes": 640,
+          "sha256": "f0730a909747bfbae4ffe4fe8a8aae35ef3f018b6f73400ea23182d396842279"
+        },
+        {
+          "relative_path": "skills/probe-pi-maker/references/marker.md",
+          "bytes": 259,
+          "sha256": "27cc800da3bd90bd2532a7e9000e0e9b3ba8e54de51e92bf3ddf10096bf20f54"
+        }
+      ]
+    },
+    {
+      "name": "probe-pi-reviewer",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-pi-reviewer",
+      "status": "MATERIALIZED_STATIC_ONLY",
+      "file_count": 4,
+      "tree_sha256": "9cc24a7c67e1526f2d09636cf62312a0f2e40287d766f0e19308eaa7e73ee8b8",
+      "files": [
+        {
+          "relative_path": ".codex-plugin/plugin.json",
+          "bytes": 605,
+          "sha256": "329a48b4315dd0e1cb150a234f6650f2732f57e09507e53d2b901e03b22ee3e8"
+        },
+        {
+          "relative_path": "plugin.json",
+          "bytes": 740,
+          "sha256": "863504baf8c63566436ed6b4b3d1d871f4f1f8de6fbf52dcbaad0e0a1392b66f"
+        },
+        {
+          "relative_path": "skills/probe-pi-reviewer/SKILL.md",
+          "bytes": 652,
+          "sha256": "d846425c047269f47280636713bd0f8521ffd3455c39b3487690bde348093c55"
+        },
+        {
+          "relative_path": "skills/probe-pi-reviewer/references/marker.md",
+          "bytes": 265,
+          "sha256": "5275e15e8fbc66bb280a10f12502c8e0e50b29b5dfae1b9bd3a8b92086ca6fe4"
+        }
+      ]
+    },
+    {
+      "name": "probe-oaea-maker",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-oaea-maker",
+      "status": "MATERIALIZED_STATIC_ONLY",
+      "file_count": 4,
+      "tree_sha256": "8a44b4391b5be4cfd6f8dc7b03688774260c5384117b4e587c3d2ba5d2ab4f9e",
+      "files": [
+        {
+          "relative_path": ".codex-plugin/plugin.json",
+          "bytes": 602,
+          "sha256": "eddfc53b5be976030839e77d31b0a177f73760ca989c18a3720337ca7f4ec04f"
+        },
+        {
+          "relative_path": "plugin.json",
+          "bytes": 737,
+          "sha256": "e05bed57c671868a66e5a76bba2d48b131369c3fa74b430b8c006ec4466ed12c"
+        },
+        {
+          "relative_path": "skills/probe-oaea-maker/SKILL.md",
+          "bytes": 648,
+          "sha256": "84b4ab73ec668a15f94e3c23be2c3dc27b5d31be57969f1d797da053711b524f"
+        },
+        {
+          "relative_path": "skills/probe-oaea-maker/references/marker.md",
+          "bytes": 263,
+          "sha256": "1fa385ce7e70fb1b7a04676e525bcb6c37eba2345bc20d1660c553b76c29de5a"
+        }
+      ]
+    },
+    {
+      "name": "probe-oaea-reviewer",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-oaea-reviewer",
+      "status": "MATERIALIZED_STATIC_ONLY",
+      "file_count": 4,
+      "tree_sha256": "8781c142ca25d715f2cd858372c7d68fa0d7bd87fbfeb8181c4ddded36448a9e",
+      "files": [
+        {
+          "relative_path": ".codex-plugin/plugin.json",
+          "bytes": 611,
+          "sha256": "75522e83931c3b3e35434e0fee80cea63db863591c0e890d873f795a810d4a1c"
+        },
+        {
+          "relative_path": "plugin.json",
+          "bytes": 746,
+          "sha256": "80b5a6651ad4fde0446faaecc4e97d6bbbdcdc3382b27720ea42c2632acecee9"
+        },
+        {
+          "relative_path": "skills/probe-oaea-reviewer/SKILL.md",
+          "bytes": 660,
+          "sha256": "38006945e6972259bcb86d7e53bc6307b0d6b84124060eeaa465cab64853b38d"
+        },
+        {
+          "relative_path": "skills/probe-oaea-reviewer/references/marker.md",
+          "bytes": 269,
+          "sha256": "e2af691aa905f00ecc7025257b57b901898f083c3bf90a4e0f323cd8a6e672b3"
+        }
+      ]
+    }
+  ]
+}

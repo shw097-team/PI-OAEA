@@ -1,0 +1,404 @@
+{
+  "record_type": "DERIVED_STATUS_NOT_FROZEN_ACCEPTANCE",
+  "source_sha256": "8bbd2a840a45f6a234873246983a7cbc496a19393707dbeb3693fae8b19bdb62",
+  "decisions": {
+    "D01": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D02": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D03": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D04": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D05": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D06": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D07": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D08": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D09": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D10": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D11": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING",
+    "D12": "OWNER_DELEGATED_NEW_CANDIDATE_ONLY_APPLICABLE_LEGACY_AUTHORITY_PENDING"
+  },
+  "acceptance": {
+    "A01": "NOT_QUALIFIED",
+    "A02": "NOT_QUALIFIED",
+    "A03": "NOT_QUALIFIED",
+    "A04": "NOT_QUALIFIED",
+    "A05": "NOT_QUALIFIED",
+    "A06": "NOT_QUALIFIED",
+    "A07": "NOT_QUALIFIED",
+    "A08": "NOT_QUALIFIED",
+    "A09": "NOT_QUALIFIED",
+    "A10": "NOT_QUALIFIED",
+    "A11": "NOT_QUALIFIED",
+    "A12": "NOT_QUALIFIED",
+    "A13": "NOT_QUALIFIED",
+    "A14": "NOT_QUALIFIED"
+  },
+  "tests": {
+    "TST-01": {
+      "task": "T03/05",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-02": {
+      "task": "T04/05",
+      "evidence_kind": "R/P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-03": {
+      "task": "T03",
+      "evidence_kind": "M",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-04": {
+      "task": "T03",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-05": {
+      "task": "T01/03",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-06": {
+      "task": "T02/03",
+      "evidence_kind": "M/R/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [
+        "preflight/pep-attempt-4.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-07": {
+      "task": "T03/05",
+      "evidence_kind": "M",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-08": {
+      "task": "T02/05/09",
+      "evidence_kind": "M/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [
+        "preflight/pep-attempt-4.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-09": {
+      "task": "T02/05",
+      "evidence_kind": "M/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [
+        "preflight/pep-attempt-4.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-10": {
+      "task": "T03/05",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-11": {
+      "task": "T05",
+      "evidence_kind": "H/P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-12": {
+      "task": "T02/05",
+      "evidence_kind": "H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [
+        "preflight/pep-attempt-4.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-13": {
+      "task": "T02/05",
+      "evidence_kind": "H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [
+        "preflight/pep-attempt-4.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-14": {
+      "task": "T03/05",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-15": {
+      "task": "T05",
+      "evidence_kind": "H/P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-16": {
+      "task": "T05/07",
+      "evidence_kind": "P/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-17": {
+      "task": "T03/05",
+      "evidence_kind": "M/R/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [
+        "preflight/pep-attempt-4.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-18": {
+      "task": "T03/05",
+      "evidence_kind": "M/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-19": {
+      "task": "T03/05",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-20": {
+      "task": "T05",
+      "evidence_kind": "P/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-21": {
+      "task": "T05/07",
+      "evidence_kind": "P/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-22": {
+      "task": "T05/07",
+      "evidence_kind": "H/P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-23": {
+      "task": "T05/07",
+      "evidence_kind": "M/H/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-24": {
+      "task": "T05/07",
+      "evidence_kind": "P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-25": {
+      "task": "T06",
+      "evidence_kind": "P/R",
+      "earliest": "MVP",
+      "status": "DEFERRED_NOT_NA",
+      "current_scope": "T06_LATER_DENOMINATOR_RETAINED",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-26": {
+      "task": "T07",
+      "evidence_kind": "H/P/R",
+      "earliest": "MVP",
+      "status": "PARTIAL_TOOL_ONLY_NOT_PRODUCT_PASS",
+      "current_scope": "OPENSPEC_CURRENT_SUBSET_PLUS_LATER_FULL",
+      "evidence_refs": [
+        "preflight/openspec-restored-valid.txt",
+        "preflight/openspec-known-bad.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-27": {
+      "task": "T06/07",
+      "evidence_kind": "M/H",
+      "earliest": "MVP",
+      "status": "PARTIAL_TOOL_ONLY_NOT_PRODUCT_PASS",
+      "current_scope": "OPENSPEC_CURRENT_SUBSET_PLUS_LATER_FULL",
+      "evidence_refs": [
+        "preflight/openspec-restored-valid.txt",
+        "preflight/openspec-known-bad.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-28": {
+      "task": "T04/08",
+      "evidence_kind": "M/H",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-29": {
+      "task": "T02/09",
+      "evidence_kind": "H/P",
+      "earliest": "MVP",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_APPLICABLE_FACETS_PLUS_T08_T09_FULL_PENDING",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-30": {
+      "task": "T04/05/09",
+      "evidence_kind": "H/R/P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [
+        "preflight/pep-attempt-4.txt"
+      ],
+      "n_a_approval": null
+    },
+    "TST-31": {
+      "task": "T04/05/09",
+      "evidence_kind": "H/P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-32": {
+      "task": "T08/09",
+      "evidence_kind": "H",
+      "earliest": "MVP",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_APPLICABLE_FACETS_PLUS_T08_T09_FULL_PENDING",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-33": {
+      "task": "T05/09",
+      "evidence_kind": "H/P",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-34": {
+      "task": "T03/05",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-35": {
+      "task": "T01/03/07",
+      "evidence_kind": "M/R",
+      "earliest": "Skeleton*",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_SCOPE_REQUIRED_PENDING_AUTHORITY",
+      "evidence_refs": [],
+      "n_a_approval": null
+    },
+    "TST-36": {
+      "task": "T01/07/09",
+      "evidence_kind": "M/R/P",
+      "earliest": "MVP",
+      "status": "NOT_EXECUTED_DEPENDENCY_HOLD",
+      "current_scope": "CURRENT_APPLICABLE_FACETS_PLUS_T08_T09_FULL_PENDING",
+      "evidence_refs": [],
+      "n_a_approval": null
+    }
+  },
+  "changes": {
+    "CR-01": "OPEN_NO_FULL_CLOSURE",
+    "CR-02": "OPEN_NO_FULL_CLOSURE",
+    "CR-03": "OPEN_NO_FULL_CLOSURE",
+    "CR-04": "OPEN_NO_FULL_CLOSURE",
+    "CR-05": "OPEN_NO_FULL_CLOSURE",
+    "CR-06": "OPEN_NO_FULL_CLOSURE",
+    "CR-07": "OPEN_NO_FULL_CLOSURE",
+    "CR-08": "OPEN_NO_FULL_CLOSURE",
+    "CR-09": "OPEN_NO_FULL_CLOSURE",
+    "CR-10": "OPEN_NO_FULL_CLOSURE",
+    "CR-11": "OPEN_NO_FULL_CLOSURE",
+    "CR-12": "OPEN_NO_FULL_CLOSURE",
+    "CR-13": "OPEN_NO_FULL_CLOSURE",
+    "CR-14": "OPEN_NO_FULL_CLOSURE",
+    "CR-15": "OPEN_NO_FULL_CLOSURE",
+    "CR-16": "OPEN_NO_FULL_CLOSURE",
+    "CR-17": "OPEN_NO_FULL_CLOSURE",
+    "CR-18": "OPEN_NO_FULL_CLOSURE",
+    "CR-19": "OPEN_NO_FULL_CLOSURE",
+    "CR-20": "OPEN_NO_FULL_CLOSURE",
+    "CR-21": "OPEN_NO_FULL_CLOSURE",
+    "CR-22": "OPEN_NO_FULL_CLOSURE"
+  }
+}

@@ -1,0 +1,1 @@
+Error: invalid marketplace file `C:\Users\user\Documents\Codex\2026-12-03\pi-oaea-codex-main-agent-c\work\PI-OAEA_Workspace\.local\marker-probe\.agents\plugins\marketplace.json`: missing field `name` at line 4 column 6

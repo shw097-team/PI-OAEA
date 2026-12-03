@@ -1,0 +1,5 @@
+command=codex sandbox -P pilot-probe -C <W>/pilot python <W>/.local/probe_pep.py
+execution=approved host process using existing elevated backend, not unrestricted executor
+exit=1
+windows sandbox failed: app runtime provisioning service is unavailable; refusing helper fallback
+

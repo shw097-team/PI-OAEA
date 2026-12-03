@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-03T12:36:42.5642977Z",
+  "tool": "functions.exec_command",
+  "process_started": false,
+  "token_read": false,
+  "mode": "preflight",
+  "verdict": "HOLD_PERMISSION_REVIEW_REJECTED",
+  "reason": "Approval reviewer rejected reading the nonstandard GitHub credential source for authentication. No workaround, indirect execution or retry performed.",
+  "required_user_action": "Explicitly approve reading only C:\\Projects\\Agent_Workspace\\API KEY\\GITHUB-REPO_SHW097-4.txt for github.com identity and new private PI-OAEA delivery. Never send the token value in chat.",
+  "remote_effect": "NONE"
+}

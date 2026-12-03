@@ -1,0 +1,11 @@
+/docs/sources/
+/.local/
+/pilot/
+/protected/
+/verifier-sentinel.txt
+__pycache__/
+*.pyc
+.env
+.env.*
+auth.json
+credentials*

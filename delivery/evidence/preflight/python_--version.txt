@@ -1,0 +1,4 @@
+command=python --version
+exit=0
+Python 3.11.9
+

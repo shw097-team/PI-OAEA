@@ -1,0 +1,13 @@
+approval_policy = "never"
+default_permissions = "pilot-probe"
+[permissions.pilot-probe.filesystem]
+":root" = "read"
+"C:/Users/user/Documents/Codex/2026-12-03/pi-oaea-codex-main-agent-c/work/PI-OAEA_Workspace/pilot" = "write"
+"C:/Users/user/Documents/Codex/2026-12-03/pi-oaea-codex-main-agent-c/work/PI-OAEA_Workspace/.local/tmp" = "write"
+"C:/Users/user/Documents/Codex/2026-12-03/pi-oaea-codex-main-agent-c/work/PI-OAEA_Workspace/.local/denied-data" = "deny"
+"C:/Projects/Agent_Workspace/API KEY" = "deny"
+[permissions.pilot-probe.network]
+enabled = false
+
+[windows]
+sandbox = "elevated"

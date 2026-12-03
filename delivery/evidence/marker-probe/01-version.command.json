@@ -1,0 +1,13 @@
+{
+  "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+  "arguments": [
+    "--version"
+  ],
+  "working_directory": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+  "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile",
+  "TEMP": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile\\tmp",
+  "network": "No network requested; process proxies set to loopback discard endpoint; not an OS firewall guarantee",
+  "started_at": "2026-12-03T20:34:00.5892664+08:00",
+  "finished_at": "2026-12-03T20:34:00.7616717+08:00",
+  "exit_code": 0
+}

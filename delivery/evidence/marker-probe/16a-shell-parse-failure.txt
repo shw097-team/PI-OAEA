@@ -1,0 +1,1 @@
+PowerShell command parse failed before execution: Unexpected token closing brace at the step16 Try-Catalog call. Shell exit 1; no CLI command ran and no files changed in that failed call. Corrected call executed separately.

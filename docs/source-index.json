@@ -1,0 +1,46 @@
+{
+  "observed_at": "2026-12-03T12:48:52.524248+00:00",
+  "source_freeze_status": "BYTE_IDENTITY_ONLY_NOT_AUTHORITY_FREEZE",
+  "sources": [
+    {
+      "file": "PI-OAEA_CODEX_START_PROMPT_v2026.12.03-r1.md",
+      "sha256": "9bdb7760c4f7d0b22a98e790ffcdcb769c6dd7422cba67105a0cd79720a64f8d",
+      "bytes": 3132,
+      "original_locator": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_CODEX_START_PROMPT_v2026.12.03-r1.md",
+      "snapshot_locator": "docs/sources/PI-OAEA_CODEX_START_PROMPT_v2026.12.03-r1.md",
+      "export": "LOCAL_ONLY_SOURCE_BYTES_NOT_REDISTRIBUTED"
+    },
+    {
+      "file": "PI-OAEA_MVP_VERTICAL_SLICE_WALKING_SKELETON_r1.md",
+      "sha256": "8bbd2a840a45f6a234873246983a7cbc496a19393707dbeb3693fae8b19bdb62",
+      "bytes": 355130,
+      "original_locator": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_MVP_VERTICAL_SLICE_WALKING_SKELETON_r1.md",
+      "snapshot_locator": "docs/sources/PI-OAEA_MVP_VERTICAL_SLICE_WALKING_SKELETON_r1.md",
+      "export": "LOCAL_ONLY_SOURCE_BYTES_NOT_REDISTRIBUTED"
+    },
+    {
+      "file": "PI-OAEA_MVP_藍圖_r2.md",
+      "sha256": "b11c1c52dddf82ab09a57010556401bd85152746118901e5f51349b38c727bd7",
+      "bytes": 400380,
+      "original_locator": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_MVP_藍圖_r2.md",
+      "snapshot_locator": "docs/sources/PI-OAEA_MVP_藍圖_r2.md",
+      "export": "LOCAL_ONLY_SOURCE_BYTES_NOT_REDISTRIBUTED"
+    },
+    {
+      "file": "PI-OAEA_OAEA_MP_v2026.12.03-r1.md",
+      "sha256": "dfaced03928d69efe7eaa82ca584fea0976fe757edaeae06db29397093b5fafd",
+      "bytes": 35982,
+      "original_locator": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_OAEA_MP_v2026.12.03-r1.md",
+      "snapshot_locator": "docs/sources/PI-OAEA_OAEA_MP_v2026.12.03-r1.md",
+      "export": "LOCAL_ONLY_SOURCE_BYTES_NOT_REDISTRIBUTED"
+    },
+    {
+      "file": "PI-OAEA_藍圖_r3.md",
+      "sha256": "e57883abeb8918945f247613a46c8e7a7bcf79169d16f4ff74f8d93cfcb37783",
+      "bytes": 344195,
+      "original_locator": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_藍圖_r3.md",
+      "snapshot_locator": "docs/sources/PI-OAEA_藍圖_r3.md",
+      "export": "LOCAL_ONLY_SOURCE_BYTES_NOT_REDISTRIBUTED"
+    }
+  ]
+}

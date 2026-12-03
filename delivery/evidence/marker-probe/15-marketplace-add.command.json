@@ -1,0 +1,18 @@
+{
+  "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+  "arguments": [
+    "--no-daemon",
+    "plugin",
+    "marketplace",
+    "add",
+    "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+    "--json"
+  ],
+  "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile",
+  "working_directory": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+  "started_at": "2026-12-03T20:37:38.1359933+08:00",
+  "finished_at": "2026-12-03T20:37:38.3228220+08:00",
+  "exit_code": 0,
+  "catalog_basis": "entry source required by step14; null deliberately probes its type",
+  "network": "Local path only; discard proxies; stop on backend/network requirement"
+}

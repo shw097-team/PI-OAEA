@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-12-03T12:40:41.0166452Z",
+  "files_checked": 144,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "interpretation": "Byte equality since inventory; not full semantic parity or proof that no other source exists"
+}

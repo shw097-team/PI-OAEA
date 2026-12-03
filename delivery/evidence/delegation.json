@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-12-03T12:36:42.5939824Z",
+  "mechanism": "multi_agent_v1.spawn_agent",
+  "agents": [
+    {
+      "return_ref": "evidence/source-review.md",
+      "id": "01a23bdb-d4cf-7b23-8894-4979febddfb7",
+      "scope": "source logical review then marker data-only preflight",
+      "nickname": "Aquinas",
+      "initial_task": "read-only"
+    },
+    {
+      "return_ref": "evidence/host-review.md",
+      "id": "01a23bdc-0353-7e61-8184-7aeed226c5ce",
+      "scope": "Host/admission logical review",
+      "nickname": "Fermat",
+      "initial_task": "read-only"
+    }
+  ],
+  "parallel_activity": "Both native agents were dispatched before Main ran local preflight; review results returned through native tools.",
+  "evidence_ceiling": "Native dispatch/return observability, not OS-enforced reviewer isolation; private reasoning excluded"
+}

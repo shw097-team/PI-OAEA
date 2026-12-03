@@ -1,0 +1,9 @@
+{
+  "finding": "FR-01",
+  "status": "MAIN_TEXT_REPAIR_COMPLETED_NOT_NEW_INDEPENDENT_ACCEPTANCE",
+  "review_snapshot": "evidence/final-claim-review.md",
+  "repair": "HANDOFF now attributes hash equality to restoration record and exit 0 only to subsequent strict validation; no raw edited",
+  "handoff_sha256": "759bce1f45545a4933601c9b85dc8196ffe2c744798a806f0c35579bc054b8ca",
+  "closeout_sha256": "ecefe80b0cbfea77fd76dc9885b9160672689b92b564d0ce8151047df13c5910",
+  "further_delta": "FIND-10/11 and marker-summary text were added after reviewer snapshot; no blanket reuse of old reviewer backing"
+}

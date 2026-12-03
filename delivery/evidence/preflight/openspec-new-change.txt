@@ -1,0 +1,15 @@
+command=openspec new change pi-oaea-mvp-skeleton --json
+exit=0
+{
+  "change": {
+    "id": "pi-oaea-mvp-skeleton",
+    "path": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\openspec\\changes\\pi-oaea-mvp-skeleton",
+    "metadataPath": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\openspec\\changes\\pi-oaea-mvp-skeleton\\.openspec.yaml",
+    "schema": "spec-driven"
+  },
+  "root": {
+    "path": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA",
+    "source": "nearest"
+  }
+}
+

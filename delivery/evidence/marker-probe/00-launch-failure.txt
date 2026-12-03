@@ -1,0 +1,1 @@
+Initial exec tool launch failed before command execution because workdir .local\marker-probe did not yet exist. Tool error: Failed to create unified exec process: directory name invalid (os error 267). No CLI exit code; no CLI command ran. Retried from existing W root.

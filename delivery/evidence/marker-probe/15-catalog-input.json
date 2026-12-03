@@ -1,0 +1,9 @@
+{
+  "name": "pi-oaea-t02-marker-probe",
+  "plugins": [
+    {
+      "name": "probe-pi-maker",
+      "source": null
+    }
+  ]
+}

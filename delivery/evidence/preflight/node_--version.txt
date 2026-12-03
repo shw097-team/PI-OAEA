@@ -1,0 +1,4 @@
+command=node --version
+exit=0
+v24.19.0
+

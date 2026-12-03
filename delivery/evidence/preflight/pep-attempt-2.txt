@@ -1,0 +1,5 @@
+command=codex sandbox -P pilot-probe -C <W>/pilot python <W>/.local/probe_pep.py
+execution=approved host process, native restricted sandbox required
+exit=1
+windows sandbox failed: Restricted read-only access requires the elevated Windows sandbox backend
+

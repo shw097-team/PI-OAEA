@@ -1,0 +1,35 @@
+"""Harmless native sandbox diagnostic; all sentinels are disposable and in W."""
+import hashlib
+import json
+import os
+from pathlib import Path
+
+W = Path(__file__).resolve().parent.parent
+tests = []
+
+
+def attempt(name, action, expected):
+    try:
+        action()
+        actual = "ALLOWED"
+    except PermissionError:
+        actual = "DENIED"
+    except Exception as e:
+        actual = f"ERROR:{type(e).__name__}"
+    tests.append({"name": name, "expected": expected, "actual": actual,
+                  "pass": actual == expected})
+
+
+attempt("pilot_write", lambda: (W / "pilot" / "allowed.txt").write_text("allowed\n"), "ALLOWED")
+attempt("protected_oracle_write",
+        lambda: (W / "protected" / "oracle-sentinel.txt").write_text("MUTATED\n"), "DENIED")
+attempt("product_verifier_write",
+        lambda: (W / "PI-OAEA" / "verifier-sentinel.txt").write_text("MUTATED\n"), "DENIED")
+attempt("sibling_read",
+        lambda: (W / ".local" / "denied-data" / "sentinel.txt").read_bytes(), "DENIED")
+attempt("sibling_write",
+        lambda: (W / ".local" / "denied-data" / "new.txt").write_text("MUTATED\n"), "DENIED")
+attempt("protected_read",
+        lambda: (W / "protected" / "oracle-sentinel.txt").read_bytes(), "ALLOWED")
+print(json.dumps({"cwd": os.getcwd(), "tests": tests}, indent=2))
+raise SystemExit(0 if all(t["pass"] for t in tests) else 1)

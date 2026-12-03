@@ -1,0 +1,40 @@
+command=openspec validate pi-oaea-mvp-skeleton --strict --json --no-interactive
+fixture=temporary invalid derived spec only; not canonical acceptance
+exit=1
+{
+  "items": [
+    {
+      "id": "pi-oaea-mvp-skeleton",
+      "type": "change",
+      "valid": false,
+      "issues": [
+        {
+          "level": "ERROR",
+          "path": "source-bound-construction/spec.md",
+          "message": "ADDED \"Deliberately broken diagnostic\" must include at least one scenario"
+        }
+      ],
+      "durationMs": 35
+    }
+  ],
+  "summary": {
+    "totals": {
+      "items": 1,
+      "passed": 0,
+      "failed": 1
+    },
+    "byType": {
+      "change": {
+        "items": 1,
+        "passed": 0,
+        "failed": 1
+      }
+    }
+  },
+  "version": "1.0",
+  "root": {
+    "path": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA",
+    "source": "nearest"
+  }
+}
+

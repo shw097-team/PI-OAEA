@@ -1,0 +1,23 @@
+[
+  {
+    "license": "MIT",
+    "sha256": "d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844",
+    "tool": "GitHub CLI",
+    "mode": "W-local portable archive",
+    "state": "Installed executable --version observed; credential use rejected, not authenticated",
+    "version": "2.106.0"
+  },
+  {
+    "state": "init/new/strict/known-bad/restore observed; transitive full supply-chain qualification not complete",
+    "mode": "existing installed binary",
+    "tool": "OpenSpec",
+    "version": "2.0.0",
+    "license": "MIT observed from installed package.json"
+  },
+  {
+    "state": "metadata observed only; not approved ACTIVE product dependency",
+    "mode": "existing Python installation",
+    "tool": "jsonschema",
+    "version": "4.26.0"
+  }
+]

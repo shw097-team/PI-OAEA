@@ -1,0 +1,5 @@
+{
+  "marketplaceName": "pi-oaea-t02-marker-probe",
+  "installedRoot": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\.local\\marker-probe",
+  "alreadyAdded": false
+}

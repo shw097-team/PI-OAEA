@@ -1,0 +1,5 @@
+command=codex sandbox -P pilot-probe -C <W>/pilot python <W>/.local/probe_pep.py
+RCA=isolated profile lacked observed existing windows.sandbox=elevated setting; W-only config now specifies it
+exit=1
+windows sandbox failed: open sandbox provisioning service
+

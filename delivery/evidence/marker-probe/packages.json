@@ -1,0 +1,34 @@
+[
+  {
+    "name": "probe-pi-maker",
+    "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-pi-maker",
+    "marker": "PI_OAEA_T02_PROBE_PI_MAKER_01A23BDB",
+    "skill": "skills/probe-pi-maker/SKILL.md",
+    "relative_reference": "references/marker.md",
+    "status": "MATERIALIZED_STATIC_ONLY"
+  },
+  {
+    "name": "probe-pi-reviewer",
+    "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-pi-reviewer",
+    "marker": "PI_OAEA_T02_PROBE_PI_REVIEWER_01A23BDB",
+    "skill": "skills/probe-pi-reviewer/SKILL.md",
+    "relative_reference": "references/marker.md",
+    "status": "MATERIALIZED_STATIC_ONLY"
+  },
+  {
+    "name": "probe-oaea-maker",
+    "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-oaea-maker",
+    "marker": "PI_OAEA_T02_PROBE_OAEA_MAKER_01A23BDB",
+    "skill": "skills/probe-oaea-maker/SKILL.md",
+    "relative_reference": "references/marker.md",
+    "status": "MATERIALIZED_STATIC_ONLY"
+  },
+  {
+    "name": "probe-oaea-reviewer",
+    "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\probe-oaea-reviewer",
+    "marker": "PI_OAEA_T02_PROBE_OAEA_REVIEWER_01A23BDB",
+    "skill": "skills/probe-oaea-reviewer/SKILL.md",
+    "relative_reference": "references/marker.md",
+    "status": "MATERIALIZED_STATIC_ONLY"
+  }
+]

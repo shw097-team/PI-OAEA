@@ -1,0 +1,722 @@
+[
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_討論-2.md",
+    "bytes": 143918,
+    "sha256": "e5c49d8d53aa9c6f7c2dd0e86930cc1aa46d6fd1d3088f36f10a0ed817ba6761"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_討論.md",
+    "bytes": 377620,
+    "sha256": "5aad7bf66e4b9de64ab198f4135f4a0fb8678a9ad484981d70e8738adbad613e"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_藍圖_r3.md",
+    "bytes": 344195,
+    "sha256": "e57883abeb8918945f247613a46c8e7a7bcf79169d16f4ff74f8d93cfcb37783"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_CODEX_START_PROMPT_v2026.12.03-r1.md",
+    "bytes": 3132,
+    "sha256": "9bdb7760c4f7d0b22a98e790ffcdcb769c6dd7422cba67105a0cd79720a64f8d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_MVP_藍圖_r2.md",
+    "bytes": 400380,
+    "sha256": "b11c1c52dddf82ab09a57010556401bd85152746118901e5f51349b38c727bd7"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_MVP_r1.md",
+    "bytes": 114258,
+    "sha256": "4623a29370dc62ae2e71da8ee6d71764e25963cbbb41a44829ce578576be2ebd"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_MVP_VERTICAL_SLICE_WALKING_SKELETON_r1.md",
+    "bytes": 355130,
+    "sha256": "8bbd2a840a45f6a234873246983a7cbc496a19393707dbeb3693fae8b19bdb62"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\PI-OAEA_OAEA_MP_v2026.12.03-r1.md",
+    "bytes": 35982,
+    "sha256": "dfaced03928d69efe7eaa82ca584fea0976fe757edaeae06db29397093b5fafd"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\PI-OAEA\\OLD\\PI-OAEA_藍圖_r2.md",
+    "bytes": 292954,
+    "sha256": "bda6ad02a01a2231bf2364c69968b37dafd331363f121e54228175a27e1a2e4f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-assurance-tqaep\\SKILL.md",
+    "bytes": 1222,
+    "sha256": "4aaa48b08ac8f00421e582d71e7d2d58b39699d13ba4d2d54022f02d42354de1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-assurance-tqaep\\references\\contract.md",
+    "bytes": 2139,
+    "sha256": "24069a39b7d880bfb704c87f73619d7dad2df22043b34e70e6e3bb18eaea600d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-assurance-tqaep\\references\\examples.md",
+    "bytes": 4274,
+    "sha256": "2b932a7f7ea5349b6d3d503b111cd46b38fb9f55027c16fb2b1ce41be02d03a6"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-authority-source\\SKILL.md",
+    "bytes": 1111,
+    "sha256": "59cd6628e7a3f772d12b4fc90d3102a49004218bdcb205c5bdf3050af468416b"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-authority-source\\references\\contract.md",
+    "bytes": 2041,
+    "sha256": "df4fad583fd17da79840afc28e3c53be1bd3177b3e5c667eaaef6bf32956b7aa"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-authority-source\\references\\examples.md",
+    "bytes": 2827,
+    "sha256": "58f99cc2d759163f4d8f6f539a8de575dabbbdb4d8509208f2cb7b0b3a488cb1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-execution-contract\\SKILL.md",
+    "bytes": 1240,
+    "sha256": "ff41afc78152723ade9e270b4070fb710fbce60f76118bf06bf1d05493375b33"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-execution-contract\\references\\contract.md",
+    "bytes": 1941,
+    "sha256": "06a0da5759e098c2346987b4924b11d0ad911e4b6b6e3cc18bea9e3df0c675d1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-execution-contract\\references\\examples.md",
+    "bytes": 3839,
+    "sha256": "4dce0b32a2e57e02bce504a0cee1e1c944d852d82568d8ea5c5ce77748692f18"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-package-project\\SKILL.md",
+    "bytes": 1150,
+    "sha256": "85f458e1e906579501e7d51f62272075a042952fe1f911c67ece5c23272d3aa7"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-package-project\\references\\contract.md",
+    "bytes": 2148,
+    "sha256": "de485bc19ee8db85437ce9f96296527a3927d974429ba930ff9cd3a45a41614f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-package-project\\references\\examples.md",
+    "bytes": 5271,
+    "sha256": "fad51bf08bbabdf5c81d38f26cab8748a9109b51b1fa15cb1ad15af3e1698a36"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-pd-bind\\SKILL.md",
+    "bytes": 1091,
+    "sha256": "cc9a7ba1d57cc9683fb6b98b9dd7fc27d4a09a59ca7ee50d62bad29c6ae9ac65"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-pd-bind\\references\\contract.md",
+    "bytes": 1997,
+    "sha256": "2cb187983be8b9b866959a42d0162b04ff17ed91d60007862d56f183f4eee913"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-pd-bind\\references\\examples.md",
+    "bytes": 2043,
+    "sha256": "8d9cee62855526ba862c86adebdee56d7cc20af4f2bf60134222b3fa697da475"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-pi-compile\\SKILL.md",
+    "bytes": 1125,
+    "sha256": "3b13ee356542178238cdd56f66e7507b3784d161765bf9fb8f55570bf2c96d27"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-pi-compile\\references\\contract.md",
+    "bytes": 1929,
+    "sha256": "2c28046adf5974e3acd1f153a3d680f66ac8084c20b576da1f2e1a98232e6f80"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-pi-compile\\references\\examples.md",
+    "bytes": 4933,
+    "sha256": "23115f0789ef34735d8199467417df2f1676cd85c966a416679f31277be21e58"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-profile-tailor\\SKILL.md",
+    "bytes": 1117,
+    "sha256": "8f2296cffe08d43aa193808ce165d217390de5e0e0ea049eb137f923ae7d10be"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-profile-tailor\\references\\contract.md",
+    "bytes": 1824,
+    "sha256": "6f87beab0f8e8859b7769ed220a6f6b21a8d323ea8f0889b1d95d600ac2df003"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-profile-tailor\\references\\examples.md",
+    "bytes": 1561,
+    "sha256": "cf01d69b947a5e1304ae9737f22ee4b133289adfe0674314de01c96f16a06069"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-route-intake\\SKILL.md",
+    "bytes": 1145,
+    "sha256": "53b0cb06062223c3cb279faaa1df055c180730638776b430af6f950f07d39ce1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-route-intake\\references\\contract.md",
+    "bytes": 2095,
+    "sha256": "3b2087c6490383981df68898c2ff3c897d12d9b125a8a4460e4e542699c72c5d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\pipd-ls-sp-public-skills\\skills\\pipd-route-intake\\references\\examples.md",
+    "bytes": 2287,
+    "sha256": "2b5973c1a9d546f86b16be8e1f057433eb6a1cd7cda45dd39385cfeaaccddc82"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-01.md",
+    "bytes": 767664,
+    "sha256": "95b6917cf61de46c3d99b3ae8d4a4680b9dc427c224d2448f1d0cc66a48eefe4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-02.md",
+    "bytes": 808950,
+    "sha256": "9bbf5ae1e750ddd43a1d5647f655d61d4d9cffe63d6742eb4429b7c83e98c926"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-03.md",
+    "bytes": 767828,
+    "sha256": "410a2003de2f0e002b3a5b4d18dd0ce2b571197c437c114a0bbbad03724a39b1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-04.md",
+    "bytes": 695700,
+    "sha256": "ec7d296dea36472cf617f21a421ad97a3b527321925fc81e3da04409e40574f8"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-05.md",
+    "bytes": 745192,
+    "sha256": "79d5dd52dc16e2813b58346439028dce3d5f0835a11057d8b2f8bf6f33971a9d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-06.md",
+    "bytes": 761850,
+    "sha256": "be46e7f17272c0c0487e97a19f0ff041178b6c2cdfa051c5d6d5d6dbe229be0a"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-07.md",
+    "bytes": 782721,
+    "sha256": "394fa6b8bae571c3f292bbb82d863203370eb9d6c800fd1724c92b92471188f2"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-08.md",
+    "bytes": 729566,
+    "sha256": "83a5436c40ad4badf28dd2176140a0e7ae83bb9b7e1fba119872b6d2ce0f263d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-09.md",
+    "bytes": 740535,
+    "sha256": "eb19bf27887af9b90203a33e90fd5b83b4fb1bbbda133748aa58939bbe1569d8"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-10.md",
+    "bytes": 726176,
+    "sha256": "39a5ca11787d584d314b2d753e50edf275bb81b7c0c9530471d588ba23966120"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-11.md",
+    "bytes": 740083,
+    "sha256": "0f36c4523ed3abb7c4842c865d9f3995c0d6a521c729332acb5b1662c7b6f951"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-12.md",
+    "bytes": 724954,
+    "sha256": "88fff58df3f3ce4c46826d25fe5351c8be3ce064a3cc9bec65565810b8d30e51"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-13.md",
+    "bytes": 760176,
+    "sha256": "dc496418832da26c8b1c056f4bc994fc4c87aad0e2954544ea4fbee1fbefd697"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-14.md",
+    "bytes": 740252,
+    "sha256": "2554aff14796afadcddfb2d1b51046548df5793414fd7515b2e2606f58e10943"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-15.md",
+    "bytes": 731051,
+    "sha256": "c0e581e1f4dfc35218fa629bee3b24e590e4f88385ac7d02aef691a8621d099c"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-16.md",
+    "bytes": 727974,
+    "sha256": "c0be59ff0262132bba171baac6b29d24381e010052a659eb8070f4e46ffaf0a1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-17.md",
+    "bytes": 752053,
+    "sha256": "b79d98b3d294e37ac0603168153ecb2feea63a3d8760e7ae472d219e6a46064e"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-18.md",
+    "bytes": 622913,
+    "sha256": "c2611049ebde19e7dc4f6f9e3db00c16fb9665e5759adc43afaa0943ed09e5fc"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-19.md",
+    "bytes": 714200,
+    "sha256": "5c41f6b6904ffeff0094e8be4c1da1a8882441c037ea9809e024b1f812d1ac78"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【1】SDLC_PRW_HLPE_20\\SDLC_PRW_HLPE_vol-20.md",
+    "bytes": 717747,
+    "sha256": "3bba84892ff9947c040f8d8e7c60e43187c29806efd22cf25508f92b261dd786"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-00_2026-10-07_r2_HIGH_RETENTION_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 251982,
+    "sha256": "be3a672ec20aa0e6b5e0e35097fc08de749bfe7f59f827d18e38aef67dd68ea4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-01_2026-10-07_r2_HIGH_RETENTION_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 177451,
+    "sha256": "b753f2e5cdd5598a818f8a113d57b7f815aeb3f1dfa061ce74c76bb3553ac8c7"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-02_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_SUBSTANTIVE_BODY (1).md",
+    "bytes": 1306240,
+    "sha256": "a021998dd3b63015e89af1dd40e0b413744a69b872da46c6bf5f4d92f7f23d0b"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-03_2026-10-07_r2_AUDIT_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 454167,
+    "sha256": "d89d82dcd2c8603ec6b86c5ec8c40845e4594bc181adf5272bd48a3de7c88f0f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-04_2026-10-07_r2_HIGH_RETENTION_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 181988,
+    "sha256": "fa64d84da3d747b183e4affff62f4d2fb86c80bb5075f5dd933c09b20caeddcf"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-05_2026-10-07_r2_HIGH_RETENTION_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 227894,
+    "sha256": "7b40584540c162cda6debfd09a4c04321416706acdb03a7a3c2b41383dc585f4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-06_2026-10-07_r2_HIGH_RETENTION_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 405028,
+    "sha256": "20e44ea4dd8e53c9b0a076ce861136bbea86f52687019307f6e995cd9079d303"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-07_2026-10-07_r2_HIGH_RETENTION_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 689563,
+    "sha256": "a68dae1c3670d07bcfa3476a1e37463c534594df5cd65d8dab0dca064b5a9fc1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-08_2026-10-07_r2_HIGH_RETENTION_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 197972,
+    "sha256": "e46caa7e440392a6cfa7a86421aead5bce8a2a229fec97b133429db6b6748e42"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\PIPD_LS_DOC-09_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 144948,
+    "sha256": "eaf0aefe2b4711c140fc3274223d88fdc38ad4ec2b7184f756a0f2471f3b0b54"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\藍圖\\PIPD 「canonical authority／生命週期」工程裁決.md",
+    "bytes": 17766,
+    "sha256": "4ae876f856850e4f657cfb1df9cb926b08bdc353af040c3ecdd92faa651a7dc8"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\藍圖\\PIPD_LS_canonical_standard.md",
+    "bytes": 209157,
+    "sha256": "6f6aafece90b34e33786647e14fee840f5424893995b3164cbb52953a5c4f14a"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\藍圖\\PIPD_LS_skeleton_2026-10-06_r2_FULL_REPAIR.md",
+    "bytes": 376599,
+    "sha256": "03bb3609dc67f85fa4b683a93736cf162e9047b6b253182aa3fdba11ba40cb28"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\藍圖\\PIPD-LS-SP_PIPD-EC_SGM_總藍圖_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 187925,
+    "sha256": "0a29095745c628728e6fd7eb5934ecede0368ed870dda9d2b8139ec67296c6b1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\藍圖\\Pre-Implementation_and_Pre-Dev_Lifecycle_Specification_總藍圖.md",
+    "bytes": 149077,
+    "sha256": "9a8323e5237c1555a76d9a75f706e3552d79c192915cc782b76b211c7f27d527"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【1】PIPD_LS\\藍圖\\Pre-Implementation-PKG  Pre-Dev-PKG 生命週期規格_總討論.md",
+    "bytes": 77326,
+    "sha256": "be1858e860092fb1751bf0524cd22b6939138b6835ce8f452bfc30894f945a95"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【2】SKILLS_PLUGIN\\SDLC_PRW_HLPE_SKILLS_PLUGIN_R2.md",
+    "bytes": 4708011,
+    "sha256": "afa73b3542fde82b1ac2134d41a351240004d6c81304c3ff22e6e76874201926"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【2】SKILLS_PLUGIN\\SWOF_ECP_SKILLS_PLUGIN_v2.0.1.md",
+    "bytes": 719549,
+    "sha256": "eddc399cfe9d4490aaf234bbfc4fa9debe57dfdccc7a01e4d13dd5f9198d4d3f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【2】SKILLS_PLUGIN\\SWOF_TQAEP_SKILLS_PLUGIN_v2.0.1.md",
+    "bytes": 481954,
+    "sha256": "728b6c6758ff6cb3345ba0dc9e9e8def6c589fd23a164eaabb89bfd1bc12049a"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-00.md",
+    "bytes": 594228,
+    "sha256": "89b60fde8b7bb93522c897a250a3ffbf9f2c4f91556493e74ee2da269710ecfe"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-01_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_SUBSTANTIVE_BODY.md",
+    "bytes": 984996,
+    "sha256": "4c468e38d461595f21cd4d696dd2b97b655a438d7c8ef2fa1fec29637f8e139f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-02_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 676216,
+    "sha256": "decf42108f693563b1127064864b891d233ace2cf63b33db8f8e57e5ef29e977"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-03_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 735475,
+    "sha256": "a8d61dc4ab3062f401427c0787f596093671c6e0d7408c6e924be3362423043f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-04_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 840568,
+    "sha256": "967c0a4906d735f7f0973987b6162993d8a87d88d8675d9bd1675f31b1055a77"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-05_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 295627,
+    "sha256": "b01b170519b1343c6f4593b4e039b28bb9b4f3f68dbd9c17be52b198d542ff94"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-06_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 307177,
+    "sha256": "073592099de22584e12b5ca892c52b298ccca2504f759e723c258a52c2b14dc9"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-07_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 736406,
+    "sha256": "213b49c53f060ea780657def96a22b7e2815a222726874187d154f844a5c9872"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-08_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 712350,
+    "sha256": "e93fe81371192b43c2b583423a33cfb728b6a6b99a7eef48ef19ff2516e18445"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-09_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 733299,
+    "sha256": "b2952652d511ff726fac0b7f80147f807d1624ad4392c682635aa5582e386197"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\PIPD-LS-SP_PIPD-PKG-10_2026-10-08_r2_HIGH_RETENTION_AUDIT_PATCHED_FULL_REPAIR_FULL_INTEGRATED_SUBSTANTIVE_BODY.md",
+    "bytes": 1099995,
+    "sha256": "e089fa095aa83f130be4846b478edc14bea9f410d4cc99ad52e4b6b5375391bd"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\藍圖\\PIPD-LS-SP_藍圖.md",
+    "bytes": 243577,
+    "sha256": "a751a9e91dc6d0b7914b0598519e5d7a0f7adaccb6704e9c7d2aa503f80b0d68"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\藍圖\\PIPD-LS-SP_PIPD-EC_SGM_總討論.md",
+    "bytes": 193385,
+    "sha256": "674eb471adca93532a1e24fca6459fb7ed6acdb73b59334f0c8448efee919ef7"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【3】PIPD-LS-SP_PIPD-PKG-00~PKG-10\\藍圖\\PIPD-LS-SP_PIPD-EC_SGM_總藍圖.md",
+    "bytes": 187925,
+    "sha256": "0a29095745c628728e6fd7eb5934ecede0368ed870dda9d2b8139ec67296c6b1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【4】升級方案\\PIPD-LS-SP_GPT外掛程式上架方案.md",
+    "bytes": 70937,
+    "sha256": "9152668513dda4c96ea8ca977c8f428c2ff148ebb1d2c3b7a11af224c1e70ab7"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【4】升級方案\\PIPD-LS-SP S4｜三合一小型升級\\PIPD-LS-SP S4｜三合一小型升級藍圖.md",
+    "bytes": 151834,
+    "sha256": "aca367e7d4aad7d44245c56c2ec3c9f164fc07852904078358b3be2ece01c2b4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【4】升級方案\\PIPD-LS-SP S4｜三合一小型升級\\討論\\PIPD-LS-SP S4｜三合一小型升級_總討論.md",
+    "bytes": 75578,
+    "sha256": "b110ec50340e82dbda322aa524c13f7d579d56a81a9427495107ccaefeeb22b4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【4】升級方案\\PIPD-LS-SP S4｜三合一小型升級\\討論\\PIPD-LS-SP S4｜三合一小型升級：Public Skills-only Plugin × 公開發行 × 極簡安裝體驗.md",
+    "bytes": 27300,
+    "sha256": "d7b5cc7e6b26ce5fcff62cefa2c92f4c1fe38da1c9415308b4243e8b1b05d92d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\PIPD-LS-SP\\【4】升級方案\\PIPD-LS-SP S4｜三合一小型升級\\討論\\PIPD-LS-SP S4｜Public Skills-only Plugin 新增子開發階段工程鑑定誤.md",
+    "bytes": 21947,
+    "sha256": "798e505e732a7857ea389f3ecfeddad0748472672fcabe4f52f05221684dfe20"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-01.md",
+    "bytes": 962618,
+    "sha256": "dfcf836a970cfa9c3b2c788e909bbc3f8147768a9878a36702573d8958f84b5f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-02.md",
+    "bytes": 981055,
+    "sha256": "482846baea2ad973fa1c06ddb4d7b479de4fe888221e80b3bbf6f49e20e3b14c"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-03.md",
+    "bytes": 1030407,
+    "sha256": "902d6f615b7ddd0898fab7171d14269e81797ae366804b5e78b5a817108bdca0"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-04.md",
+    "bytes": 988793,
+    "sha256": "c414390e3ba2442487b45e61d44e5bc1f8d8a40462fb09d011beaccf98fabadd"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-05.md",
+    "bytes": 1022164,
+    "sha256": "67becf5257b17f0d6199e81ff124c7fe53eb9b9226efb561c46410d865a04674"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-06.md",
+    "bytes": 1017377,
+    "sha256": "2b848aef90234cd791f3081675b8c1bf0f404d184103fdeb4e880c5e5455e61f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-07.md",
+    "bytes": 991838,
+    "sha256": "908d8fd2b3d3f48f8f3eeaad03c1b9bde953547f4e0b3f905efa4d34a38093d5"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-08.md",
+    "bytes": 1042436,
+    "sha256": "bb7985f9085d2a89319bb9f96a785a8aa32e7d2111a05f48c7569796f3881486"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-09.md",
+    "bytes": 1021894,
+    "sha256": "610543ad4b45ee84b2b3a2db32866e844879368873b12a6e7d75666db2c417cb"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-10.md",
+    "bytes": 1016365,
+    "sha256": "6cbd54743fba15b4cf7f1b98e22c8cdd86f4555ba6ecad96c910babd064a1b87"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-11.md",
+    "bytes": 991778,
+    "sha256": "181ec60137a0247075fdd9d11ce4e31c01964bc2f6a31024d4c00ebd7c2d8914"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-12.md",
+    "bytes": 986034,
+    "sha256": "6005ea669edf55e4d05aa83173e036a018b31f0da3141b74af8174f963cb60ed"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-13.md",
+    "bytes": 1016373,
+    "sha256": "7ff31616eebaccba9d252482467648ca859b840ef6c467cb55da68ebad0592e8"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-14.md",
+    "bytes": 1000342,
+    "sha256": "d4eb4f3410e5ccd24d55e951ed73996598d46c5dd54e970fdfbfdf56f28d2a4d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-15.md",
+    "bytes": 990013,
+    "sha256": "6bc6b4dfe0689519559e95e9010f9f89cd69208823b71349989482c2553ab664"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-16.md",
+    "bytes": 1015675,
+    "sha256": "e874c60419f9e4cb13a6ce98b209e096def84be041b8fadd80e3de4da0b8267c"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-17.md",
+    "bytes": 1004214,
+    "sha256": "5f38e258a77252ad07ae13372b526e9d0012511b0e6add6f9d0fde47a8c34d50"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-18.md",
+    "bytes": 1027252,
+    "sha256": "238975ebc8c1c3353c74529ad2d19a8ab5d47bdc6951242f0eb651f4447355b6"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-19.md",
+    "bytes": 1000759,
+    "sha256": "8a42db896dcaf17ac7787655438b7bf101372aa136b29695806594b0086a16d4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【2】PIPD-LS-SP\\_20\\PIPD-LS-SP_vol-20.md",
+    "bytes": 1019407,
+    "sha256": "b63b31b33471edfb023ba7d3052db17ea13fd203fdf7a89497bafac27e655440"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-01.md",
+    "bytes": 107358,
+    "sha256": "5f39f077e4995cbe3c5de4d849b7a712995bd80a61f1d9c04da65f01deab2da3"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-02.md",
+    "bytes": 97447,
+    "sha256": "f10bbb884bc753fb55cd0a16b65a7dd36ba648f00ffe517364a2742760834504"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-03.md",
+    "bytes": 100310,
+    "sha256": "72bac4d01f526b75d16ca3bc598b051a76142a55490b57a0328068312ba8202c"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-04.md",
+    "bytes": 88182,
+    "sha256": "1778354fd0842d9d51ef6bb892658b5bda2a16458d99eeb21446bec9f0b06232"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-05.md",
+    "bytes": 110036,
+    "sha256": "6f7886a4a7b9a21550b4d0be60ae19160a3ac51927e4cb853f607e618352402c"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-06.md",
+    "bytes": 63099,
+    "sha256": "d7af4b42b1d624b9e5bccb3a52446f80c43b24db87d2b030e39a2b2c02519bc5"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-07.md",
+    "bytes": 103800,
+    "sha256": "2bb7daa7ca33b744529ded47f1290ee78f57650f18c89f420b767692d8be4f81"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-08.md",
+    "bytes": 103487,
+    "sha256": "0a209dc48442fe38968af78e9727a147679f0867c88ad6d09da422672d8c717d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-09.md",
+    "bytes": 55771,
+    "sha256": "8c09c485b1f062bd2135185c338106098a7f81b8cadd47674fbd2a155fd0dd1d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-10.md",
+    "bytes": 102902,
+    "sha256": "6a072119d26280d0c9519348bbde24277c5f13a2d3c1cbd2fc8a29a7e0e6e7a4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-11.md",
+    "bytes": 100179,
+    "sha256": "dc56432420fa8df6ac0bd84ab3efd14c0c2f5a90b21a3fc1a34a95debfb94178"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-12.md",
+    "bytes": 98881,
+    "sha256": "b4a286d6919c586f1813687b6fc114d9e47ada352ced7331f1b473ceabfefeab"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-13.md",
+    "bytes": 96572,
+    "sha256": "42531a19694d91ca0208570aa1259069a2608bb28059ddbcfe737e67c259709f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-14.md",
+    "bytes": 98164,
+    "sha256": "e2424acc541d4cf8c73b74f9fba751ecec37202071ab0a5f68f695639ecfd5b9"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-15.md",
+    "bytes": 74185,
+    "sha256": "3fbb6cfcf9575e29e55dc8bf359d11c680bdde2fb301223fa1c72056d6567c6f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-16.md",
+    "bytes": 78734,
+    "sha256": "4e8ace239b66bf47450db61b467dbdece34bbe08d586890332eb26d5e25e4a60"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-17.md",
+    "bytes": 77119,
+    "sha256": "16815d1fc7b160178a2757708b753e37a8c3d53da1987e55b7ade3249ddcc76d"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-18.md",
+    "bytes": 56915,
+    "sha256": "a4b10335817d6b149d49e9cc5fa91f9f40e0e571dfe61b6fe9bf092c27dc3255"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-19.md",
+    "bytes": 101462,
+    "sha256": "a3b687a251817dd357d1c985318cbed21e8147bce4ae60d3f52c341a008745c6"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\_20\\OAEA_vol-20.md",
+    "bytes": 62837,
+    "sha256": "96bfa1f722b662c8f8221795e111f0085b4007827a86fa98a717bae7de8773c5"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【1】OAEA_藍圖\\OAEA_討論.md",
+    "bytes": 384080,
+    "sha256": "1fa747e81c0a5e7350f4f9e04b40d3550729a10fdcdf23a048e1f325ba94c145"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【1】OAEA_藍圖\\OAEA_藍圖_v3.0_r2.md",
+    "bytes": 865447,
+    "sha256": "0dfc1db96755273424667a2462c0424dbe5b1391e89cb005cb3d0cdfcac83ef1"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\SWOF_S2E_Stack_ECP_Execution_藍圖_2026-08-21_r2.md",
+    "bytes": 110982,
+    "sha256": "8c0e9f72084a97fd1e1b403e462fba27ec42cecb8c0469eedf603656f0ec2cb4"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-1_工具導入、功能檢測、實跑、驗收、交付.md",
+    "bytes": 43979,
+    "sha256": "4c52b745d175fb1c0f6265379a7bdce5d37716e8463f96fe3f6154c19849912e"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-10_Mission Execution OS Team.md",
+    "bytes": 36695,
+    "sha256": "99bb8d5f28f02df5ee3c523857f327f2e74882c73add079da25ea9ff50ba6b1b"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-2_OS／OS Team 級檢測、驗收與「工具安裝→交付」流程.md",
+    "bytes": 34407,
+    "sha256": "edcdbe1191d047abc05b0569e666004fc74c9c171e8af25779c9c0b19ccace85"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-3_自動化開發全週期 RBWI_PACK.md",
+    "bytes": 40844,
+    "sha256": "47281998a8114297db211063ff698d0cdd21b19a1133e3d5ff43e783f6d11458"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-4_PRW／RBWI 轉向 2026 主流 Agentic Coding 規格.md",
+    "bytes": 34839,
+    "sha256": "dc79726720af450f9f7b85b3cb188146d2ce474f0ae51d4efb62b33a13add121"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-5_SWOF Spec-to-Execution Stack ／Execution Control Pack .md",
+    "bytes": 38381,
+    "sha256": "8187189ff68e229572c7302afee3600c9962c894562471f7a7d84703eaf1f14f"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-6_SWOF Program Delivery Manager Profile .md",
+    "bytes": 35650,
+    "sha256": "012bbbb965ee79091d30ec922b8f7d17583bf0e36df7f0a2b4aaffa58ff421bf"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-7_Cross-Session Execution Fabric .md",
+    "bytes": 17626,
+    "sha256": "1a635179712c5d0cd60cf235d76a8d52e748729692f958305d84dc6c69ff05db"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-8_SWOF／Hermes × Codex CLI 模組化內嵌.md",
+    "bytes": 36302,
+    "sha256": "626782bc11bda733788f121fba92242ee6d9430e99ed035021ce8a814a12eea7"
+  },
+  {
+    "path": "C:\\Users\\user\\Downloads\\TPM\\【1】PIPD\\【3】OAEA\\【2】S2E_Stack_ECP_Execution\\討論&設計原意\\SWOF S2E Stack_討論-9_Multi-Harness Execution Fabric .md",
+    "bytes": 47681,
+    "sha256": "f3d566afec052251d16e23403837d20f5e87627acf1f5261f03e1a2c876498ba"
+  }
+]

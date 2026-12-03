@@ -1,0 +1,4 @@
+command=git --version
+exit=0
+git version 2.53.0.windows.1
+

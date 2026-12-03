@@ -1,0 +1,294 @@
+{
+  "observed_at": "2026-12-03T20:45:48.3732546+08:00",
+  "agent_id": "01a23bdb-d4cf-7b23-8894-4979febddfb7",
+  "review": "logical review not IV&V",
+  "workspace_alias": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace",
+  "workspace_actual": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace",
+  "catalog": {
+    "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe\\.agents\\plugins\\marketplace.json",
+    "sha256": "5d7709102cd5c3d6d89ce178bb8bd93a218ac5284b13b8cac692c330d5029d27",
+    "raw": "{\r\n  \"name\": \"pi-oaea-t02-marker-probe\",\r\n  \"plugins\": [\r\n    {\r\n      \"name\": \"probe-pi-maker\",\r\n      \"source\": 42\r\n    }\r\n  ]\r\n}\n"
+  },
+  "profile_config": {
+    "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile\\config.toml",
+    "sha256": "c9f397c1e72a2e7d38acbe5e1269d6fbb47c56297808e12397178a4a6b93988a",
+    "raw": "[marketplaces.pi-oaea-t02-marker-probe]\nsource_type = \"local\"\nsource = '\\\\?\\C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\.local\\marker-probe'\n"
+  },
+  "profile_entries": [
+    {
+      "relative_path": ".tmp",
+      "directory": true,
+      "link_type": null,
+      "target": null
+    },
+    {
+      "relative_path": "tmp",
+      "directory": true,
+      "link_type": null,
+      "target": null
+    },
+    {
+      "relative_path": "config.toml",
+      "directory": false,
+      "link_type": null,
+      "target": null
+    },
+    {
+      "relative_path": ".tmp\\marketplaces",
+      "directory": true,
+      "link_type": null,
+      "target": null
+    },
+    {
+      "relative_path": "tmp\\arg0-windows",
+      "directory": true,
+      "link_type": null,
+      "target": null
+    }
+  ],
+  "commands": [
+    {
+      "receipt": "01-version.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--version"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "02-help.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--help"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "03-plugin-help.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "plugin",
+        "--help"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "04-marketplace-help.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "plugin",
+        "marketplace",
+        "--help"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "05-marketplace-add-help.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "plugin",
+        "marketplace",
+        "add",
+        "--help"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "06-marketplace-list-help.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "plugin",
+        "marketplace",
+        "list",
+        "--help"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "07-plugin-list-help.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "plugin",
+        "list",
+        "--help"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "08-plugin-add-help.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "plugin",
+        "add",
+        "--help"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "09-marketplace-add-initial.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 1,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "10-marketplace-add-empty.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 1,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "11-marketplace-add-name.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 1,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "12-marketplace-add.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 1,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "13-marketplace-add.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 1,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "14-marketplace-add.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 1,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "15-marketplace-add.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "16-marketplace-add.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "add",
+        "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+        "--json"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "20-marketplace-list.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "marketplace",
+        "list",
+        "--json"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "21-plugin-list.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "list",
+        "--marketplace",
+        "pi-oaea-t02-marker-probe",
+        "--available",
+        "--json"
+      ],
+      "exit_code": 0,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    },
+    {
+      "receipt": "22-plugin-add.command.json",
+      "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+      "arguments": [
+        "--no-daemon",
+        "plugin",
+        "add",
+        "probe-pi-maker@pi-oaea-t02-marker-probe",
+        "--json"
+      ],
+      "exit_code": 1,
+      "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile"
+    }
+  ],
+  "consolidation_failures": [
+    "First attempt: PowerShell parse error, empty pipe element; script did not execute.",
+    "Second attempt: PowerShell case-insensitive variable collision produced invalid config read path; stopped during hashing before any writes. Neither attempt invoked Codex or modified fixtures."
+  ],
+  "scope": "No out-of-scope/global write observed. No complete global before/after audit; absence of global writes NOT_PROVEN. No Codex invocation during consolidation."
+}

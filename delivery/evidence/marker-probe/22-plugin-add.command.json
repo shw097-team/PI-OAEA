@@ -1,0 +1,17 @@
+{
+  "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+  "arguments": [
+    "--no-daemon",
+    "plugin",
+    "add",
+    "probe-pi-maker@pi-oaea-t02-marker-probe",
+    "--json"
+  ],
+  "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile",
+  "working_directory": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+  "started_at": "2026-12-03T20:39:30.3715826+08:00",
+  "finished_at": "2026-12-03T20:39:30.6294410+08:00",
+  "exit_code": 1,
+  "network": "Known local marketplace selector; discard proxies; stop on backend/network requirement",
+  "basis": "CLI add/list help; source=42 is preserved parser-negative fixture accepted by registration but plugin list returned empty"
+}

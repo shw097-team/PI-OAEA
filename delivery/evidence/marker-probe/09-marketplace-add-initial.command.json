@@ -1,0 +1,17 @@
+{
+  "executable": "C:\\Users\\user\\AppData\\Roaming\\npm\\codex.ps1",
+  "arguments": [
+    "--no-daemon",
+    "plugin",
+    "marketplace",
+    "add",
+    "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+    "--json"
+  ],
+  "CODEX_HOME": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-profile",
+  "working_directory": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\marker-probe",
+  "started_at": "2026-12-03T20:36:00.2202300+08:00",
+  "finished_at": "2026-12-03T20:36:00.4760647+08:00",
+  "exit_code": 1,
+  "network": "Local path only; discard proxies; no backend fallback permitted"
+}
