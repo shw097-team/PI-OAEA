@@ -1,5 +1,17 @@
 # PI-OAEA — construction checkpoint, not an MVP
 
+## Primary active MP
+
+- Sole active control: `delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md`
+  (`FINAL_ACTIVE`). Exact SHA-256 and bytes are in `delivery/MP_ENTRY.md`
+  and `delivery/MP/MP_FINALIZATION_RECEIPT.json`.
+- r2 is historical read-only; do not use it as a competing entry.
+- Product engineering remains **FAIL_CLOSED / HOLD**. MP acceptance is not
+  product acceptance.
+- Entry: `delivery/MP_ENTRY.md`; audit:
+  `delivery/MP/MP_AUDIT_EVIDENCE_v2026.12.03-r3.md`.
+
+
 **FAIL_CLOSED / HOLD. No usable four-plugin product or P01 outcome has been
 qualified.** T01/T02 are partial; T03–T05 were not started across the failed
 native Host-admission gate.

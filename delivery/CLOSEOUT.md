@@ -1,5 +1,17 @@
 # PI-OAEA｜本輪執行結案紀錄
 
+## 2026-12-03 MP finalization r3
+
+- Sole active MP: `delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md`
+  (`FINAL_ACTIVE`). Exact SHA-256 and bytes are in `delivery/MP_ENTRY.md`
+  and `delivery/MP/MP_FINALIZATION_RECEIPT.json`; they are not embedded here
+  to avoid a self-referential hash cycle.
+- This changes MP governance/entry only. Product engineering remains
+  `FAIL_CLOSED / HOLD`: T01/T02 partial, T03–T05 not executed, T06–T09 deferred.
+- Audit: `delivery/MP/MP_AUDIT_EVIDENCE_v2026.12.03-r3.md`. MP acceptance is
+  not product acceptance.
+
+
 **2026-12-03（Asia/Taipei）｜FAIL_CLOSED / HOLD**
 
 這是已實際執行的**部分工作與恢復交接**，不是 T01–T05 接受結案。

@@ -1,5 +1,18 @@
 # PI-OAEA｜可恢復交接
 
+## 2026-12-03 MP finalization r3
+
+- Sole active MP: `delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md`
+  (`FINAL_ACTIVE`). Exact SHA-256 and bytes are in `delivery/MP_ENTRY.md`
+  and `delivery/MP/MP_FINALIZATION_RECEIPT.json`.
+- The delegation envelope in MP §0.2 removes the second internal approval
+  loop; A/B/C lanes are executable, D is conditional on T01+T02, E is limited
+  to the authorized public repo.
+- Product remains `FAIL_CLOSED / HOLD`; this handoff does not change T01–T09
+  engineering status.
+- Audit: `delivery/MP/MP_AUDIT_EVIDENCE_v2026.12.03-r3.md`.
+
+
 **2026-12-03（Asia/Taipei）｜FAIL_CLOSED / HOLD**
 
 接收對象：具備合法 Host 管理權限的 Owner/Receiver，以及後續 Codex Main Agent。
