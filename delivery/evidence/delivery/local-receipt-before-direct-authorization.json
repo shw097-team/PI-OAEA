@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-03T12:49:42.8792609Z",
+  "verdict": "FAIL_CLOSED / HOLD",
+  "engineering": "T01/T02 partial; T03-T05 NOT_EXECUTED",
+  "local_repo": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\PI-OAEA",
+  "branch": "main",
+  "local_commit": "c365ad71ddfe1df6f6f6fc6a4aa715b98ed6bd72",
+  "working_tree": "CLEAN",
+  "remote": "NONE_CONFIGURED_OR_VERIFIED",
+  "github_token_read": false,
+  "github_process_started": false,
+  "original_sources_postimage": "144 checked, 0 mismatches",
+  "history_scan": "112 distinct blobs; 0 known-pattern findings; heuristic only",
+  "reports": [
+    {
+      "sha256": "ecefe80b0cbfea77fd76dc9885b9160672689b92b564d0ce8151047df13c5910",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\CLOSEOUT.md"
+    },
+    {
+      "sha256": "759bce1f45545a4933601c9b85dc8196ffe2c744798a806f0c35579bc054b8ca",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\HANDOFF.md"
+    }
+  ],
+  "first_blocking_invariant": "Native PEP provisioning service unavailable; script not executed",
+  "delivery_blocker": "Explicit credential-source/destination authorization required after execution-review rejection"
+}

@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-12-03T13:13:04.740615+00:00",
+  "kind": "LOCAL_REPORT_CONSISTENCY_NOT_PRODUCT_QUALIFICATION",
+  "original_sources_checked": 144,
+  "source_mismatches": 0,
+  "product_acceptances_qualified": 0,
+  "approved_na": 0,
+  "delivery_status": "HOLD_GITHUB_CREATE_HTTP_403",
+  "report_status_consistent": true,
+  "historical_raw_evidence_unchanged": true,
+  "engineering_admission": "NOT_PROVEN",
+  "remote_delivery": "NOT_VERIFIED"
+}

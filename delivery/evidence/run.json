@@ -66,10 +66,41 @@
   ],
   "delegation_evidence_ceiling": "ACTUAL_NATIVE_TOOL_IDS; NOT_PEP_ISOLATED_IVV",
   "github": {
-    "status": "HOLD_PERMISSION_REVIEW_REJECTED_BEFORE_PROCESS_START",
-    "token_read": false,
-    "identity": null,
-    "repository": null,
-    "remote_commit": null
-  }
+    "recorded_at": "2026-12-03T13:11:49.086962+00:00",
+    "status": "HOLD_GITHUB_CREATE_HTTP_403",
+    "direct_human_authorization": "RECEIVED_AND_USED_WITH_EXECUTION_APPROVAL",
+    "token_read": true,
+    "token_disclosed": false,
+    "token_persisted": false,
+    "token_committed": false,
+    "identity": {
+      "login": "shw097",
+      "id": 219498218
+    },
+    "target_repository": "shw097/PI-OAEA",
+    "target_host": "github.com",
+    "create_attempts": [
+      {
+        "interface": "gh repo create --private",
+        "result": "NONZERO_EXIT_DIAGNOSTICS_SUPPRESSED",
+        "reconciliation": "authenticated lookup HTTP 404"
+      },
+      {
+        "interface": "POST user/repos; private true",
+        "result": "HTTP_403",
+        "reconciliation": "authenticated lookup HTTP 404 at 2026-12-03T13:09:30.3192645Z"
+      }
+    ],
+    "specific_403_cause": "NOT_DETERMINED; do not infer token expiry, scope, policy or account restriction",
+    "repository_created": "NOT_CONFIRMED; authenticated lookup returned HTTP 404",
+    "push_attempted": false,
+    "remote_commit": null,
+    "remote_ref": null,
+    "remote_markdown_blobs_verified": false,
+    "git_remote_configured": false,
+    "engineering_status": "FAIL_CLOSED / HOLD; unchanged",
+    "next_action": "Account Owner must resolve GitHub creation denial; no alternate credentials, account or public repository"
+  },
+  "delivery_updated_at": "2026-12-03T13:11:49.086962+00:00",
+  "historical_github_status": "delivery/run-before-direct-authorization.json"
 }

@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-12-03T13:07:19.3317987Z",
+  "source": "Direct human message in current chat",
+  "scope": "Restricted process only: designated credential read for github.com identity and private PI-OAEA repository delivery",
+  "token_disclosure_permitted": false,
+  "token_persistence_permitted": false,
+  "token_commit_permitted": false,
+  "engineering_status": "HOLD unchanged",
+  "supersedes_permission_block_only": true,
+  "preserves": "approval-rejection.json historical evidence"
+}

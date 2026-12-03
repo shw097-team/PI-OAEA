@@ -43,7 +43,7 @@
 | G2 Native capability/policy | HOLD | `preflight/pep-attempt-1.txt` 至 `pep-attempt-4.txt`、`host-review.md` |
 | G3 Machine regression | NOT_EXECUTED | 沒有產品 validator/schema/test suite，零產品 PASS |
 | G4 Four skills + actual slice | NOT_EXECUTED | 沒有 qualified route 或實際 target outcome |
-| G5 Tool/delivery | PARTIAL/HOLD | 原生 delegation、實際 OpenSpec 成立；GitHub 憑證操作被拒，未上推 |
+| G5 Tool/delivery | PARTIAL/HOLD | 原生 delegation、實際 OpenSpec 成立；直接授權後身分確認成功，但 GitHub create HTTP 403，未上推 |
 
 Skeleton、T03-full、MVP、external release **分別全部未合格**。
 GitHub CI 未配置、未啟用、未驗證 protection；沒有把 local tooling PASS 代替 required CI。
@@ -114,17 +114,33 @@ service error 是兩條不同失敗，不能混用根因。
 - `openspec status` 的 planning `isComplete=true` 不代表施工 tasks 完成；
   原 tasks 仍保留未勾項。未 archive，避免把未完成施工包裝成完成。
 
-### GitHub 交付：進程啟動前被拒
+### GitHub 交付：直接授權後實跑，遠端 create HTTP 403
 
 GH CLI `2.106.0` 由官方固定版本 ZIP 下載到 W，checksum 與官方 metadata/清冊一致；
 archive SHA-256 `d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844`。
 沒有全域安裝、登入或改全域 credential helper。
 
-指定 credential 身分探測被 execution approval reviewer **拒絕建立進程**。
-原因是具體非標準 credential 來源與 authentication 目的需使用者直接明示確認。
-**token 未讀、未顯示、未保存、未傳給子代理；沒有 identity、Repo URL、
-remote ref/commit 或遠端 mutation。** 不改用其他憑證或工具繞過。
-證據：`diagnostics/github-approval-rejection.json`。
+較早的 credential 探測曾在進程建立前被 execution approval reviewer 拒絕，
+當時 token 未讀；原記錄 `diagnostics/github-approval-rejection.json` 保留為歷史。
+之後使用者直接明示允許指定 credential 來源及 github.com 交付目的，
+新的 execution approval 通過，受限交付進程才讀取並使用指定 token。
+**未顯示、保存、提交 token，也未傳給子代理；僅有進程內暫時環境變數，
+finally 清除。** 沒有登入持久化、全域 helper 修改或替代帳號。
+
+- authenticated identity：`shw097`，account ID `219498218`。
+- 目標：`shw097/PI-OAEA`；最初查詢 HTTP 404。
+- 第一次 `gh repo create --private` 非零；外部 diagnostics 未輸出或保存。
+  先重新查詢得到 HTTP 404，才切換標準 REST 建立介面，未盲目重試未知效果。
+- `POST user/repos`（`name=PI-OAEA`、`private=true`）實際回傳 **HTTP 403**。
+  未確定具體 scope、policy、expiry 或帳號限制原因，不猜測。
+- 最後 authenticated lookup（`2026-12-03T13:09:30.3192645Z`）仍為 HTTP 404；
+  **沒有確認建立 Repo，沒有 push 嘗試、remote commit/ref 或文件 blob 讀回。**
+  不提供猜測 Repo/permalink；403 後停止建立，不改用 public/其他帳號。
+
+本次 direct authorization 已滿足；當前不是「尚待同一句使用者授權」。
+需要帳號 Owner 解決 GitHub 建立拒絕後再做新的 existence/privacy/identity/
+export audit。非秘密 receipts：`evidence/delivery/status.json` 與同目錄個別記錄。
+工程 HOLD 及原 PEP blocker 不受本次身分確認成功影響。
 
 ## 5. 五維裁決
 
@@ -142,7 +158,7 @@ remote ref/commit 或遠端 mutation。** 不改用其他憑證或工具繞過�
 
 ## 6. 交付、候選身份與恢復
 
-- 這個 repo 僅為本地 checkpoint；local commit 由 Git 實際 `rev-parse HEAD` 讀回，
+- 這個 repo 仍僅為本地 checkpoint；GitHub 未確認建立、未 push。local commit 由 Git 實際 `rev-parse HEAD` 讀回，
   不在同一被提交文件內寫自己的 SHA。
 - `evidence/evidence-index.json` 保留 raw file identities；
   W 下原始證據原位保存，repo `delivery/evidence/` 是 allowlisted 副本。
@@ -156,7 +172,7 @@ remote ref/commit 或遠端 mutation。** 不改用其他憑證或工具繞過�
 - 最後 bounded logical review 的 FR-01 已由Main修正交接措辭：
   hash還原紀錄不含exit；exit 0屬還原後validate。
   原審查snapshot及finding保留，後續文字修改不冒稱已取得新的獨立背書。
-- 需要的 Host 恢復、GitHub 明示授權、後續 T06–T09 與精確 MVP r2
+- 需要的 Host 恢復、GitHub create 403 處理、後續 T06–T09 與精確 MVP r2
   回寫矩陣見 `HANDOFF.md`。
 
 **最終：工程 HOLD；原生 PEP HOLD；OpenSpec 工具子集已實證；

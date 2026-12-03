@@ -45,3 +45,4 @@
 - [x] 6.3 Save CLOSEOUT/HANDOFF and precise MVP-r2 evidence matrix.
 - [x] 6.4 Review local export allowlist and all existing history; this does not authorize private delivery.
 - [ ] 6.5 Read back actual private remote commit/ref and report exact status.
+- [x] 6.6 Record direct credential authorization and actual identity/create-denial/reconciliation; HTTP 403 is not delivery PASS.

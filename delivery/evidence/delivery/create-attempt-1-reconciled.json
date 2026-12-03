@@ -1,0 +1,8 @@
+{
+  "observed_at": "2026-12-03T13:08:35.8283276Z",
+  "operation": "gh repo create shw097/PI-OAEA --private",
+  "result": "NONZERO_EXIT_DIAGNOSTICS_SUPPRESSED",
+  "effect_reconciliation": "Subsequent authenticated repo lookup confirmed HTTP 404; remote absent",
+  "engineering_status": "HOLD unchanged",
+  "token_exported": false
+}

@@ -12,7 +12,7 @@
 - raw：`C:\Projects\Agent_Workspace\PI-OAEA_Workspace\evidence`
 - actual OpenSpec change：`pi-oaea-mvp-skeleton`，OpenSpec `2.0.0`。
 - 本地 Git branch：`main`；commit 請在該 repo `git rev-parse HEAD` 實讀。
-- **GitHub owner/URL/remote commit：未取得，不提供猜測連結。**
+- **已確認 GitHub owner `shw097`（ID `219498218`）；目標 `shw097/PI-OAEA` 建立 HTTP 403，後續 lookup 404。未確認建立 Repo、未 push，沒有可驗證的 Repo/commit/permalink。**
 - 四 functional packages、standalone 觸發、native composition/projection、P01/P02：
   均未合格、沒有可提供的產品安裝/使用命令。
 - marker 僅為無腳本候選資料探測，不是四個主 Plugin。
@@ -58,23 +58,30 @@ app runtime provisioning service is unavailable; refusing helper fallback
 長任務 durable provider/lease 若按原條款適用，仍須真正證明；
 Markdown checkpoint、普通 resume 或本次多 agent 都不自動滿足。
 
-### B. GitHub credential 權限
+### B. GitHub 建立拒絕：不是重複索取授權
 
-執行系統在 process 啟動前拒絕指定 credential 身分探測；token 未讀。
-不要換工具、換 token、搬 auth 或繞過審查。需要使用者直接明示：
+使用者已直接授權受限進程讀取指定 credential 檔案，
+新的 execution approval 通過。指定 token 已僅在受限進程內用於 github.com，
+沒有顯示、保存、提交或傳給子代理。較早「未啟動／未讀」記錄只描述原次失敗，
+以 `evidence/delivery/status.json` 為本次更新後狀態。
 
-> 我同意僅由受限交付進程讀取
-> `C:\Projects\Agent_Workspace\API KEY\GITHUB-REPO_SHW097-4.txt`，
-> 用於 `github.com` 身分確認及新建／上推私人 `PI-OAEA` Repo；
-> 不輸出、保存或提交 token。
+已確認 `shw097`，account ID `219498218`。
+`gh repo create --private` 非零後先 reconcile HTTP 404；
+標準 REST `POST user/repos` 的私人 Repo 建立嘗試回傳 **HTTP 403**；
+最後 authenticated lookup（`2026-12-03T13:09:30.3192645Z`）仍 HTTP 404。
+未確認 Repo 建立、未 push、沒有 remote commit/ref 或文件讀回。
+403 的具體 scope/policy/帳號原因未查明，不可宣稱 token invalid 或已過期。
 
-**不要把 token 值貼入聊天。** 得到直接授權後仍須通過實際 execution approval。
-先重做身份/存在性 preflight；若同名 Repo 已存在且無本任務建立證據，不覆寫。
-先審查 export allowlist、staged files 與全部待 push 歷史，再 create/private/push/readback。
-未知效果先 reconcile；不得把本地 commit 當遠端交付。
+由帳號 Owner 檢查並解決此 credential 的 GitHub 建立操作拒絕。
+**不要把 token 值貼入聊天。** 不需要重複已給的同一句直接授權；
+但後續仍須實際 execution approval，不能換帳號、搬登入或降低隱私。
+恢復時先重做 identity/存在性；若同名 Repo 已存在且無本任務建立證據，
+立即 HOLD、不覆寫。重新審查全部待 push 歷史及 clean current commit，
+再 create/private/push/readback；未知效果先 reconcile。
 
-W 的 `.local/delivery.ps1` 是待再審查的未執行交付候選，
-不是已驗證的成功交付流程，且沒有保存 secret。
+W 的 `.local/delivery.ps1` 已做有限 preflight/create 嘗試，未通過成功交付驗證；
+push/readback 分支仍未實跑。所有非秘密失敗 receipts 保留，
+不能把本地 commit 或 identity 成功當遠端交付。
 
 ## 3. 最小復現：僅已成功的工具範圍
 
@@ -121,7 +128,7 @@ Observed strict validation：exit 0；known-bad derived spec validation：exit 1
 | FIND-05 | MVP@r2 §5.1 L495–510、§13.2 L1391–1399 | OpenSpec 原 T07 conditional | MP 額外 scoped 指令；實跑 2.0.0 init/new/strict，bad 拒、exact restore 後通過 | 提前只管理 product change；planning complete 不等施工完成 | UPGRADE 候選限定文字：「產品施工 repo 可採 OpenSpec change 管理；PI/原驗收為唯一語義，P01 不裝；status 完成不得替代 tasks/evidence」 | D06/D09；T02；TST-26/27 適用子集；CR-10/11 | strict valid/bad/restore logs；不 archive、無全域 hooks | 本次 Owner scoped 操作採用；父本正式改文未核定 |
 | FIND-06 | MVP@r2 §3.5 L150–165、§12 L913–926 | 歷史 raw Public Skills 缺失 | source-review：56檔在場、48映射 destination hash 相符；缺 referenced owner approval、LICENSE/NOTICE 正文 | 歷史缺檔敘述過時，但內部一致不證 provenance/重分發權 | REPAIR 精確建議：「raw 候選已取得；來源認證、衍生批准、授權正文與全量 parity 仍未閉合；不 export donor」 | D02/D12；T01；A14；TST-36；CR-03/17/21 | 再驗 mapping+原批准/rights；保留舊正式包不變 | 有取得證據；權威/權利 HOLD |
 | FIND-07 | MVP@r2 §13.6 L1452–1495、§10.3 L869–878 | 原生多 agent 與真正 review isolation 可各自驗 | 兩個真實 subagents 平行回傳；`delegation.json`；外層 write scope 相同 | native dispatch 可觀測；logical review 不等 IV&V | KEEP；補寫「delegation 與強制 isolation 是兩個 predicate，不得互換」 | D03/D05；T02/T05；TST-17/30 | 回查 native task IDs+actual permission deny；不重標獨立接受 | logical review only |
-| FIND-08 | MVP@r2 §15.1 L1597–1604、§6.10 L2067–2087 | private deployment/readback 為實際外部效果 | GH portable v2.106.0 checksum成功；credential preflight被execution reviewer拒，進程未啟動 | 執行權限未到，不是 token invalid，也不能推定 Repo 不存在 | KEEP 部署/交付分界；REPAIR：「需對指定 secret 來源與 github.com 目的直接明示；未readback不填owner/URL/SHA」 | T08/T09；A11/A12/A14；CR-01/08；本輪G5 | explicit approval→identity→absence→safe create/push→exact ref/blob；未知效果reconcile | delivery HOLD；無遠端修改 |
+| FIND-08 | MVP@r2 §15.1 L1597–1604、§6.10 L2067–2087 | private deployment/readback 為實際外部效果 | GH portable v2.106.0 checksum成功；直接授權後identity shw097；REST create HTTP 403，reconcile lookup 404，未push | 原execution拒絕已由直接授權解除；當前是GitHub create拒絕，具體403原因未確定 | KEEP 部署/交付分界；REPAIR：「直接授權與遠端API permission為不同gate；可記已驗owner，不猜Repo/remote SHA；403後先reconcile再HOLD」 | T08/T09；A11/A12/A14；CR-01/08；本輪G5 | explicit approval→identity→absence→safe create/push→exact ref/blob；未知效果reconcile | delivery HOLD_HTTP_403；未確認建立，未push |
 | FIND-09 | MVP@r2 §14.4 L1575–1591 | 效益/成本用實測比較 | 只有工具 durationMs，無完成 Pilot/paired benchmark | 工具毫秒不是端到端時間/成本 | DEFER：不提供虛構節省比例、token費用或全產品可用性數字 | A13；TST-24/25；CR-14/15 | 後續同版同環境 paired measurement | NOT_MEASURED |
 | FIND-10 | MVP@r2 §10.1 L851–855、§7.1 L643–656 | raw refs 綁 exact bytes/hash | 首次 staging 有82檔 local/staged bytes不同，見 W `evidence/export-byte-normalization-before.json` | Git text/CRLF正規化會破壞raw evidence identity | REPAIR 工程設定：本repo `.gitattributes` 使用 `* -text`，重stage後逐blob核對；不改原oracle/source | D08；T01/T02；A14；TST-17/18 | staged/working bytes逐一相等才可commit；原始mismatch記錄保留 | 本地候選修補，非產品gate PASS |
 | FIND-11 | MVP@r2 §6.2 L620–637、§13.6 L1452–1495 | native catalog有效性由實際discovery證明 | marker metadata add/list成功，null/numeric source被接受；plugin list空、install not found | registration/parser接縫成功不代表source解析/載入成功；不據此斷言平台漏洞 | KEEP；REPAIR runbook：「凍結官方或實裝可證catalog結構，逐包discovery/loaded/trigger讀回；負樣本不得當有效catalog」 | D01/D03；T02/T04；A02/A03；TST-28/30/31；CR-04/05 | 修復catalog後另建有效候選，不覆寫raw負樣本；fresh-session/disable/restore仍待驗 | bounded probe HOLD；非T04 |
@@ -152,4 +159,4 @@ W-local profile、portable工具及 marker 候選原位保留供證據，不自�
 
 Reopen 條件：Host provisioning/PEP 有真實證據、必要 approval/currentness 有效，
 再重讀 checkpoint 與 actual effects、remaining budget，進行 affected-only
-re-admission/requalification。GitHub 交付是另一個明示權限前提，不能代替工程准入。
+re-admission/requalification。GitHub 直接明示授權已收到，但 create HTTP 403 仍阻擋交付；即使交付成功，也不能代替工程准入。

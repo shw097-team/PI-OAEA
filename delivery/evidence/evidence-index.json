@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-03T12:48:52.524248+00:00",
+  "recorded_at": "2026-12-03T13:13:04.740615+00:00",
   "items": [
     {
       "locator": "evidence/claim-repair.json",
@@ -23,6 +23,90 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
+      "locator": "evidence/delivery/create-attempt-1-reconciled.json",
+      "sha256": "ac94a1f2c7d03c00a39972d6c050445c8724267e47449086f0e15d941af74ea2",
+      "bytes": 339,
+      "mtime_utc_observed": "2026-12-03T13:08:35.853871+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/create-intent-eb993512-37b6-4c53-ab40-084c0c0e03b9.json",
+      "sha256": "ec65a8b9343d04d2b3bf38352c14bf2378c576c727b97cee6da7c106e70a51d6",
+      "bytes": 272,
+      "mtime_utc_observed": "2026-12-03T13:09:13.549508+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/direct-authorization.json",
+      "sha256": "1b31b3e58727887948c190c3edc9ccbdb9dd42b022b0d8e9419d130073bf60fb",
+      "bytes": 507,
+      "mtime_utc_observed": "2026-12-03T13:07:19.353459+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/evidence-index-before-direct-authorization.json",
+      "sha256": "5e167376afee69df4f524443008ee2248797ee69dab75245f44e1acb04e55e2e",
+      "bytes": 31156,
+      "mtime_utc_observed": "2026-12-03T12:48:52.849252+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/export-review-before-report-update.json",
+      "sha256": "e51f4dccc461b5da675bd359b341e1aa67182808628ce0230ef3824592ef1c3c",
+      "bytes": 22090,
+      "mtime_utc_observed": "2026-12-03T13:07:19.137652+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/failure-96854f18-fe38-477e-970a-d7fbc6185306.json",
+      "sha256": "3cb71526ce55439bba36e06876dae3e7c5977267816289318bca9e0703088957",
+      "bytes": 179,
+      "mtime_utc_observed": "2026-12-03T13:09:14.079318+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/local-receipt-before-direct-authorization.json",
+      "sha256": "5b98523d8e94ef9ec5ac3e039be4fd8b05e7f59317b160a87c8046686a53c66d",
+      "bytes": 1230,
+      "mtime_utc_observed": "2026-12-03T12:49:42.950250+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/local-report-check.json",
+      "sha256": "7628321877d1008f7d1ce6730469c028250a777324cd3ecafa163c2acb2b5cbb",
+      "bytes": 450,
+      "mtime_utc_observed": "2026-12-03T13:13:04.981618+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/preflight-76ca8072-74bd-4f71-90c4-622b100350ff.json",
+      "sha256": "08fffd8c13dad0087529b0fd8aa56f674ba0b98fef5a91d17117d43ac79deb9f",
+      "bytes": 212,
+      "mtime_utc_observed": "2026-12-03T13:09:30.830371+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/preflight.json",
+      "sha256": "08fffd8c13dad0087529b0fd8aa56f674ba0b98fef5a91d17117d43ac79deb9f",
+      "bytes": 212,
+      "mtime_utc_observed": "2026-12-03T13:09:30.825857+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/run-before-direct-authorization.json",
+      "sha256": "a32da5fe0de1bb54b91c663773eda681c1b75f87a445abdb2f424e036a2279e7",
+      "bytes": 3525,
+      "mtime_utc_observed": "2026-12-03T12:48:52.532249+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/status.json",
+      "sha256": "80e6bc9911b85a786b51a6460b304a07cce61bde8b656bb239ffe931a4d86379",
+      "bytes": 1355,
+      "mtime_utc_observed": "2026-12-03T13:11:49.093485+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
       "locator": "evidence/export-byte-normalization-before.json",
       "sha256": "de8f48ea69770a038b0f05338093da552df32bca830e1905f0f188c1f282d787",
       "bytes": 22368,
@@ -30,10 +114,10 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
-      "locator": "evidence/export-review.json",
-      "sha256": "1793c864878a5d5b542cc29861413ff1bb9780b6248f3c9ea903c8e949449e53",
-      "bytes": 21539,
-      "mtime_utc_observed": "2026-12-03T12:47:49.368249+00:00",
+      "locator": "evidence/export-review-precommit.json",
+      "sha256": "689fe820e8210e9a4f06d0401068b51e6781de50f3d1fabfd03cf934a21b1f9e",
+      "bytes": 21931,
+      "mtime_utc_observed": "2026-12-03T12:48:57.848249+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -485,6 +569,13 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
+      "locator": "evidence/preflight/openspec-after-delivery-hold.txt",
+      "sha256": "24839d2c6bfe72d8fba1cee0bc365141d13fe09dbb24f428ea279bd327c833aa",
+      "bytes": 667,
+      "mtime_utc_observed": "2026-12-03T13:13:04.610619+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
       "locator": "evidence/preflight/openspec-delivery-binding.json",
       "sha256": "70fd1a2f8a16d864f0876af3a8ab43cefa1ca86171f9ca6ec8c47f699be266f2",
       "bytes": 1202,
@@ -626,9 +717,9 @@
     },
     {
       "locator": "evidence/run.json",
-      "sha256": "a32da5fe0de1bb54b91c663773eda681c1b75f87a445abdb2f424e036a2279e7",
-      "bytes": 3525,
-      "mtime_utc_observed": "2026-12-03T12:48:52.532249+00:00",
+      "sha256": "69abd8f9105f2884fca4851d9acc484d0fe67967bf07560bcbca38996e8f9a38",
+      "bytes": 4912,
+      "mtime_utc_observed": "2026-12-03T13:11:49.095482+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -636,6 +727,13 @@
       "sha256": "c270f7dba9b0e75abc47bbb74d110f188233d622f2c89f2d4755c8904f5737e0",
       "bytes": 36933,
       "mtime_utc_observed": "2026-12-03T12:27:56.569526+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/source-postimage-delivery.json",
+      "sha256": "6f0d48056f07666fe58b8c4814f68d91107b39fd308b7a3bfd8ab7a178131110",
+      "bytes": 169,
+      "mtime_utc_observed": "2026-12-03T13:13:04.900617+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -652,5 +750,9 @@
       "mtime_utc_observed": "2026-12-03T12:31:15.728526+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     }
-  ]
+  ],
+  "mutable_external_views_excluded": [
+    "evidence/export-review.json"
+  ],
+  "exclusion_reason": "Post-commit audit is an external view; immutable pre-update snapshot is indexed"
 }

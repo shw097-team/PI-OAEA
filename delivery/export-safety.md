@@ -1,7 +1,12 @@
 # Local export boundary
 
-This checkpoint has no authorized or successful remote delivery. No GitHub
-credential process started. No remote or account identity is configured.
+Private delivery is human-authorized, but not successful. The restricted
+credential process ran only after direct authorization and execution approval.
+Authenticated owner is shw097 (account ID 219498218). Private creation returned
+HTTP 403; final authenticated repository lookup returned HTTP 404. No push
+was attempted; no remote commit/ref/blob or repository creation was verified.
+No Git remote is configured. Token bytes were never displayed, saved or committed.
+Historical pre-authorization records remain preserved and are not current status.
 
 The local staging allowlist is limited to `.gitignore`, `.gitattributes`,
 `README.md`, `docs/source-index.json`, `migration.md`, `openspec/` and
@@ -11,7 +16,7 @@ outside the export.
 
 The W-local audit `.local/scan_export.py` checks staged paths, reparse points,
 staged-versus-working bytes, known secret patterns, and existing Git-history
-blobs. It never reads the secret input. Its observed result is saved outside
+blobs, all tracked paths/bytes and historical paths. It never reads the secret input. Its observed result is saved outside
 the committed candidate in `W/evidence/export-review.json`; the final local
 commit receipt is also outside the candidate, avoiding self-hash cycles.
 
