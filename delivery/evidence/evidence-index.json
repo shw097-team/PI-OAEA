@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-03T13:32:21.090174+00:00",
+  "recorded_at": "2026-12-03T13:36:28.699583+00:00",
   "items": [
     {
       "locator": "evidence/claim-repair.json",
@@ -156,10 +156,10 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
-      "locator": "evidence/delivery-target/authorized-target.json",
-      "sha256": "4f349bba44294e9365e9884734613f071c9ae812788c42adaf0352d4c02eaa47",
-      "bytes": 980,
-      "mtime_utc_observed": "2026-12-03T13:29:19.957007+00:00",
+      "locator": "evidence/delivery-target/export-review-initial-push.json",
+      "sha256": "fbfe765b8a4af52ace818d1235da2f97cde8413c719713b11e88e2e2f628214c",
+      "bytes": 27274,
+      "mtime_utc_observed": "2026-12-03T13:33:23.057211+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -177,13 +177,6 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
-      "locator": "evidence/delivery-target/observed-target.json",
-      "sha256": "f2043ad39c4fda1c19273d3b0a360df206c4b8c4b8d50499479b8c54eaf2f15f",
-      "bytes": 442,
-      "mtime_utc_observed": "2026-12-03T13:29:19.312168+00:00",
-      "time_interpretation": "file metadata, not an invented command start time"
-    },
-    {
       "locator": "evidence/delivery-target/preflight-968862cf-6939-4b2b-aa76-1d56b705dde5.json",
       "sha256": "38eb0ef193b4d9d72f5d156511d5fb94fdb2c11147a4381fafea16802486faae",
       "bytes": 10166,
@@ -198,13 +191,6 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
-      "locator": "evidence/delivery-target/preflight.json",
-      "sha256": "4f349bba44294e9365e9884734613f071c9ae812788c42adaf0352d4c02eaa47",
-      "bytes": 980,
-      "mtime_utc_observed": "2026-12-03T13:29:19.967637+00:00",
-      "time_interpretation": "file metadata, not an invented command start time"
-    },
-    {
       "locator": "evidence/delivery-target/public-delivery-authorization.json",
       "sha256": "5753a543e3e56caa85b87edc0ce897296393f4b26206d1c9654e5c25a05a2402",
       "bytes": 737,
@@ -212,10 +198,38 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
-      "locator": "evidence/delivery-target/status.json",
-      "sha256": "c00daa0d14b9bf761220abfc31aaa296736635c3b14915b92d5932a08c6da582",
-      "bytes": 817,
-      "mtime_utc_observed": "2026-12-03T13:32:21.100823+00:00",
+      "locator": "evidence/delivery-target/public-export-review-initial-push.json",
+      "sha256": "2383ab09efc111545d11f6fe2efde3bf7753d67e7fe42b97b9cab411fd4f9375",
+      "bytes": 1338,
+      "mtime_utc_observed": "2026-12-03T13:33:23.488430+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/public-report-check.json",
+      "sha256": "4f9d204de1174dcb1c7128b62d61cfddf5b362ff178dc270abd5ceb24f522d47",
+      "bytes": 493,
+      "mtime_utc_observed": "2026-12-03T13:36:29.510244+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/push-b01ea798-c7bb-4b1e-af63-07565b30f42a.json",
+      "sha256": "d431be2687057dfd2356c22926fa23939aeffb96b00778e96c54b753d92fe6ad",
+      "bytes": 1839,
+      "mtime_utc_observed": "2026-12-03T13:34:22.137063+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/push-intent-030b3e45-1923-4e60-9fe5-1971810dded1.json",
+      "sha256": "dfff9322d069f6a30dab42425995f7c76f34d4c04bc8402e5a5805fb9653561a",
+      "bytes": 1059,
+      "mtime_utc_observed": "2026-12-03T13:34:16.630629+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/verified-checkpoint-4924c21bf59a.json",
+      "sha256": "d431be2687057dfd2356c22926fa23939aeffb96b00778e96c54b753d92fe6ad",
+      "bytes": 1839,
+      "mtime_utc_observed": "2026-12-03T13:34:22.136061+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -730,6 +744,13 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
+      "locator": "evidence/preflight/openspec-public-delivery-final.txt",
+      "sha256": "926a95b0f02f7467c84e5da8eb4fc2c52a7b30badf098b6fcd5cd18dacb4b74e",
+      "bytes": 637,
+      "mtime_utc_observed": "2026-12-03T13:36:29.341957+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
       "locator": "evidence/preflight/openspec-restore.txt",
       "sha256": "9e9266e0c56ea82511a6c90503bbdceb42cfe5012ee5ae491a19270b99e3851b",
       "bytes": 160,
@@ -829,9 +850,9 @@
     },
     {
       "locator": "evidence/run.json",
-      "sha256": "7213660267bdbbc719c0c86c256834f5c9922ffcee4f0c2a8fed116c8e4d2a7c",
-      "bytes": 4280,
-      "mtime_utc_observed": "2026-12-03T13:32:21.101823+00:00",
+      "sha256": "90647640c62e0b58db4b585b2ad850bb6939a0a31118ea6d1ce7c81eda5df7d9",
+      "bytes": 4780,
+      "mtime_utc_observed": "2026-12-03T13:36:28.724737+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -864,8 +885,14 @@
     }
   ],
   "mutable_external_views_excluded": [
+    "evidence/delivery-target/authorized-target.json",
+    "evidence/delivery-target/observed-target.json",
+    "evidence/delivery-target/preflight.json",
+    "evidence/delivery-target/push.json",
+    "evidence/delivery-target/readback.json",
+    "evidence/delivery-target/status.json",
     "evidence/export-review.json",
     "evidence/public-export-review.json"
   ],
-  "trace_export_policy": "Local network traces indexed by digest only; not copied to public candidate"
+  "policy": "Immutable snapshots indexed; current/final readback views external; network traces stay W-local"
 }

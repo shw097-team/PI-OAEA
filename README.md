@@ -29,3 +29,9 @@ See `delivery/PUBLIC_DELIVERY.md` and the current
 `delivery/evidence/delivery-target/status.json`.
 Earlier personal-repository creation failures are preserved historical evidence,
 not a current claim that this organization repository lacks push access.
+
+
+Verified public checkpoint: [`4924c21bf59aa7d11a77abb5be416166d73141b5`](https://github.com/shw097-team/PI-OAEA/commit/4924c21bf59aa7d11a77abb5be416166d73141b5), `main`.
+API/Git refs and both delivery-report blobs matched. A final reporting update
+is subsequently pushed and read back; its exact SHA is in the external final
+receipt, not recursively embedded into itself. Engineering remains HOLD.

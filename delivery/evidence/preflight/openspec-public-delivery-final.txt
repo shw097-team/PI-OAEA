@@ -1,0 +1,32 @@
+command: openspec validate pi-oaea-mvp-skeleton --strict --json --no-interactive
+exit: 0
+{
+  "items": [
+    {
+      "id": "pi-oaea-mvp-skeleton",
+      "type": "change",
+      "valid": true,
+      "issues": [],
+      "durationMs": 41
+    }
+  ],
+  "summary": {
+    "totals": {
+      "items": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "byType": {
+      "change": {
+        "items": 1,
+        "passed": 1,
+        "failed": 0
+      }
+    }
+  },
+  "version": "1.0",
+  "root": {
+    "path": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA",
+    "source": "nearest"
+  }
+}

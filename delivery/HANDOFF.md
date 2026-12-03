@@ -14,7 +14,9 @@
 - Repo ID `1482169343`；organization ID `261346351`；default branch `main`。
 - 已實讀 Public、可 push/admin、未 archived/disabled；乾淨 preflight 未見任何 heads。
 - 不再嘗試個人 `shw097/PI-OAEA`，不建立新 Repo、不改可見性、不強制覆寫。
-- **目前：公開交付已核定，等待 reviewed checkpoint push／exact ref 與兩份文件 blob 讀回。**
+- **目前：公開 checkpoint 已實際上推，API exact SHA、independent Git ref 與兩份文件 blobs 已讀回一致。**
+- 已驗 checkpoint：[`4924c21bf59aa7d11a77abb5be416166d73141b5`](https://github.com/shw097-team/PI-OAEA/commit/4924c21bf59aa7d11a77abb5be416166d73141b5)，`refs/heads/main`，Public；觀測時間 `2026-12-03T13:34:16.4976104Z`。
+- 這是本次文件更新前已驗證的 checkpoint，不冒稱文件自身的 SHA。最終 reporting commit/ref/blobs 以再次 push 後的 W-local／outputs 外部 receipt 為準，避免 self-hash cycle。
 - 工程仍 **FAIL_CLOSED / HOLD**；四功能包及 P01/P02 尚未合格。
 
 下方個人 Repo 的 403、較早「僅私人／未 push」記錄是歷史，不能當目前目標的
@@ -27,7 +29,7 @@ permission 結論。當前機器可讀交付 view：`evidence/delivery-target/st
 - raw：`C:\Projects\Agent_Workspace\PI-OAEA_Workspace\evidence`
 - actual OpenSpec change：`pi-oaea-mvp-skeleton`，OpenSpec `2.0.0`。
 - 本地 Git branch：`main`；commit 請在該 repo `git rev-parse HEAD` 實讀。
-- **當前交付：`shw097-team/PI-OAEA`（Public，使用者明示核定），`main`；尚待 push/readback。已驗證操作者 `shw097`，不是目標 Repo owner。**
+- **當前交付：`shw097-team/PI-OAEA`（Public，使用者明示核定），`main`；已驗checkpoint `4924c21bf59aa7d11a77abb5be416166d73141b5`，最終報告commit見外部receipt。已驗證操作者 `shw097`，不是目標 Repo owner。**
 - 四 functional packages、standalone 觸發、native composition/projection、P01/P02：
   均未合格、沒有可提供的產品安裝/使用命令。
 - marker 僅為無腳本候選資料探測，不是四個主 Plugin。
@@ -82,7 +84,7 @@ Markdown checkpoint、普通 resume 或本次多 agent 都不自動滿足。
 已驗 Repo ID `1482169343`、organization ID `261346351`、Public、main、
 push/admin、未 archived/disabled；乾淨 preflight 無 heads。只可 ordinary
 non-force `HEAD:refs/heads/main`；不改其他分支、tags、settings 或其他 Repo。
-目前等待審查後 push 與 API exact SHA + independent Git ref + Markdown blobs 讀回。
+已完成 checkpoint `4924c21bf59aa7d11a77abb5be416166d73141b5` 的 non-force push、API exact SHA + independent Git ref + Markdown blobs 讀回；本報告更新再經相同流程。
 
 W `.local/deliver_target.ps1` 專供此固定組織目標，不再用
 `.local/delivery.ps1` 建立個人 Repo。每次 push 必須重新通過 clean-current-commit
@@ -138,7 +140,7 @@ Observed strict validation：exit 0；known-bad derived spec validation：exit 1
 | FIND-05 | MVP@r2 §5.1 L495–510、§13.2 L1391–1399 | OpenSpec 原 T07 conditional | MP 額外 scoped 指令；實跑 2.0.0 init/new/strict，bad 拒、exact restore 後通過 | 提前只管理 product change；planning complete 不等施工完成 | UPGRADE 候選限定文字：「產品施工 repo 可採 OpenSpec change 管理；PI/原驗收為唯一語義，P01 不裝；status 完成不得替代 tasks/evidence」 | D06/D09；T02；TST-26/27 適用子集；CR-10/11 | strict valid/bad/restore logs；不 archive、無全域 hooks | 本次 Owner scoped 操作採用；父本正式改文未核定 |
 | FIND-06 | MVP@r2 §3.5 L150–165、§12 L913–926 | 歷史 raw Public Skills 缺失 | source-review：56檔在場、48映射 destination hash 相符；缺 referenced owner approval、LICENSE/NOTICE 正文 | 歷史缺檔敘述過時，但內部一致不證 provenance/重分發權 | REPAIR 精確建議：「raw 候選已取得；來源認證、衍生批准、授權正文與全量 parity 仍未閉合；不 export donor」 | D02/D12；T01；A14；TST-36；CR-03/17/21 | 再驗 mapping+原批准/rights；保留舊正式包不變 | 有取得證據；權威/權利 HOLD |
 | FIND-07 | MVP@r2 §13.6 L1452–1495、§10.3 L869–878 | 原生多 agent 與真正 review isolation 可各自驗 | 兩個真實 subagents 平行回傳；`delegation.json`；外層 write scope 相同 | native dispatch 可觀測；logical review 不等 IV&V | KEEP；補寫「delegation 與強制 isolation 是兩個 predicate，不得互換」 | D03/D05；T02/T05；TST-17/30 | 回查 native task IDs+actual permission deny；不重標獨立接受 | logical review only |
-| FIND-08 | MVP@r2 §15.1 L1597–1604、§6.10 L2067–2087 | private deployment/readback 為實際外部效果 | 操作者shw097已驗；使用者另指定shw097-team/PI-OAEA並明示Public交付；Repo ID/private=false/push/default main已讀回，pending push | 舊個人目標403與組織Repo push為不同權限；公開交付由後續直接授權核定 | KEEP 部署/交付分界；REPAIR：「直接授權與遠端API permission為不同gate；可記已驗owner，不猜Repo/remote SHA；403後先reconcile再HOLD」 | T08/T09；A11/A12/A14；CR-01/08；本輪G5 | explicit approval→identity→absence→safe create/push→exact ref/blob；未知效果reconcile | Public target admitted for delivery only；pending exact readback |
+| FIND-08 | MVP@r2 §15.1 L1597–1604、§6.10 L2067–2087 | private deployment/readback 為實際外部效果 | 操作者shw097已驗；使用者另指定shw097-team/PI-OAEA並明示Public交付；Repo ID/private=false/push/default main已讀回，已驗公開checkpoint 4924c21bf59a | 舊個人目標403與組織Repo push為不同權限；公開交付由後續直接授權核定 | KEEP 部署/交付分界；REPAIR：「直接授權與遠端API permission為不同gate；可記已驗owner，不猜Repo/remote SHA；403後先reconcile再HOLD」 | T08/T09；A11/A12/A14；CR-01/08；本輪G5 | explicit approval→identity→absence→safe create/push→exact ref/blob；未知效果reconcile | Public checkpoint exact ref/blobs已驗；工程HOLD；最終報告receipt外置 |
 | FIND-09 | MVP@r2 §14.4 L1575–1591 | 效益/成本用實測比較 | 只有工具 durationMs，無完成 Pilot/paired benchmark | 工具毫秒不是端到端時間/成本 | DEFER：不提供虛構節省比例、token費用或全產品可用性數字 | A13；TST-24/25；CR-14/15 | 後續同版同環境 paired measurement | NOT_MEASURED |
 | FIND-10 | MVP@r2 §10.1 L851–855、§7.1 L643–656 | raw refs 綁 exact bytes/hash | 首次 staging 有82檔 local/staged bytes不同，見 W `evidence/export-byte-normalization-before.json` | Git text/CRLF正規化會破壞raw evidence identity | REPAIR 工程設定：本repo `.gitattributes` 使用 `* -text`，重stage後逐blob核對；不改原oracle/source | D08；T01/T02；A14；TST-17/18 | staged/working bytes逐一相等才可commit；原始mismatch記錄保留 | 本地候選修補，非產品gate PASS |
 | FIND-11 | MVP@r2 §6.2 L620–637、§13.6 L1452–1495 | native catalog有效性由實際discovery證明 | marker metadata add/list成功，null/numeric source被接受；plugin list空、install not found | registration/parser接縫成功不代表source解析/載入成功；不據此斷言平台漏洞 | KEEP；REPAIR runbook：「凍結官方或實裝可證catalog結構，逐包discovery/loaded/trigger讀回；負樣本不得當有效catalog」 | D01/D03；T02/T04；A02/A03；TST-28/30/31；CR-04/05 | 修復catalog後另建有效候選，不覆寫raw負樣本；fresh-session/disable/restore仍待驗 | bounded probe HOLD；非T04 |

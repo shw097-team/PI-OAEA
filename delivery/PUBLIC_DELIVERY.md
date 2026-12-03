@@ -1,6 +1,6 @@
 # Public checkpoint delivery
 
-**Current: PUBLIC_DELIVERY_AUTHORIZED_PENDING_PUSH_READBACK. Engineering HOLD.**
+**Current: PUBLIC_CHECKPOINT_REMOTE_VERIFIED. Engineering HOLD.**
 
 - Explicit human target: `https://github.com/shw097-team/PI-OAEA`.
 - Repository ID: `1482169343`; organization ID: `261346351`; branch: `main`.
@@ -19,5 +19,12 @@
 The human explicitly authorized this public target after its visibility was
 confirmed. This supersedes the earlier private-target restriction only.
 Current delivery view: `evidence/delivery-target/status.json`.
-Exact final commit/ref and both report blobs require actual remote readback;
-no remote success is claimed by this pre-push document.
+Verified checkpoint: [`4924c21bf59aa7d11a77abb5be416166d73141b5`](https://github.com/shw097-team/PI-OAEA/commit/4924c21bf59aa7d11a77abb5be416166d73141b5), `refs/heads/main`.
+Readback at `2026-12-03T13:34:16.4976104Z` matched both API and Git SHA and the
+`delivery/CLOSEOUT.md` / `delivery/HANDOFF.md` Git blob IDs.
+The immutable receipt is in `evidence/delivery-target/verified-checkpoint-4924c21bf59a.json`.
+
+This document is a later reporting update, not a self-referential SHA claim.
+Its final commit/ref/blobs are read back again after push and saved outside the
+commit in the W-local receipt and delivered `outputs/REMOTE_RECEIPT.json`.
+No product qualification or formal release is inferred from GitHub delivery.

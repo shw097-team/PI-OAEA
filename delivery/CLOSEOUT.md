@@ -15,7 +15,9 @@
 - Repo ID `1482169343`；organization ID `261346351`；default branch `main`。
 - 已實讀 Public、可 push/admin、未 archived/disabled；乾淨 preflight 未見任何 heads。
 - 不再嘗試個人 `shw097/PI-OAEA`，不建立新 Repo、不改可見性、不強制覆寫。
-- **目前：公開交付已核定，等待 reviewed checkpoint push／exact ref 與兩份文件 blob 讀回。**
+- **目前：公開 checkpoint 已實際上推，API exact SHA、independent Git ref 與兩份文件 blobs 已讀回一致。**
+- 已驗 checkpoint：[`4924c21bf59aa7d11a77abb5be416166d73141b5`](https://github.com/shw097-team/PI-OAEA/commit/4924c21bf59aa7d11a77abb5be416166d73141b5)，`refs/heads/main`，Public；觀測時間 `2026-12-03T13:34:16.4976104Z`。
+- 這是本次文件更新前已驗證的 checkpoint，不冒稱文件自身的 SHA。最終 reporting commit/ref/blobs 以再次 push 後的 W-local／outputs 外部 receipt 為準，避免 self-hash cycle。
 - 工程仍 **FAIL_CLOSED / HOLD**；四功能包及 P01/P02 尚未合格。
 
 下方個人 Repo 的 403、較早「僅私人／未 push」記錄是歷史，不能當目前目標的
@@ -58,7 +60,7 @@ permission 結論。當前機器可讀交付 view：`evidence/delivery-target/st
 | G2 Native capability/policy | HOLD | `preflight/pep-attempt-1.txt` 至 `pep-attempt-4.txt`、`host-review.md` |
 | G3 Machine regression | NOT_EXECUTED | 沒有產品 validator/schema/test suite，零產品 PASS |
 | G4 Four skills + actual slice | NOT_EXECUTED | 沒有 qualified route 或實際 target outcome |
-| G5 Tool/delivery | PARTIAL/HOLD | 原生 delegation、實際 OpenSpec 成立；指定組織 Public 目標已核定並實讀，pending push/readback |
+| G5 Tool/delivery | PARTIAL/HOLD | 原生 delegation、實際 OpenSpec 成立；Public checkpoint `4924c21bf59a` 已push並驗API/Git ref與兩文件blobs；不等工程PASS |
 
 Skeleton、T03-full、MVP、external release **分別全部未合格**。
 GitHub CI 未配置、未啟用、未驗證 protection；沒有把 local tooling PASS 代替 required CI。
@@ -173,7 +175,7 @@ export audit。非秘密 receipts：`evidence/delivery/status.json` 與同目錄
 
 ## 6. 交付、候選身份與恢復
 
-- 這個 repo 是工程 HOLD checkpoint，當前將交付到已核定 Public 組織 Repo。local commit 由 Git 實際 `rev-parse HEAD` 讀回，
+- 這個 repo 是工程 HOLD checkpoint，已實際交付到核定 Public 組織 Repo；本次報告更新仍須再次push/readback。local commit 由 Git 實際 `rev-parse HEAD` 讀回，
   不在同一被提交文件內寫自己的 SHA。
 - `evidence/evidence-index.json` 保留 raw file identities；
   W 下原始證據原位保存，repo `delivery/evidence/` 是 allowlisted 副本。
@@ -191,7 +193,7 @@ export audit。非秘密 receipts：`evidence/delivery/status.json` 與同目錄
   回寫矩陣見 `HANDOFF.md`。
 
 **最終：工程 HOLD；原生 PEP HOLD；OpenSpec 工具子集已實證；
-GitHub 公開交付 pending readback。不能宣稱產品接受結案。**
+GitHub 公開 checkpoint 交付已實證；最終報告更新另讀回。不能宣稱產品接受結案。**
 
 ## 補記：使用者再次授權後的實際重試
 

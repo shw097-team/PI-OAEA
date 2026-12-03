@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-03T13:34:16.4976104Z",
+  "mode": "push",
+  "authorization": "Human explicitly authorized public delivery to this existing organization repository",
+  "visibility": "PUBLIC",
+  "authenticated_identity": {
+    "id": 219498218,
+    "login": "shw097"
+  },
+  "repository": {
+    "archived": false,
+    "default_branch": "main",
+    "disabled": false,
+    "full_name": "shw097-team/PI-OAEA",
+    "html_url": "https://github.com/shw097-team/PI-OAEA",
+    "id": 1482169343,
+    "owner": {
+      "id": 261346351,
+      "login": "shw097-team",
+      "type": "Organization"
+    },
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "private": false
+  },
+  "local_commit": "4924c21bf59aa7d11a77abb5be416166d73141b5",
+  "remote_heads_before": "",
+  "token_persisted": false,
+  "engineering_status": "HOLD unchanged; delivery is separate",
+  "operation": "ordinary non-force push; HEAD:refs/heads/main; no tags/deletions",
+  "branch": "main",
+  "commit": "4924c21bf59aa7d11a77abb5be416166d73141b5",
+  "ref": {
+    "object": {
+      "sha": "4924c21bf59aa7d11a77abb5be416166d73141b5",
+      "type": "commit",
+      "url": "https://api.github.com/repos/shw097-team/PI-OAEA/git/commits/4924c21bf59aa7d11a77abb5be416166d73141b5"
+    },
+    "ref": "refs/heads/main"
+  },
+  "git_ls_remote": "4924c21bf59aa7d11a77abb5be416166d73141b5\trefs/heads/main",
+  "files": [
+    {
+      "path": "delivery/CLOSEOUT.md",
+      "sha": "b247cac19e7cda601ad432f8eac9aeb7208b5810",
+      "size": 13114
+    },
+    {
+      "path": "delivery/HANDOFF.md",
+      "sha": "5cd3f5227b821faee98a60881234b0d761e94cd5",
+      "size": 15837
+    }
+  ],
+  "verdict": "REMOTE_PUBLIC_REF_AND_DOCUMENT_BLOBS_VERIFIED"
+}

@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-03T13:33:23.488430+00:00",
+  "kind": "AUTHORIZED_PUBLIC_CHECKPOINT_EXPORT_REVIEW_NOT_PRODUCT_QUALIFICATION",
+  "candidate_commit": "4924c21bf59aa7d11a77abb5be416166d73141b5",
+  "target": "shw097-team/PI-OAEA",
+  "repository_id": 1482169343,
+  "visibility": "PUBLIC_EXPLICITLY_AUTHORIZED",
+  "credential_input_read": false,
+  "history_objects_scanned": 188,
+  "history_blobs_scanned": 152,
+  "source_full_byte_hashes_excluded": 143,
+  "source_corpus_and_donor_raw_exported": false,
+  "local_locator_history_blobs_reviewed": 65,
+  "locator_disposition": "Local source/workspace/credential-file paths in historical recovery logs are metadata, not credential values. They use generic local account 'user' and the already authorized GitHub identity; retained to preserve exact evidence under explicit public checkpoint authorization. No auth caches, profiles, binaries or original source files are tracked.",
+  "diagnostic_trace_disposition": "Network diagnostic traces remain W-local; only clean allowlisted receipts exported",
+  "findings": [],
+  "safe_for_authorized_public_checkpoint": true,
+  "ceiling": "Known-pattern scanning + allowlisted paths + full-source-hash exclusion; not proof of all possible secrets or third-party rights",
+  "engineering_status": "HOLD unchanged; no product/release acceptance"
+}

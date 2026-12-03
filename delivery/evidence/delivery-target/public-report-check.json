@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-03T13:36:28.699583+00:00",
+  "kind": "FINAL_PUBLIC_REPORT_CONSISTENCY_NOT_PRODUCT_QUALIFICATION",
+  "original_sources_checked": 144,
+  "source_mismatches": 0,
+  "product_acceptances_qualified": 0,
+  "approved_na": 0,
+  "openspec_strict_exit": 0,
+  "verified_checkpoint": "4924c21bf59aa7d11a77abb5be416166d73141b5",
+  "api_git_ref_and_two_report_blobs_match": true,
+  "final_reporting_commit_receipt": "External readback after next push, avoiding self-hash cycle"
+}
