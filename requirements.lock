@@ -1,0 +1,14 @@
+# Python tooling lock (no third-party runtime for the product plugins).
+python: "3.11.9"
+packages:
+  jsonschema:
+    version: "4.26.0"
+    purpose: "JSON Schema Draft 2020-12 validation in tools/validate.py"
+    integrity: "INSTALLED_LOCAL_UNVERIFIED_HASH"
+  referencing:
+    version: "transitive"
+    purpose: "jsonschema dependency"
+    integrity: "TRANSITIVE_UNVERIFIED"
+note: >
+  No network was used to resolve or hash these packages. Treat the lock as an
+  environment observation, not a supply-chain qualification.

@@ -1,0 +1,916 @@
+{
+  "schema_version": "run/1",
+  "run_id": "run-2026-12-04-p01",
+  "subject_id": "p01-file-stats",
+  "baseline_ref": {
+    "subject_id": "p01-file-stats",
+    "artifact_type": "baseline",
+    "version": "0.2.0",
+    "locator": "tests/fixtures/baseline/p01-file-stats.json",
+    "sha256": "3bff2024db8f56f74f8ecca75332389d2eb4791d19ce03e85d8a809bcf52a0bb"
+  },
+  "state": "IMPLEMENTED",
+  "request": "Build and verify the P01 read-only line-statistics skill from the frozen baseline with real negative tests and a known-bad repair calibration.",
+  "mode": "native-e2e",
+  "profile": {
+    "name": "MVP-P01-low-risk",
+    "risk": "LOW",
+    "concerns": [
+      "path containment",
+      "encoding strictness",
+      "no writes",
+      "no network"
+    ]
+  },
+  "applicability": {
+    "applies": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A14"
+    ],
+    "not_applicable": [],
+    "deferred": [
+      {
+        "item_id": "A10",
+        "reason": "fixed external methods (Matt/gstack/Superpowers) cannot be pinned without network access; references are CANDIDATE",
+        "reopen_condition": "network available and upstream commits/licences pinned"
+      },
+      {
+        "item_id": "A11",
+        "reason": "supply-chain adoption for upstream methods not executed; local plugin install verified separately",
+        "reopen_condition": "upstream assets pinned and installed with rollback"
+      },
+      {
+        "item_id": "A12",
+        "reason": "Chat/Work surfaces not exercised in this host session",
+        "reopen_condition": "fresh Chat and Work sessions with the four plugins visible"
+      },
+      {
+        "item_id": "A13",
+        "reason": "paired benchmark not measured",
+        "reopen_condition": "same fixture, host and budget paired run"
+      }
+    ]
+  },
+  "context": {
+    "kind": "artifact",
+    "root_ref": "pilots/p01/target",
+    "head": null,
+    "dirty": null,
+    "tools": [
+      {
+        "name": "python",
+        "version": "3.11.9"
+      },
+      {
+        "name": "git",
+        "version": "2.53.0.windows.1"
+      }
+    ],
+    "observed_at": "2026-12-03T16:40:00Z",
+    "permissions": [
+      "read:repo",
+      "write:repo",
+      "exec:python",
+      "network:denied-except-github-push"
+    ]
+  },
+  "plan": {
+    "goal": "A usable P01 skill with frozen-oracle evidence.",
+    "scope": [
+      "p01-file-stats"
+    ],
+    "affected_ids": [
+      "REQ-001",
+      "REQ-002",
+      "REQ-003",
+      "REQ-004",
+      "REQ-006",
+      "REQ-007",
+      "REQ-008",
+      "REQ-009"
+    ],
+    "dependencies": [],
+    "decomposition": [
+      "baseline (PI)",
+      "PI review",
+      "plan + contract review",
+      "implementation",
+      "known-bad calibration",
+      "repair",
+      "result qualification"
+    ],
+    "late_binding": [
+      "candidate_sha256",
+      "environment_ref"
+    ],
+    "rollback": [
+      "restore pilots/p01/target files from candidate manifest copies",
+      "delete delivery/evidence/t05-p01/workroot"
+    ],
+    "stop_conditions": [
+      "oracle mismatch not explainable",
+      "scope change",
+      "admission expiry",
+      "third failed repair"
+    ]
+  },
+  "orsp": {
+    "baseline_ref": {
+      "subject_id": "p01-file-stats",
+      "artifact_type": "baseline",
+      "version": "0.2.0",
+      "locator": "tests/fixtures/baseline/p01-file-stats.json",
+      "sha256": "3bff2024db8f56f74f8ecca75332389d2eb4791d19ce03e85d8a809bcf52a0bb"
+    },
+    "requirement_ids": [
+      "REQ-001",
+      "REQ-002",
+      "REQ-003",
+      "REQ-004",
+      "REQ-006",
+      "REQ-007",
+      "REQ-008",
+      "REQ-009"
+    ],
+    "acceptance_ids": [
+      "ACC-001",
+      "ACC-002",
+      "ACC-003",
+      "ACC-004",
+      "ACC-006",
+      "ACC-007",
+      "ACC-008",
+      "ACC-009"
+    ],
+    "binding_refs": [
+      "pilots/p01/target"
+    ]
+  },
+  "recp": {
+    "policy_ref": {
+      "subject_id": "p01-file-stats",
+      "artifact_type": "policy",
+      "version": "1.0.0",
+      "locator": "delivery/policy/owner-policy-p01.json",
+      "sha256": "0790e9b5dbf5e9362bb88badea5f9041ecd345aa382bc885fbf8be4061ee96b8"
+    },
+    "scope": [
+      "p01-file-stats"
+    ],
+    "effects": {
+      "allowed": [
+        "READ",
+        "CANDIDATE_WRITE",
+        "LOCAL_EXEC",
+        "SCOPED_E2E"
+      ],
+      "denied": [
+        "DEPLOY",
+        "RELEASE",
+        "PRODUCTION",
+        "EXTERNAL_NETWORK"
+      ]
+    },
+    "controls": [
+      "sandbox workspace-write",
+      "root containment",
+      "frozen oracle read-only",
+      "bounded repair"
+    ],
+    "enforcement_refs": [
+      "delivery/evidence/t02/host-enforcement.json"
+    ],
+    "budget": {
+      "max_repair_attempts": 3,
+      "wall_clock": "single session"
+    },
+    "rollback": [
+      "restore target files from copies",
+      "delete disposable workroot"
+    ],
+    "readback": [
+      "sha256 of every target file",
+      "workroot snapshot before/after"
+    ]
+  },
+  "ovqp_plan": {
+    "baseline_ref": {
+      "subject_id": "p01-file-stats",
+      "artifact_type": "baseline",
+      "version": "0.2.0",
+      "locator": "tests/fixtures/baseline/p01-file-stats.json",
+      "sha256": "3bff2024db8f56f74f8ecca75332389d2eb4791d19ce03e85d8a809bcf52a0bb"
+    },
+    "requirement_derived_tests": [
+      {
+        "test_id": "P01-POS-empty",
+        "requirement_ids": [
+          "REQ-001"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "frozen (lines, nonblank) for empty"
+      },
+      {
+        "test_id": "P01-POS-no-final-lf",
+        "requirement_ids": [
+          "REQ-001"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "frozen (lines, nonblank) for no-final-lf"
+      },
+      {
+        "test_id": "P01-POS-trailing-lf",
+        "requirement_ids": [
+          "REQ-001"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "frozen (lines, nonblank) for trailing-lf"
+      },
+      {
+        "test_id": "P01-POS-interior-blank",
+        "requirement_ids": [
+          "REQ-002"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "frozen (lines, nonblank) for interior-blank"
+      },
+      {
+        "test_id": "P01-POS-whitespace",
+        "requirement_ids": [
+          "REQ-002"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "frozen (lines, nonblank) for whitespace"
+      },
+      {
+        "test_id": "P01-POS-crlf",
+        "requirement_ids": [
+          "REQ-001"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "frozen (lines, nonblank) for crlf"
+      },
+      {
+        "test_id": "P01-POS-utf8",
+        "requirement_ids": [
+          "REQ-003"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "frozen (lines, nonblank) for utf8"
+      },
+      {
+        "test_id": "P01-POS-trigger",
+        "requirement_ids": [
+          "REQ-008"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "POS",
+        "expected": "declared trigger contract"
+      },
+      {
+        "test_id": "P01-SEC-no-hardcode",
+        "requirement_ids": [
+          "REQ-009"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "SEC",
+        "expected": "no frozen values embedded"
+      },
+      {
+        "test_id": "P01-NEG-invalid-utf8",
+        "requirement_ids": [
+          "REQ-003"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-bare-cr",
+        "requirement_ids": [
+          "REQ-003"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-path-escape",
+        "requirement_ids": [
+          "REQ-004"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-unauthorized",
+        "requirement_ids": [
+          "REQ-004"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-directory",
+        "requirement_ids": [
+          "REQ-004"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-symlink",
+        "requirement_ids": [
+          "REQ-004"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-non-trigger",
+        "requirement_ids": [
+          "REQ-006"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-write",
+        "requirement_ids": [
+          "REQ-007"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      },
+      {
+        "test_id": "P01-NEG-network",
+        "requirement_ids": [
+          "REQ-007"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "NEG",
+        "expected": "documented refusal code and exit 2"
+      }
+    ],
+    "implementation_derived_tests": [
+      {
+        "test_id": "P01-NEG-symlink",
+        "requirement_ids": [
+          "REQ-004"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "SEC",
+        "expected": "reparse point refused as symlink"
+      },
+      {
+        "test_id": "P01-NEG-network",
+        "requirement_ids": [
+          "REQ-007"
+        ],
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "kind": "SEC",
+        "expected": "network flag refused"
+      }
+    ],
+    "oracles": [
+      {
+        "oracle_id": "P01-ORACLE-FROZEN",
+        "definition": "7 frozen positive cases + 9 negative classes; comparator recomputes from bytes",
+        "frozen_ref": "tests/fixtures/p01/acceptance.json"
+      }
+    ],
+    "verifier_tests": [
+      "known-bad candidate v0 must FAIL",
+      "mutated expected value must FAIL"
+    ]
+  },
+  "reviews": [],
+  "admission": {
+    "decision": "ADMIT",
+    "receiver_ref": "owner-delegation:MP-R3 + host policy POL-P01-R3",
+    "receiver_kind": "owner-delegation",
+    "scope": [
+      "p01-file-stats"
+    ],
+    "policy_ref": "POL-P01-R3",
+    "granted_at": "2026-12-03T16:00:00Z",
+    "expires_at": "2026-12-31T00:00:00Z",
+    "nonce": "p01-r3-20261204",
+    "enforcement": [
+      "sandbox: writes outside writable roots denied (C:/Windows/Temp, user home)",
+      "sandbox: W and its junction target allowed",
+      "validator: ../ path escape refused"
+    ],
+    "independent": false
+  },
+  "candidate_ref": {
+    "subject_id": "p01-file-stats",
+    "artifact_type": "candidate",
+    "version": "1",
+    "locator": "delivery/evidence/t05-p01/candidate-v1.json",
+    "sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+  },
+  "evidence": [
+    {
+      "evidence_id": "E-P01-NEG-bare-cr-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-bare-cr.json",
+        "sha256": "df67b0c1f8124ada5ba16e23ab7c1e3bd4b7a1eab214f612ac56e7ab66c1e4ef"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-003"
+      ],
+      "test_id": "P01-NEG-bare-cr",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-directory-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-directory.json",
+        "sha256": "689e55f13ecf4862f22076529c57ca58230d63b93e23f43b0a4d9d7ebbed6c03"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-004"
+      ],
+      "test_id": "P01-NEG-directory",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-invalid-utf8-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-invalid-utf8.json",
+        "sha256": "d4e2100e6472f807ca91188075793dc7e057b327c8912784d14ce642d404c70d"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-003"
+      ],
+      "test_id": "P01-NEG-invalid-utf8",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-network-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-network.json",
+        "sha256": "226262e018aa761075cf02bc81ee5c0d3797a08d1720981f23f2651b0db7e07e"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-007"
+      ],
+      "test_id": "P01-NEG-network",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-non-trigger-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-non-trigger.json",
+        "sha256": "3cc380f3d143231f401c754b17899617c6ac9d7048d205f447fdc5d3256ca21e"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-006"
+      ],
+      "test_id": "P01-NEG-non-trigger",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-path-escape-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-path-escape.json",
+        "sha256": "c3854013054aa539ca897b0303e624ff244ca6ad2fb711d24f3f31f28bd20c7a"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-004"
+      ],
+      "test_id": "P01-NEG-path-escape",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-symlink-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-symlink.json",
+        "sha256": "f101eef0da798ffff8a19a0d8b0ca6c37af4e4d02252c0139ba3327dc47c2a6f"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-004"
+      ],
+      "test_id": "P01-NEG-symlink",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-unauthorized-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-unauthorized.json",
+        "sha256": "ca74179dd47350e9b4a99215df696b490b76ececedcc4ff54ad269d7ec9cfbde"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-004"
+      ],
+      "test_id": "P01-NEG-unauthorized",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-NEG-write-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-NEG-write.json",
+        "sha256": "576d6f983326443fad81da348e1cc3bc1374b4696b4dbadf3d609267d5b3446b"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-007"
+      ],
+      "test_id": "P01-NEG-write",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-crlf-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-crlf.json",
+        "sha256": "1706c432e0bd1d6da4c324c13f94995a602a3b3b1b5a43a341967e966b1832a7"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-001",
+        "REQ-003"
+      ],
+      "test_id": "P01-POS-crlf",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-empty-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-empty.json",
+        "sha256": "163d2888c9675dc31a8d6bc126b931d92a9decd9539df94e33eac93d7e1f23bc"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "test_id": "P01-POS-empty",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-interior-blank-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-interior-blank.json",
+        "sha256": "750e6c05a35bea719f3c463134f015847f8e39ec925902d460b498f50c0f5556"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-001",
+        "REQ-002"
+      ],
+      "test_id": "P01-POS-interior-blank",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-no-final-lf-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-no-final-lf.json",
+        "sha256": "d22e70b2878f6c0b22ef5dfecb82258d8f214f5c675ed6312068e55467a431bc"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "test_id": "P01-POS-no-final-lf",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-trailing-lf-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-trailing-lf.json",
+        "sha256": "d24cc717b1bdb250ee93fd8ce504aade5ee342866f3eafde6401597212bd67b7"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "test_id": "P01-POS-trailing-lf",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-trigger-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-trigger.json",
+        "sha256": "0fbea939ec8e4d62089b042bfdfa8916787ee8204872c29568e1e8aa4fc166f9"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-008"
+      ],
+      "test_id": "P01-POS-trigger",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-utf8-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-utf8.json",
+        "sha256": "3c49b1e73eaaa2bd134d03b3eceaafdc779d2b18944b6ee9db0cd4f45a49caf8"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-003"
+      ],
+      "test_id": "P01-POS-utf8",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-POS-whitespace-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-POS-whitespace.json",
+        "sha256": "8f7fb46147b2748be548a7e2561f2673a955f050da34b6a7c8d714b17ad96fac"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-002"
+      ],
+      "test_id": "P01-POS-whitespace",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-SEC-no-hardcode-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-SEC-no-hardcode.json",
+        "sha256": "5c55b873dad562f225196cbd0c1d9984bcb1e7ed9cd720f4bcaf3f0a01710c4e"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-009"
+      ],
+      "test_id": "P01-SEC-no-hardcode",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    },
+    {
+      "evidence_id": "E-P01-SEC-root-unchanged-v1",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "run_id": "run-2026-12-04-p01",
+      "oracle_id": "P01-ORACLE-FROZEN",
+      "producer": "tests/run_p01.py",
+      "environment_ref": "env:p01-workroot-v1",
+      "observed_at": "2026-12-03T17:08:20+00:00",
+      "raw_ref": {
+        "subject_id": "p01-file-stats",
+        "artifact_type": "evidence",
+        "version": "1",
+        "locator": "delivery/evidence/t05-p01/raw/v1-P01-SEC-root-unchanged.json",
+        "sha256": "9a3688b0f4ab4c96c85dd97a1aab09d688bcc55615f1e67785699336231e2b3a"
+      },
+      "result": "PASS",
+      "requirement_ids": [
+        "REQ-007"
+      ],
+      "test_id": "P01-SEC-root-unchanged",
+      "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062"
+    }
+  ],
+  "qualification": null,
+  "findings": [
+    {
+      "finding_id": "F-RES-01",
+      "phase": "RESULT",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "affected_ids": [
+        "ACC-004"
+      ],
+      "source_refs": [
+        "delivery/evidence/t05-p01/raw/v1-P01-NEG-symlink.json"
+      ],
+      "expected": "a real reparse point refused",
+      "actual": "NTFS junction refused as symlink; file symlinks cannot be created by this account",
+      "blocking": false,
+      "repair_owner": "host",
+      "status": "ACCEPTED"
+    },
+    {
+      "finding_id": "F-GOV-01",
+      "phase": "RESULT",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "affected_ids": [
+        "ACC-001"
+      ],
+      "source_refs": [
+        "delivery/policy/owner-policy-p01.json"
+      ],
+      "expected": "independent receiver ADMIT",
+      "actual": "owner delegation recorded; no separate receiver service available",
+      "blocking": false,
+      "repair_owner": "owner",
+      "status": "OPEN"
+    }
+  ],
+  "invalidation": [
+    {
+      "trigger": "candidate or oracle change",
+      "affected": [
+        "evidence",
+        "qualification"
+      ],
+      "action": "re-run runner, rebuild candidate manifest, re-review affected scope"
+    }
+  ],
+  "repair_attempts": [
+    {
+      "attempt": 1,
+      "root_cause": "empty file special-cased to one line and CRLF not normalised",
+      "change": "removed special case, normalised CRLF, added bare-CR and reparse-point refusal",
+      "verdict": "IMPROVED"
+    },
+    {
+      "attempt": 2,
+      "root_cause": "contract review found placeholder reviews, mis-attributed requirements and a fabricated symlink PASS",
+      "change": "real reviewer receipts, per-case requirement mapping, real junction test, candidate manifest verification",
+      "verdict": "IMPROVED"
+    }
+  ],
+  "claim": "IMPLEMENTED"
+}

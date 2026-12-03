@@ -1,0 +1,11 @@
+{
+  "candidate": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\target\\skills\\p01-line-stats\\scripts\\file_stats.py",
+  "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062",
+  "failed": [],
+  "fixture_status": "FROZEN_RATIFIED",
+  "generated_at": "2026-12-03T17:08:20+00:00",
+  "label": "v1",
+  "raw_dir": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\raw",
+  "tests": 19,
+  "verdict": "PASS"
+}

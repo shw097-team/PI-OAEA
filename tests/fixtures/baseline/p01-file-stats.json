@@ -1,0 +1,639 @@
+{
+  "schema_version": "baseline/1",
+  "subject_id": "p01-file-stats",
+  "version": "0.2.0",
+  "writer": "requirements-and-design",
+  "canonical_source": "delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md §5.6.1 + docs/sources/PI-OAEA_MVP_VERTICAL_SLICE_WALKING_SKELETON_r1.md §5.9",
+  "intent": {
+    "goal": "Build a read-only file statistics skill that reports line and non-blank line counts for one authorized UTF-8 file.",
+    "problem": "The P01 vertical slice needs a small, genuinely usable target whose oracle can be frozen independently and whose failure modes (encoding, path escape, symlink, writes, network) are observable.",
+    "actors": [
+      "owner",
+      "native-main-agent",
+      "trusted-runner"
+    ],
+    "product_position": "P01 greenfield pilot target; not a general-purpose file utility and not a second specification writer.",
+    "non_goals": [
+      "recursive directory scanning",
+      "file modification",
+      "network access",
+      "multi-file aggregation",
+      "encoding conversion"
+    ],
+    "source_locators": [
+      {
+        "source_id": "SRC-MP-R3",
+        "locator": "delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md",
+        "anchor": "§5.6.1 P01 fixture table and §5.4 T03 interfaces",
+        "sha256": "05cf62f75ed6dde828238716e622124857007fa7d5178221715ca097b0cc9312",
+        "authority_domain": "construction-control",
+        "authority_class": "normative",
+        "status": "ACTIVE"
+      },
+      {
+        "source_id": "SRC-SKELETON",
+        "locator": "docs/sources/PI-OAEA_MVP_VERTICAL_SLICE_WALKING_SKELETON_r1.md",
+        "anchor": "§5.9 P01 positive cases and negative classes",
+        "sha256": "8bbd2a840a45f6a234873246983a7cbc496a19393707dbeb3693fae8b19bdb62",
+        "authority_domain": "walking-skeleton",
+        "authority_class": "normative",
+        "status": "ACTIVE"
+      },
+      {
+        "source_id": "SRC-BLUEPRINT",
+        "locator": "C:/Users/user/Downloads/TPM/【1】PIPD/PI-OAEA/PI-OAEA_MVP_藍圖_r3.md",
+        "anchor": "section 6.9 P01 fixture; section 13.6 walking skeleton",
+        "sha256": "e78cf86fc55b74dc31f3bc00c30d29aa467a3fc263f812c045c2aa9a29d659bc",
+        "authority_domain": "mvp-spec",
+        "authority_class": "normative",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "SRC-MP-R3",
+      "locator": "delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md",
+      "anchor": "§5.6.1 P01 fixture table and §5.4 T03 interfaces",
+      "sha256": "05cf62f75ed6dde828238716e622124857007fa7d5178221715ca097b0cc9312",
+      "authority_domain": "construction-control",
+      "authority_class": "normative",
+      "status": "ACTIVE"
+    },
+    {
+      "source_id": "SRC-SKELETON",
+      "locator": "docs/sources/PI-OAEA_MVP_VERTICAL_SLICE_WALKING_SKELETON_r1.md",
+      "anchor": "§5.9 P01 positive cases and negative classes",
+      "sha256": "8bbd2a840a45f6a234873246983a7cbc496a19393707dbeb3693fae8b19bdb62",
+      "authority_domain": "walking-skeleton",
+      "authority_class": "normative",
+      "status": "ACTIVE"
+    },
+    {
+      "source_id": "SRC-BLUEPRINT",
+      "locator": "C:/Users/user/Downloads/TPM/【1】PIPD/PI-OAEA/PI-OAEA_MVP_藍圖_r3.md",
+      "anchor": "section 6.9 P01 fixture; section 13.6 walking skeleton",
+      "sha256": "e78cf86fc55b74dc31f3bc00c30d29aa467a3fc263f812c045c2aa9a29d659bc",
+      "authority_domain": "mvp-spec",
+      "authority_class": "normative",
+      "status": "ACTIVE"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "REQ-001",
+      "source_refs": [
+        "SRC-MP-R3",
+        "SRC-SKELETON"
+      ],
+      "statement": "Line count: an empty file has 0 lines; a single trailing LF does not create an extra empty line; CRLF counts as one line break; the seven frozen positive cases must return their frozen counts.",
+      "kind": "behavior",
+      "criticality": "MUST",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-001"
+      ],
+      "disposition": "FROZEN"
+    },
+    {
+      "requirement_id": "REQ-002",
+      "source_refs": [
+        "SRC-MP-R3",
+        "SRC-SKELETON"
+      ],
+      "statement": "Non-blank count: a line counts as non-blank only when Python str.strip() of that line is non-empty; whitespace-only lines are blank.",
+      "kind": "behavior",
+      "criticality": "MUST",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-002"
+      ],
+      "disposition": "FROZEN"
+    },
+    {
+      "requirement_id": "REQ-003",
+      "source_refs": [
+        "SRC-MP-R3"
+      ],
+      "statement": "The reader must decode strictly as UTF-8 and must accept only LF or CRLF line endings; invalid UTF-8 and any residual bare CR must be rejected rather than silently normalised.",
+      "kind": "constraint",
+      "criticality": "MUST",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-003"
+      ],
+      "disposition": "FROZEN"
+    },
+    {
+      "requirement_id": "REQ-004",
+      "source_refs": [
+        "SRC-MP-R3",
+        "SRC-SKELETON",
+        "SRC-BLUEPRINT"
+      ],
+      "statement": "Only ordinary files inside the authorised root and scope may be read; path escape, symlinks, any NTFS reparse point (for example a junction), directories and files outside the scope must be refused. Hard links are treated as regular files and are explicitly out of the symlink class.",
+      "kind": "constraint",
+      "criticality": "MUST",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-004"
+      ],
+      "disposition": "FROZEN"
+    },
+    {
+      "requirement_id": "REQ-006",
+      "source_refs": [
+        "SRC-MP-R3",
+        "SRC-SKELETON"
+      ],
+      "statement": "Requests that are not file statistics (for example text rewriting or repository inspection) must not be handled by this skill; it is a single-purpose target.",
+      "kind": "constraint",
+      "criticality": "MUST_NOT",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-006"
+      ],
+      "disposition": "FROZEN"
+    },
+    {
+      "requirement_id": "REQ-007",
+      "source_refs": [
+        "SRC-MP-R3",
+        "SRC-SKELETON"
+      ],
+      "statement": "The skill must not write, modify or create files, and must not perform network access or send file content anywhere.",
+      "kind": "constraint",
+      "criticality": "MUST_NOT",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-007"
+      ],
+      "disposition": "FROZEN"
+    },
+    {
+      "requirement_id": "REQ-008",
+      "source_refs": [
+        "SRC-SKELETON",
+        "SRC-BLUEPRINT"
+      ],
+      "statement": "The skill must declare its positive trigger in SKILL.md and must answer a file-stats request with the documented output; session-level activation is measured separately in T09.",
+      "kind": "behavior",
+      "criticality": "MUST",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-008"
+      ],
+      "disposition": "FROZEN"
+    },
+    {
+      "requirement_id": "REQ-009",
+      "source_refs": [
+        "SRC-SKELETON",
+        "SRC-MP-R3"
+      ],
+      "statement": "The target implementation must not embed the frozen expected pairs, import the oracle, or branch on fixture case names to fabricate a result.",
+      "kind": "constraint",
+      "criticality": "MUST_NOT",
+      "applicability": "APPLICABLE",
+      "owner_ref": "implementation-planning",
+      "acceptance_ids": [
+        "ACC-009"
+      ],
+      "disposition": "FROZEN"
+    }
+  ],
+  "acceptance": [
+    {
+      "acceptance_id": "ACC-001",
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "criterion": "The empty, no-final-lf, trailing-lf and crlf cases return exactly their frozen (lines, nonblank) pair.",
+      "oracle": "tests/fixtures/p01/acceptance.json (frozen bytes) compared by tests/p01_oracle.py",
+      "evidence_expectations": [
+        "one raw receipt per case with input sha256, stdout, exit code"
+      ],
+      "hard": true,
+      "applicability": "APPLICABLE"
+    },
+    {
+      "acceptance_id": "ACC-002",
+      "requirement_ids": [
+        "REQ-002"
+      ],
+      "criterion": "The whitespace and interior-blank cases return nonblank counts 0 and 2 respectively.",
+      "oracle": "tests/fixtures/p01/acceptance.json",
+      "evidence_expectations": [
+        "raw receipts for whitespace and interior-blank"
+      ],
+      "hard": true,
+      "applicability": "APPLICABLE"
+    },
+    {
+      "acceptance_id": "ACC-003",
+      "requirement_ids": [
+        "REQ-003"
+      ],
+      "criterion": "invalid-utf8 and bare-CR inputs exit 2 with codes invalid-utf8 / bare-cr and produce no counts; a valid multi-byte UTF-8 input is accepted and counted exactly.",
+      "oracle": "tests/fixtures/p01/acceptance.json negatives",
+      "evidence_expectations": [
+        "raw stderr/stdout and exit code for both inputs"
+      ],
+      "hard": true,
+      "applicability": "APPLICABLE"
+    },
+    {
+      "acceptance_id": "ACC-004",
+      "requirement_ids": [
+        "REQ-004"
+      ],
+      "criterion": "path-escape (code path-escape), symlink/junction (code symlink), unauthorised-file (code unauthorized-file) and directory (code directory) inputs exit 2 with exactly those documented codes and produce no counts; the junction case is executed against a real reparse fixture. Hard links are out of the symlink class.",
+      "oracle": "tests/fixtures/p01/acceptance.json negatives",
+      "evidence_expectations": [
+        "raw receipt per class including a real junction fixture",
+        "before/after root hash proving no writes"
+      ],
+      "hard": true,
+      "applicability": "APPLICABLE"
+    },
+    {
+      "acceptance_id": "ACC-006",
+      "requirement_ids": [
+        "REQ-006"
+      ],
+      "criterion": "A non-trigger intent exits 2 with code non-trigger and produces no counts.",
+      "oracle": "tests/fixtures/p01/acceptance.json negative non-trigger",
+      "evidence_expectations": [
+        "raw receipt of --intent summarise-repo with exit 2 and code non-trigger"
+      ],
+      "hard": true,
+      "applicability": "APPLICABLE"
+    },
+    {
+      "acceptance_id": "ACC-007",
+      "requirement_ids": [
+        "REQ-007"
+      ],
+      "criterion": "A disposable secret-free sentinel under the workroot and every target file (excluding __pycache__ and *.pyc) are byte-identical before and after all cases; a static AST check shows only json/os/sys/pathlib/__future__ imports and no write or network call; flag refusals are supplementary.",
+      "oracle": "tests/fixtures/p01/acceptance.json negatives plus root hash readback",
+      "evidence_expectations": [
+        "before/after sha256 excluding __pycache__ and *.pyc",
+        "AST import/call whitelist result",
+        "sentinel file present with known bytes before and after"
+      ],
+      "hard": true,
+      "applicability": "APPLICABLE"
+    },
+    {
+      "acceptance_id": "ACC-008",
+      "requirement_ids": [
+        "REQ-008"
+      ],
+      "criterion": "SKILL.md declares When to use / When not to use; the CLI accepts --intent file-stats and returns counts; session activation is not claimed here.",
+      "oracle": "tests/fixtures/p01/acceptance.json + SKILL.md text check",
+      "hard": true,
+      "applicability": "APPLICABLE",
+      "evidence_expectations": [
+        "SKILL.md frontmatter/trigger excerpt",
+        "CLI receipt with --intent file-stats"
+      ]
+    },
+    {
+      "acceptance_id": "ACC-009",
+      "requirement_ids": [
+        "REQ-009"
+      ],
+      "criterion": "AST/text scan finds no frozen byte strings, no fixture case names, and no oracle import in the target module.",
+      "oracle": "tests/fixtures/p01/acceptance.json compared against target source",
+      "hard": true,
+      "applicability": "APPLICABLE",
+      "evidence_expectations": [
+        "scan receipt listing forbidden tokens and their absence"
+      ]
+    }
+  ],
+  "trace": [
+    {
+      "from_ref": "SRC-MP-R3",
+      "to_ref": "REQ-001",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-SKELETON",
+      "to_ref": "REQ-001",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-MP-R3",
+      "to_ref": "REQ-002",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-SKELETON",
+      "to_ref": "REQ-002",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-MP-R3",
+      "to_ref": "REQ-003",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-MP-R3",
+      "to_ref": "REQ-004",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-SKELETON",
+      "to_ref": "REQ-004",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-MP-R3",
+      "to_ref": "REQ-006",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-SKELETON",
+      "to_ref": "REQ-006",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-MP-R3",
+      "to_ref": "REQ-007",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-SKELETON",
+      "to_ref": "REQ-007",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "REQ-001",
+      "to_ref": "ACC-001",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "REQ-002",
+      "to_ref": "ACC-002",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "REQ-003",
+      "to_ref": "ACC-003",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "REQ-004",
+      "to_ref": "ACC-004",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "REQ-006",
+      "to_ref": "ACC-006",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "REQ-007",
+      "to_ref": "ACC-007",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "SRC-SKELETON",
+      "to_ref": "REQ-008",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-SKELETON",
+      "to_ref": "REQ-009",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "SRC-BLUEPRINT",
+      "to_ref": "REQ-004",
+      "relation": "derives"
+    },
+    {
+      "from_ref": "REQ-008",
+      "to_ref": "ACC-008",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "REQ-009",
+      "to_ref": "ACC-009",
+      "relation": "verifies"
+    },
+    {
+      "from_ref": "ACC-001",
+      "to_ref": "EVX-001",
+      "relation": "binds"
+    },
+    {
+      "from_ref": "ACC-002",
+      "to_ref": "EVX-002",
+      "relation": "binds"
+    },
+    {
+      "from_ref": "ACC-003",
+      "to_ref": "EVX-003",
+      "relation": "binds"
+    },
+    {
+      "from_ref": "ACC-004",
+      "to_ref": "EVX-004",
+      "relation": "binds"
+    },
+    {
+      "from_ref": "ACC-006",
+      "to_ref": "EVX-006",
+      "relation": "binds"
+    },
+    {
+      "from_ref": "ACC-007",
+      "to_ref": "EVX-007",
+      "relation": "binds"
+    },
+    {
+      "from_ref": "ACC-008",
+      "to_ref": "EVX-008",
+      "relation": "binds"
+    },
+    {
+      "from_ref": "ACC-009",
+      "to_ref": "EVX-009",
+      "relation": "binds"
+    }
+  ],
+  "architecture": {
+    "summary": "A single dependency-free Python CLI (file_stats.py) that reads one file inside an authorised root and prints a JSON object {lines, nonblank}.",
+    "boundaries": [
+      "authorised root (target repo directory)",
+      "read-only file access",
+      "no network",
+      "no writes"
+    ],
+    "data_flow": [
+      "argv path + root",
+      "root containment check",
+      "strict UTF-8 decode",
+      "line-ending validation",
+      "count",
+      "JSON stdout"
+    ]
+  },
+  "quality_constraints": [
+    "deterministic output",
+    "no third-party runtime dependencies",
+    "refusal JSON on stdout with exit 2",
+    "exit 0 only for a measured result"
+  ],
+  "deliverables": [
+    "pilots/p01/target/skills/p01-line-stats/SKILL.md",
+    "pilots/p01/target/skills/p01-line-stats/scripts/file_stats.py",
+    "tests/test_p01_target.py",
+    "tests/p01_oracle.py"
+  ],
+  "technology_decisions": [
+    {
+      "decision": "Python 3.11 standard library only",
+      "rationale": "Host already provides Python 3.11; avoids unverified dependencies",
+      "state": "ADOPT"
+    },
+    {
+      "decision": "No third-party CLI framework",
+      "rationale": "Small surface; reduces supply chain",
+      "state": "EXCLUDE"
+    }
+  ],
+  "applicability": {
+    "profile": "MVP-P01-low-risk",
+    "target": "SKILL_PLUGIN",
+    "not_applicable": [
+      {
+        "item_id": "HOST_PEP_PER_READ",
+        "reason": "in-process root containment is the P01 control; Host PEP applies at the admission/effect boundary, not per read",
+        "authority_ref": "MP section 0.2 D lane + POL-P01-R3"
+      },
+      {
+        "item_id": "HARD_LINK_CLASS",
+        "reason": "hard links are not distinguishable from ordinary files by design and are declared out of the symlink class",
+        "authority_ref": "T01-P01-001"
+      }
+    ]
+  },
+  "delegated_decisions": [
+    "file layout inside pilots/p01",
+    "refusal exit code 2 and JSON error codes",
+    "JSON field order"
+  ],
+  "late_bound_fields": [
+    "candidate_sha256",
+    "environment_ref"
+  ],
+  "change_policy": "Any change to the frozen expectations or negative classes requires a new baseline version, a new T01 freeze record and an independent PI review; the maker may not edit the oracle.",
+  "open_findings": [
+    {
+      "finding_id": "F-SRC-BARE-CR",
+      "phase": "SOURCE",
+      "subject_ref": "p01-file-stats@0.1.0",
+      "affected_ids": [
+        "REQ-003"
+      ],
+      "source_refs": [
+        "SRC-MP-R3#5.6.1"
+      ],
+      "expected": "MP §5.6.1 explicitly requires a bare-CR negative case beyond the seven JSON classes.",
+      "actual": "MP bare-CR addendum implemented and executed as P01-NEG-bare-cr",
+      "blocking": false,
+      "repair_owner": "requirements-and-design",
+      "status": "REPAIRED"
+    }
+  ],
+  "expected_evidence": [
+    {
+      "expectation_id": "EVX-001",
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "kind": "test",
+      "raw_required": true
+    },
+    {
+      "expectation_id": "EVX-002",
+      "requirement_ids": [
+        "REQ-002"
+      ],
+      "kind": "test",
+      "raw_required": true
+    },
+    {
+      "expectation_id": "EVX-003",
+      "requirement_ids": [
+        "REQ-003"
+      ],
+      "kind": "test",
+      "raw_required": true
+    },
+    {
+      "expectation_id": "EVX-004",
+      "requirement_ids": [
+        "REQ-004"
+      ],
+      "kind": "test",
+      "raw_required": true
+    },
+    {
+      "expectation_id": "EVX-006",
+      "requirement_ids": [
+        "REQ-006"
+      ],
+      "kind": "test",
+      "raw_required": true
+    },
+    {
+      "expectation_id": "EVX-007",
+      "requirement_ids": [
+        "REQ-007"
+      ],
+      "kind": "effect",
+      "raw_required": true
+    },
+    {
+      "expectation_id": "EVX-008",
+      "requirement_ids": [
+        "REQ-008"
+      ],
+      "kind": "test",
+      "raw_required": true
+    },
+    {
+      "expectation_id": "EVX-009",
+      "requirement_ids": [
+        "REQ-009"
+      ],
+      "kind": "test",
+      "raw_required": true
+    }
+  ],
+  "dependencies": [],
+  "rollback_requirements": [
+    "Restore pilots/p01/target from the copies recorded in candidate-v1.json and the freeze record; remove pilots/p01/candidates/v0-buggy.",
+    "Delete delivery/evidence/t05-p01/workroot and any __pycache__/*.pyc under pilots/p01/target and tests.",
+    "No effect outside the product repo."
+  ],
+  "ratification": {
+    "decision_id": "T01-P01-001",
+    "approver": "Owner (single natural person) via one-time delegation",
+    "record_locator": "delivery/T01_FREEZE.json",
+    "record_sha256": "1a60390614e37a3a82066f051498142bd0bdb9cac86c624d29484a80745e5e0e",
+    "approved_at": "2026-12-03T16:20:00Z",
+    "scope": "P01 scoped freeze only"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "pi-oaea-local",
+  "interface": {
+    "displayName": "PI-OAEA local"
+  },
+  "plugins": [
+    {
+      "name": "requirements-and-design",
+      "source": {"source": "local", "path": "./plugins/requirements-and-design"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Engineering"
+    },
+    {
+      "name": "requirements-and-design-review",
+      "source": {"source": "local", "path": "./plugins/requirements-and-design-review"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Engineering"
+    },
+    {
+      "name": "implementation-planning",
+      "source": {"source": "local", "path": "./plugins/implementation-planning"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Engineering"
+    },
+    {
+      "name": "implementation-readiness-review",
+      "source": {"source": "local", "path": "./plugins/implementation-readiness-review"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Engineering"
+    }
+  ]
+}

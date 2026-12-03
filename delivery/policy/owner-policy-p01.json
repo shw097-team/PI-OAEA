@@ -1,0 +1,23 @@
+{
+  "schema_version": "owner-policy/1",
+  "policy_id": "POL-P01-R3",
+  "version": "1.0.0",
+  "owner_identity_ref": "owner:single-natural-person (delegation recorded in PI-OAEA_CODEX_START_PROMPT_v2026.12.04-r3 and MP r3 section 0.2)",
+  "approval_ref": "MP-R3-DELEGATION + owner prompt 2026-12-04",
+  "approved_at": "2026-12-03T00:00:00Z",
+  "expires_at": "2027-03-31T00:00:00Z",
+  "allowed_projects": ["shw097-team/PI-OAEA", "PI-OAEA_Workspace"],
+  "allowed_scopes": ["p01-file-stats", "repo:PI-OAEA", "scoped-e2e:p01", "delivery:public-repo"],
+  "allowed_effects": ["READ", "CANDIDATE_WRITE", "LOCAL_EXEC", "SCOPED_E2E", "PRIVATE_INSTALL", "GIT_PUSH"],
+  "denied_effects": ["DEPLOY", "RELEASE", "PAID", "PRODUCTION"],
+  "approved_command_refs": ["python", "python -m unittest", "git", "openspec"],
+  "dependency_policy": {"mode": "LOCK_ONLY", "allow_new": false},
+  "network_policy": "ALLOWLIST",
+  "resource_limits": {"max_repair_attempts": 3, "wall_clock": "single session"},
+  "delegations": [
+    {"delegated_to": "native-main-agent", "scope": "T01-T09 construction inside W and the named public repo", "revocable": true}
+  ],
+  "required_review": ["PI", "CONTRACT", "RESULT"],
+  "external_approval_requirements": ["formal independent IV&V (not available in this host)", "public release approval (not requested)"],
+  "revocation_ref": "none"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "requirements-and-design-review",
+  "version": "0.1.0",
+  "description": "PI-OAEA PI Reviewer: independent source-bound review of a frozen requirements and design baseline.",
+  "skills": "./skills/"
+}

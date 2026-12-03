@@ -1,0 +1,6 @@
+{
+  "name": "implementation-readiness-review",
+  "version": "0.1.0",
+  "description": "PI-OAEA OAEA Reviewer: CONTRACT_REVIEW and RESULT_QUALIFICATION with five-view, dual-source judgement.",
+  "skills": "./skills/"
+}

@@ -1,0 +1,35 @@
+{
+  "acceptance_id": "ACC-006",
+  "candidate_sha256": "e8a19fb747073b8f9853c9900c00a2881afc9730a3afe3f16ff86fff36d37030",
+  "case": "non-trigger",
+  "detail": {
+    "command": [
+      "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\candidates\\v0-buggy\\file_stats.py",
+      "--root",
+      "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\workroot\\v0-buggy",
+      "--intent",
+      "summarise-repo",
+      "allowed/empty.txt"
+    ],
+    "exit": 2,
+    "expected_error": "non-trigger",
+    "note": null,
+    "observed_error": "non-trigger",
+    "stderr": "",
+    "stdout": "{\"error\": \"non-trigger\"}\n"
+  },
+  "environment": {
+    "platform": "win32",
+    "python": "3.11.9",
+    "target_root": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\target",
+    "workroot": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\workroot\\v0-buggy"
+  },
+  "label": "v0-buggy",
+  "observed_at": "2026-12-03T17:00:16+00:00",
+  "outcome": "PASS",
+  "requirement_ids": [
+    "REQ-006"
+  ],
+  "test_id": "P01-NEG-non-trigger",
+  "verdict": "PASS"
+}

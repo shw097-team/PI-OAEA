@@ -1,0 +1,22 @@
+name: contract-regression
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "jsonschema>=4.20,<5"
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/validate.py baseline --file tests/fixtures/baseline/p01-file-stats.json --root .
+      - run: python tools/validate.py package --dir plugins/requirements-and-design --shared shared
+      - run: python tools/validate.py package --dir plugins/requirements-and-design-review --shared shared
+      - run: python tools/validate.py package --dir plugins/implementation-planning --shared shared
+      - run: python tools/validate.py package --dir plugins/implementation-readiness-review --shared shared

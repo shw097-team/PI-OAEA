@@ -1,0 +1,15 @@
+{
+  "candidate": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\candidates\\v0-buggy\\file_stats.py",
+  "candidate_sha256": "e8a19fb747073b8f9853c9900c00a2881afc9730a3afe3f16ff86fff36d37030",
+  "failed": [
+    "P01-POS-empty",
+    "P01-NEG-bare-cr",
+    "P01-NEG-symlink"
+  ],
+  "fixture_status": "FROZEN_RATIFIED",
+  "generated_at": "2026-12-03T17:00:16+00:00",
+  "label": "v0-buggy",
+  "raw_dir": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\raw",
+  "tests": 19,
+  "verdict": "FAIL"
+}

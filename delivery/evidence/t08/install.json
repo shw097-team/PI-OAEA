@@ -1,0 +1,36 @@
+{
+  "captured_at": "2026-12-04T00:00:00+08:00",
+  "marketplace": "pi-oaea-local",
+  "codex_list_exit": 0,
+  "plugins": [
+    {
+      "slug": "requirements-and-design",
+      "source_skill_sha256": "e67698a77e4f44bb3cb1cfa9d060cd04a5d7c6ba2e6ab7c7952069b11ce198ed",
+      "installed_skill_sha256": "e67698a77e4f44bb3cb1cfa9d060cd04a5d7c6ba2e6ab7c7952069b11ce198ed",
+      "match": true,
+      "installed_path": "C:\\Users\\user\\.codex\\plugins\\cache\\pi-oaea-local\\requirements-and-design\\0.1.0"
+    },
+    {
+      "slug": "requirements-and-design-review",
+      "source_skill_sha256": "709dfed4111b9ede08b1a820e4999de806952a0d587c5799bfcd797f6fefcd9b",
+      "installed_skill_sha256": "709dfed4111b9ede08b1a820e4999de806952a0d587c5799bfcd797f6fefcd9b",
+      "match": true,
+      "installed_path": "C:\\Users\\user\\.codex\\plugins\\cache\\pi-oaea-local\\requirements-and-design-review\\0.1.0"
+    },
+    {
+      "slug": "implementation-planning",
+      "source_skill_sha256": "590246225b678373f7b2b575ec1d1648605761395f94b419f5b9f10e8f4c48fb",
+      "installed_skill_sha256": "590246225b678373f7b2b575ec1d1648605761395f94b419f5b9f10e8f4c48fb",
+      "match": true,
+      "installed_path": "C:\\Users\\user\\.codex\\plugins\\cache\\pi-oaea-local\\implementation-planning\\0.1.0"
+    },
+    {
+      "slug": "implementation-readiness-review",
+      "source_skill_sha256": "104608f39d1648be36732d914df63bf3dfce6cfec2a46f5e39c0f7f8379426ac",
+      "installed_skill_sha256": "104608f39d1648be36732d914df63bf3dfce6cfec2a46f5e39c0f7f8379426ac",
+      "match": true,
+      "installed_path": "C:\\Users\\user\\.codex\\plugins\\cache\\pi-oaea-local\\implementation-readiness-review\\0.1.0"
+    }
+  ],
+  "claim": "LOCAL_MARKETPLACE_INSTALL_READBACK"
+}

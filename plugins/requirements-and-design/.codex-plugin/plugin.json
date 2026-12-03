@@ -1,0 +1,6 @@
+{
+  "name": "requirements-and-design",
+  "version": "0.1.0",
+  "description": "PI-OAEA PI Maker: compile or update a source-bound requirements and design baseline.",
+  "skills": "./skills/"
+}

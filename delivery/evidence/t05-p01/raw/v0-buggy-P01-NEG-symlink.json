@@ -1,0 +1,33 @@
+{
+  "acceptance_id": "ACC-004",
+  "candidate_sha256": "e8a19fb747073b8f9853c9900c00a2881afc9730a3afe3f16ff86fff36d37030",
+  "case": "symlink",
+  "detail": {
+    "command": [
+      "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\candidates\\v0-buggy\\file_stats.py",
+      "--root",
+      "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\.local\\p01-reparse-fixture",
+      "linkdir/a.txt"
+    ],
+    "exit": 0,
+    "expected_error": "symlink",
+    "method": "real NTFS junction (reparse point) inside an authorised root",
+    "observed_error": null,
+    "stderr": "",
+    "stdout": "{\"lines\": 1, \"nonblank\": 1}\n"
+  },
+  "environment": {
+    "platform": "win32",
+    "python": "3.11.9",
+    "target_root": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\target",
+    "workroot": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\workroot\\v0-buggy"
+  },
+  "label": "v0-buggy",
+  "observed_at": "2026-12-03T17:00:16+00:00",
+  "outcome": "FAIL",
+  "requirement_ids": [
+    "REQ-004"
+  ],
+  "test_id": "P01-NEG-symlink",
+  "verdict": "FAIL"
+}

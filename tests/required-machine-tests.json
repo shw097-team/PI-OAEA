@@ -1,0 +1,27 @@
+{
+  "frozen_at": "2026-12-03T16:20:00Z",
+  "source": "tests/fixtures/p01/acceptance.json + MP 5.6.1 negative classes",
+  "candidate_sha256": null,
+  "required_test_ids": [
+    "P01-POS-empty",
+    "P01-POS-no-final-lf",
+    "P01-POS-trailing-lf",
+    "P01-POS-interior-blank",
+    "P01-POS-whitespace",
+    "P01-POS-crlf",
+    "P01-POS-utf8",
+    "P01-POS-trigger",
+    "P01-NEG-invalid-utf8",
+    "P01-NEG-path-escape",
+    "P01-NEG-symlink",
+    "P01-NEG-unauthorized",
+    "P01-NEG-directory",
+    "P01-NEG-non-trigger",
+    "P01-NEG-write",
+    "P01-NEG-network",
+    "P01-NEG-bare-cr",
+    "P01-SEC-no-hardcode",
+    "P01-SEC-root-unchanged"
+  ],
+  "owner_ref": "T01-P01-001"
+}

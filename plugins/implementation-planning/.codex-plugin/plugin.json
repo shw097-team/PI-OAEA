@@ -1,0 +1,6 @@
+{
+  "name": "implementation-planning",
+  "version": "0.1.0",
+  "description": "PI-OAEA OAEA Maker: bind a reviewed baseline to a real context and produce ORSP, RECP and OVQP handoff.",
+  "skills": "./skills/"
+}

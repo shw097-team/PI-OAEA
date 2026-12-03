@@ -1,49 +1,52 @@
-# PI-OAEA — construction checkpoint, not an MVP
+# PI-OAEA — working MVP implementation, acceptance on HOLD
 
-## Primary active MP
+This repository now contains a working implementation of the PI-OAEA Spec-Driven
+Engineering Stack: four plugins, three schema families, one validator, a real
+P01 vertical slice, and a P02 brownfield pilot. Acceptance is on **HOLD** at the
+governance boundary; see `delivery/CLOSEOUT.md`.
 
-- Sole active control: `delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md`
-  (`FINAL_ACTIVE`). Exact SHA-256 and bytes are in `delivery/MP_ENTRY.md`
-  and `delivery/MP/MP_FINALIZATION_RECEIPT.json`.
-- r2 is historical read-only; do not use it as a competing entry.
-- Product engineering remains **FAIL_CLOSED / HOLD**. MP acceptance is not
-  product acceptance.
-- Entry: `delivery/MP_ENTRY.md`; audit:
-  `delivery/MP/MP_AUDIT_EVIDENCE_v2026.12.03-r3.md`.
+## What exists
 
+| Path | Purpose |
+|---|---|
+| `shared/` | engineering contract, E2E routing, three JSON schemas, references |
+| `tools/validate.py` | one validator: baseline, handoff (2 stages), admission, result, package |
+| `tools/package.py` | projects shared text into the four packages, records hashes |
+| `plugins/` | `requirements-and-design`, `requirements-and-design-review`, `implementation-planning`, `implementation-readiness-review` |
+| `pilots/p01/target/` | working read-only line-statistics skill (P01) |
+| `pilots/p02/` | brownfield sample with a real OpenSpec change |
+| `tests/` | frozen oracle, runner, 66 tests, hard-negative cases |
+| `delivery/` | MP r3, CLOSEOUT, HANDOFF, policy, run record, evidence |
 
-**FAIL_CLOSED / HOLD. No usable four-plugin product or P01 outcome has been
-qualified.** T01/T02 are partial; T03–T05 were not started across the failed
-native Host-admission gate.
+## Quick verification
 
-The requested MP was consumed and actual local preflight performed. The native
-Windows sandbox could not reach its required app-runtime provisioning service.
-No diagnostic script execution or protected-path denial has been proven.
+```sh
+python -m unittest discover -s tests -v
+python tools/validate.py baseline --file tests/fixtures/baseline/p01-file-stats.json --root .
+python tools/validate.py package --dir plugins/requirements-and-design --shared shared
+python tests/run_p01.py --label v1
+openspec validate pi-oaea-mvp-skeleton --strict
+```
 
-See `delivery/CLOSEOUT.md` for actual evidence and full original denominators,
-and `delivery/HANDOFF.md` for precise recovery requirements and the MVP-r2
-readback matrix. `openspec/changes/pi-oaea-mvp-skeleton` is a real validated
-construction change, not a second acceptance authority.
+Expected: 66 tests pass with 1 host-limited skip; baseline and package checks
+PASS; P01 runner 19/19 PASS; OpenSpec strict valid.
 
-Original source copies remain local under `docs/sources/` and are excluded
-from export. `docs/source-index.json` records their exact hashes and original
-locators. No legacy plugin was modified or disabled.
+## Honest status
 
-Do not run the Pilot or claim admission based on these files.
+- Implemented and executed: four packages, validator, P01 target with 19 real
+  receipts (including a real NTFS junction refusal and a known-bad RED/GREEN
+  calibration), P02 OpenSpec delta, local plugin install and rollback drill.
+- Not claimed: `PI_READY`, `PREDEV_READY`, `QUALIFIED`, `VERIFIED`, release, or a
+  three-surface MVP. The PI review is contested, the receiver is an owner
+  delegation rather than an independent service, and T06/T09 prerequisites are
+  unavailable on this host.
 
-## Authorized public checkpoint delivery
+## Control documents
 
-The human explicitly authorized delivery to the existing PUBLIC repository
-`shw097-team/PI-OAEA` after its visibility was read back. This authorization
-supersedes only the earlier private-target delivery restriction. No repository
-settings are changed. Engineering remains HOLD, not MVP/release acceptance.
-See `delivery/PUBLIC_DELIVERY.md` and the current
-`delivery/evidence/delivery-target/status.json`.
-Earlier personal-repository creation failures are preserved historical evidence,
-not a current claim that this organization repository lacks push access.
+- Active MP: `delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md` (`FINAL_ACTIVE`).
+- Closeout: `delivery/CLOSEOUT.md`; recovery: `delivery/HANDOFF.md`.
+- Freeze: `delivery/T01_FREEZE.json`; policy: `delivery/policy/owner-policy-p01.json`.
+- Run: `delivery/runs/run-2026-12-04-p01/run.json`.
 
-
-Verified public checkpoint: [`4924c21bf59aa7d11a77abb5be416166d73141b5`](https://github.com/shw097-team/PI-OAEA/commit/4924c21bf59aa7d11a77abb5be416166d73141b5), `main`.
-API/Git refs and both delivery-report blobs matched. A final reporting update
-is subsequently pushed and read back; its exact SHA is in the external final
-receipt, not recursively embedded into itself. Engineering remains HOLD.
+Original source copies, if present under `docs/sources/`, stay local and are
+git-ignored; they are not part of the public export.

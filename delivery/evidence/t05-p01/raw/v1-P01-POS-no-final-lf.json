@@ -1,0 +1,39 @@
+{
+  "acceptance_id": "ACC-001",
+  "candidate_sha256": "7f9bfb490d001cb662aae606f3a5bf60d28f22eba941046753f0110955de7062",
+  "case": "no-final-lf",
+  "detail": {
+    "command": [
+      "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\target\\skills\\p01-line-stats\\scripts\\file_stats.py",
+      "--root",
+      "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\workroot\\v1",
+      "allowed/no-final-lf.txt"
+    ],
+    "exit": 0,
+    "expected": [
+      1,
+      1
+    ],
+    "input_sha256": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+    "observed": [
+      1,
+      1
+    ],
+    "stderr": "",
+    "stdout": "{\"lines\": 1, \"nonblank\": 1}\n"
+  },
+  "environment": {
+    "platform": "win32",
+    "python": "3.11.9",
+    "target_root": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\target",
+    "workroot": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\workroot\\v1"
+  },
+  "label": "v1",
+  "observed_at": "2026-12-03T17:08:20+00:00",
+  "outcome": "PASS",
+  "requirement_ids": [
+    "REQ-001"
+  ],
+  "test_id": "P01-POS-no-final-lf",
+  "verdict": "PASS"
+}

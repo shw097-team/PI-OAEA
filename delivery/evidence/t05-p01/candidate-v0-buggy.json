@@ -1,0 +1,11 @@
+{
+  "aggregate_sha256": "5320f376925c66eb768ca9070eea93cb70c9a55eb94b5d1ec1b2eb03d50016b7",
+  "files": [
+    {
+      "path": "pilots/p01/candidates/v0-buggy/file_stats.py",
+      "sha256": "706bc20d774c9b04da8d470abc21c29f089b4c843eccbc8b2d707362c990afab"
+    }
+  ],
+  "generated_at": "2026-12-03T17:00:16+00:00",
+  "label": "v0-buggy"
+}

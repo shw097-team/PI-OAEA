@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pi-oaea/owner-policy.schema.json",
+  "title": "PI-OAEA Owner Policy",
+  "description": "Owner-authorised scope and effect policy. Data shape never creates a grant; the Host enforces separately.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "policy_id", "version", "owner_identity_ref", "approval_ref", "approved_at", "expires_at", "allowed_projects", "allowed_scopes", "allowed_effects", "denied_effects", "approved_command_refs", "dependency_policy", "network_policy", "resource_limits", "delegations", "required_review", "external_approval_requirements", "revocation_ref"],
+  "properties": {
+    "schema_version": {"const": "owner-policy/1"},
+    "policy_id": {"type": "string", "pattern": "^POL-[A-Za-z0-9-]+$"},
+    "version": {"type": "string", "minLength": 1},
+    "owner_identity_ref": {"type": "string", "minLength": 3},
+    "approval_ref": {"type": "string", "minLength": 3},
+    "approved_at": {"type": "string", "minLength": 10},
+    "expires_at": {"type": "string", "minLength": 10},
+    "allowed_projects": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "allowed_scopes": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "allowed_effects": {"type": "array", "items": {"enum": ["READ", "CANDIDATE_WRITE", "LOCAL_EXEC", "SCOPED_E2E", "PRIVATE_INSTALL", "GIT_PUSH", "DEPLOY", "RELEASE", "PAID", "PRODUCTION", "EXTERNAL_NETWORK"]}},
+    "denied_effects": {"type": "array", "items": {"enum": ["READ", "CANDIDATE_WRITE", "LOCAL_EXEC", "SCOPED_E2E", "PRIVATE_INSTALL", "GIT_PUSH", "DEPLOY", "RELEASE", "PAID", "PRODUCTION", "EXTERNAL_NETWORK"]}},
+    "approved_command_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "dependency_policy": {"type": "object", "additionalProperties": false, "required": ["mode", "allow_new"], "properties": {
+      "mode": {"enum": ["LOCK_ONLY", "ALLOW_PINNED", "FREE"]},
+      "allow_new": {"type": "boolean"}
+    }},
+    "network_policy": {"enum": ["DENY", "ALLOWLIST", "ALLOW"]},
+    "resource_limits": {"type": "object", "additionalProperties": false, "required": ["max_repair_attempts", "wall_clock"], "properties": {
+      "max_repair_attempts": {"type": "integer", "minimum": 1},
+      "wall_clock": {"type": "string", "minLength": 1}
+    }},
+    "delegations": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["delegated_to", "scope", "revocable"], "properties": {
+      "delegated_to": {"type": "string"}, "scope": {"type": "string"}, "revocable": {"type": "boolean"}
+    }}},
+    "required_review": {"type": "array", "minItems": 1, "items": {"enum": ["PI", "CONTRACT", "RESULT"]}},
+    "external_approval_requirements": {"type": "array", "items": {"type": "string"}},
+    "revocation_ref": {"type": "string", "minLength": 1}
+  }
+}

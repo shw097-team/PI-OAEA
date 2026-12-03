@@ -1,0 +1,27 @@
+{
+  "record": "T01-P01-FREEZE",
+  "decision_id": "T01-P01-001",
+  "subject": "p01-file-stats",
+  "scope": "P01 scoped freeze only (first vertical slice); not T01 full",
+  "approver": "Owner (single natural person) via one-time delegation",
+  "approval_basis": [
+    {"ref": "C:/Users/user/Downloads/TPM/【1】PIPD/PI-OAEA/PI-OAEA_CODEX_START_PROMPT_v2026.12.04-r3.md",
+     "sha256": "cf8356f0b9831d0c25e897cd52e143e9c431f1b47b91a8b4b406fc8e6eff2ac9",
+     "note": "Owner prompt: one-time delegation, MP section 0.2 envelope, no repeated internal sign-off"},
+    {"ref": "delivery/policy/owner-policy-p01.json",
+     "note": "recorded policy POL-P01-R3 with allowed scope and effects"}
+  ],
+  "recorded_by": "native-main-agent under delegation (not an independent signature)",
+  "recorded_at": "2026-12-03T16:20:00Z",
+  "fixture": {
+    "locator": "tests/fixtures/p01/acceptance.json",
+    "status_after_freeze": "FROZEN_RATIFIED",
+    "negative_classes": 9,
+    "includes_bare_cr": true,
+    "includes_junction_reparse": true
+  },
+  "limits": [
+    "T01 full denominator (D01-D12, A01-A14, TST-01-36, CR-01-22) is not closed by this record",
+    "No independent external ratification; the Owner delegation is the authority"
+  ]
+}

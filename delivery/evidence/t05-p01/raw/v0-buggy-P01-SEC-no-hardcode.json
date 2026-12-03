@@ -1,0 +1,29 @@
+{
+  "acceptance_id": "ACC-009",
+  "candidate_sha256": "e8a19fb747073b8f9853c9900c00a2881afc9730a3afe3f16ff86fff36d37030",
+  "case": "no-hardcoded-expected",
+  "detail": {
+    "embedded_tokens": [],
+    "imports": [
+      "__future__",
+      "json",
+      "pathlib",
+      "sys"
+    ],
+    "oracle_import": false
+  },
+  "environment": {
+    "platform": "win32",
+    "python": "3.11.9",
+    "target_root": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\target",
+    "workroot": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\workroot\\v0-buggy"
+  },
+  "label": "v0-buggy",
+  "observed_at": "2026-12-03T17:00:16+00:00",
+  "outcome": "PASS",
+  "requirement_ids": [
+    "REQ-009"
+  ],
+  "test_id": "P01-SEC-no-hardcode",
+  "verdict": "PASS"
+}

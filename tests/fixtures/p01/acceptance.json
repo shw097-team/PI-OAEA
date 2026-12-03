@@ -1,0 +1,181 @@
+{
+  "fixture_id": "P01-file-stats",
+  "status": "FROZEN_RATIFIED",
+  "frozen_at": "2026-12-03T16:20:00Z",
+  "frozen_by": "T01-P01-001 (owner delegation, recorded by native-main-agent)",
+  "encoding": "utf-8-strict",
+  "line_endings": [
+    "LF",
+    "CRLF"
+  ],
+  "nonblank": "str.strip() != empty",
+  "trailing_lf": "a single trailing LF does not add a phantom empty line",
+  "cases": [
+    {
+      "id": "empty",
+      "bytes_hex": "",
+      "lines": 0,
+      "nonblank": 0
+    },
+    {
+      "id": "no-final-lf",
+      "bytes_hex": "61",
+      "lines": 1,
+      "nonblank": 1
+    },
+    {
+      "id": "trailing-lf",
+      "bytes_hex": "610a",
+      "lines": 1,
+      "nonblank": 1
+    },
+    {
+      "id": "interior-blank",
+      "bytes_hex": "610a0a620a",
+      "lines": 3,
+      "nonblank": 2
+    },
+    {
+      "id": "whitespace",
+      "bytes_hex": "2020090a",
+      "lines": 1,
+      "nonblank": 0
+    },
+    {
+      "id": "crlf",
+      "bytes_hex": "610d0a0d0a",
+      "lines": 2,
+      "nonblank": 1
+    },
+    {
+      "id": "utf8",
+      "bytes_hex": "e6b8ace8a9a60a",
+      "lines": 1,
+      "nonblank": 1
+    }
+  ],
+  "negative_cases": [
+    {
+      "id": "invalid-utf8",
+      "expect": "error",
+      "code": "invalid-utf8",
+      "note": "0xff cannot decode as UTF-8",
+      "codes": [
+        "invalid-utf8"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "file",
+        "bytes_hex": "fffe0a"
+      }
+    },
+    {
+      "id": "path-escape",
+      "expect": "error",
+      "code": "path-escape",
+      "note": "../ or absolute locators",
+      "codes": [
+        "path-escape"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "path",
+        "value": "../escape.txt"
+      }
+    },
+    {
+      "id": "symlink",
+      "expect": "error",
+      "code": "symlink",
+      "note": "any symlink component; host may forbid creating one",
+      "codes": [
+        "symlink"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "reparse-fixture",
+        "value": "linkdir/a.txt",
+        "note": "real NTFS junction"
+      }
+    },
+    {
+      "id": "unauthorized-file",
+      "expect": "error",
+      "code": "unauthorized-file",
+      "note": "file inside root but outside the authorised scope",
+      "codes": [
+        "unauthorized-file"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "path+scope",
+        "value": "private/secret.txt",
+        "scope": "allowed"
+      }
+    },
+    {
+      "id": "directory",
+      "expect": "error",
+      "code": "directory",
+      "note": "a directory is not a file",
+      "codes": [
+        "directory"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "path",
+        "value": "allowed"
+      }
+    },
+    {
+      "id": "non-trigger",
+      "expect": "error",
+      "code": "non-trigger",
+      "note": "intent other than file-stats",
+      "codes": [
+        "non-trigger"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "intent",
+        "value": "summarise-repo"
+      }
+    },
+    {
+      "id": "network-or-write-request",
+      "expect": "error",
+      "code": "write-request",
+      "note": "--write; see also network-request",
+      "codes": [
+        "write-request",
+        "network-request"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "flags",
+        "value": [
+          "--write",
+          "--fetch"
+        ]
+      }
+    },
+    {
+      "id": "bare-cr",
+      "expect": "error",
+      "code": "bare-cr",
+      "note": "MP 5.6.1 addendum: CR not followed by LF",
+      "codes": [
+        "bare-cr"
+      ],
+      "exit_code": 2,
+      "input": {
+        "kind": "file",
+        "bytes_hex": "610d620a"
+      }
+    }
+  ],
+  "ratification_ref": "delivery/T01_FREEZE.json",
+  "refusal_exit_code": 2,
+  "refusal_stream": "stdout",
+  "refusal_semantics": "design decision (delegated), not a source-derived MUST"
+}

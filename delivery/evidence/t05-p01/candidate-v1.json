@@ -1,0 +1,11 @@
+{
+  "aggregate_sha256": "bf23dd0a1e16ea0e162c5f271ddfce0c51551f3cd77d29187348c003ed409987",
+  "files": [
+    {
+      "path": "pilots/p01/target/skills/p01-line-stats/scripts/file_stats.py",
+      "sha256": "94d57051ce91181e362c78fa333473b778bfff8f71bfd94e9edee4897edde40a"
+    }
+  ],
+  "generated_at": "2026-12-03T17:08:20+00:00",
+  "label": "v1"
+}

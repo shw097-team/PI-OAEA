@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-04T00:55:00+08:00",
+  "commands": [
+    {"cmd": "python -m unittest discover -s tests", "tests": 66, "skipped": 1, "result": "OK",
+     "skip_reason": "host refuses symlink creation; smoke test skips, product guard covered by test_symlink_guard and the junction test"},
+    {"cmd": "python tools/validate.py baseline --file tests/fixtures/baseline/p01-file-stats.json --root .", "exit": 0, "verdict": "PASS"},
+    {"cmd": "python tools/validate.py package --dir plugins/<slug> --shared shared (x4)", "exit": 0, "verdict": "PASS"},
+    {"cmd": "openspec validate pi-oaea-mvp-skeleton --strict --json --no-interactive", "valid": true},
+    {"cmd": "openspec validate add-note-updated-at --strict --json --no-interactive (pilots/p02)", "valid": true}
+  ],
+  "negative_cases": {
+    "review_gate": ["missing receipt -> HOLD", "placeholder identity -> FAIL", "review predating baseline -> FAIL", "future review -> FAIL"],
+    "candidate_manifest_drift": "FAIL",
+    "package_drift_extra_script_secret_unresolved_ref": "FAIL",
+    "baseline_duplicate_id_orphan_trace_fake_na_tampered_source": "FAIL/HOLD"
+  },
+  "claim": "T03_SCOPED_REGRESSION_PASS"
+}

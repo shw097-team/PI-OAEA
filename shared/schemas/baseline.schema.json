@@ -1,0 +1,641 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pi-oaea/baseline.schema.json",
+  "title": "PI-OAEA Requirements & Design Baseline",
+  "description": "Requirements/design baseline (PI-PKG / ORSP). Shape and reference integrity only; semantic sufficiency is established by an independent source reviewer, not by this schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "subject_id",
+    "version",
+    "writer",
+    "canonical_source",
+    "intent",
+    "sources",
+    "requirements",
+    "acceptance",
+    "trace",
+    "architecture",
+    "quality_constraints",
+    "deliverables",
+    "technology_decisions",
+    "applicability",
+    "delegated_decisions",
+    "late_bound_fields",
+    "change_policy",
+    "open_findings",
+    "expected_evidence",
+    "dependencies",
+    "rollback_requirements",
+    "ratification"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "baseline/1"
+    },
+    "subject_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{2,63}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "writer": {
+      "type": "string",
+      "enum": [
+        "requirements-and-design"
+      ]
+    },
+    "canonical_source": {
+      "type": "string",
+      "minLength": 3
+    },
+    "intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "goal",
+        "problem",
+        "actors",
+        "product_position",
+        "non_goals",
+        "source_locators"
+      ],
+      "properties": {
+        "goal": {
+          "type": "string",
+          "minLength": 3
+        },
+        "problem": {
+          "type": "string",
+          "minLength": 3
+        },
+        "actors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "product_position": {
+          "type": "string",
+          "minLength": 3
+        },
+        "non_goals": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_locators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source_ref"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/source_ref"
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/requirement"
+      }
+    },
+    "acceptance": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/acceptance"
+      }
+    },
+    "trace": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/trace_link"
+      }
+    },
+    "architecture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "boundaries",
+        "data_flow"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 3
+        },
+        "boundaries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "data_flow": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "quality_constraints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "deliverables": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "technology_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "decision",
+          "rationale",
+          "state"
+        ],
+        "properties": {
+          "decision": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "state": {
+            "enum": [
+              "ADOPT",
+              "REUSE",
+              "EXCLUDE",
+              "CONDITIONAL",
+              "DEFERRED"
+            ]
+          }
+        }
+      }
+    },
+    "applicability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profile",
+        "target",
+        "not_applicable"
+      ],
+      "properties": {
+        "profile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "enum": [
+            "SYSTEM",
+            "SKILL_PLUGIN",
+            "AGENT_HARNESS",
+            "CUSTOM"
+          ]
+        },
+        "not_applicable": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/na_record"
+          }
+        }
+      }
+    },
+    "delegated_decisions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "late_bound_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "change_policy": {
+      "type": "string",
+      "minLength": 3
+    },
+    "open_findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "expected_evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/evidence_expectation"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rollback_requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "ratification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision_id",
+        "approver",
+        "record_locator",
+        "record_sha256",
+        "approved_at",
+        "scope"
+      ],
+      "properties": {
+        "decision_id": {
+          "type": "string"
+        },
+        "approver": {
+          "type": "string",
+          "minLength": 3
+        },
+        "record_locator": {
+          "type": "string",
+          "minLength": 3
+        },
+        "record_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "approved_at": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "locator",
+        "anchor",
+        "sha256",
+        "authority_domain",
+        "authority_class",
+        "status"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "authority_domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_class": {
+          "enum": [
+            "normative",
+            "support"
+          ]
+        },
+        "status": {
+          "enum": [
+            "ACTIVE",
+            "SUPERSEDED",
+            "CONFLICT"
+          ]
+        }
+      }
+    },
+    "requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirement_id",
+        "source_refs",
+        "statement",
+        "kind",
+        "criticality",
+        "applicability",
+        "owner_ref",
+        "acceptance_ids",
+        "disposition"
+      ],
+      "properties": {
+        "requirement_id": {
+          "type": "string",
+          "pattern": "^REQ-[0-9]{3}$"
+        },
+        "source_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 3
+        },
+        "kind": {
+          "enum": [
+            "outcome",
+            "behavior",
+            "quality",
+            "constraint",
+            "testability"
+          ]
+        },
+        "criticality": {
+          "enum": [
+            "MUST",
+            "MUST_NOT",
+            "SHOULD"
+          ]
+        },
+        "applicability": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "owner_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acceptance_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "disposition": {
+          "enum": [
+            "FROZEN",
+            "OPEN",
+            "DEFERRED",
+            "NA_APPROVED"
+          ]
+        }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "acceptance_id",
+        "requirement_ids",
+        "criterion",
+        "oracle",
+        "evidence_expectations",
+        "hard",
+        "applicability"
+      ],
+      "properties": {
+        "acceptance_id": {
+          "type": "string",
+          "pattern": "^ACC-[0-9]{3}$"
+        },
+        "requirement_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "criterion": {
+          "type": "string",
+          "minLength": 3
+        },
+        "oracle": {
+          "type": "string",
+          "minLength": 3
+        },
+        "evidence_expectations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "hard": {
+          "type": "boolean"
+        },
+        "applicability": {
+          "enum": [
+            "APPLICABLE",
+            "NOT_APPLICABLE"
+          ]
+        }
+      }
+    },
+    "trace_link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from_ref",
+        "to_ref",
+        "relation"
+      ],
+      "properties": {
+        "from_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation": {
+          "enum": [
+            "derives",
+            "verifies",
+            "binds",
+            "supersedes"
+          ]
+        }
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "finding_id",
+        "phase",
+        "subject_ref",
+        "affected_ids",
+        "source_refs",
+        "expected",
+        "actual",
+        "blocking",
+        "repair_owner",
+        "status"
+      ],
+      "properties": {
+        "finding_id": {
+          "type": "string",
+          "pattern": "^F-[a-zA-Z0-9-]+$"
+        },
+        "phase": {
+          "enum": [
+            "PI",
+            "CONTRACT",
+            "RESULT",
+            "SOURCE"
+          ]
+        },
+        "subject_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "expected": {
+          "type": "string"
+        },
+        "actual": {
+          "type": "string"
+        },
+        "blocking": {
+          "type": "boolean"
+        },
+        "repair_owner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "OPEN",
+            "REPAIRED",
+            "ACCEPTED",
+            "REJECTED"
+          ]
+        }
+      }
+    },
+    "evidence_expectation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "expectation_id",
+        "requirement_ids",
+        "kind",
+        "raw_required"
+      ],
+      "properties": {
+        "expectation_id": {
+          "type": "string",
+          "pattern": "^EVX-[0-9]{3}$"
+        },
+        "requirement_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "kind": {
+          "enum": [
+            "test",
+            "effect",
+            "review",
+            "readback"
+          ]
+        },
+        "raw_required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "na_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_id",
+        "reason",
+        "authority_ref"
+      ],
+      "properties": {
+        "item_id": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 3
+        },
+        "authority_ref": {
+          "type": "string",
+          "minLength": 3
+        }
+      }
+    }
+  }
+}

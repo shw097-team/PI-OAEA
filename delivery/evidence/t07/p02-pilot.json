@@ -1,0 +1,11 @@
+{
+  "pilot": "P02-brownfield",
+  "baseline": {"tests": 3, "result": "PASS", "command": "python -m unittest discover -s tests -v"},
+  "change": "openspec/changes/add-note-updated-at",
+  "openspec": {"version": "2.0.0", "strict_valid": true, "known_bad_valid": false,
+               "known_bad_issue": "ADDED \"Broken\" must include at least one scenario"},
+  "after": {"tests": 6, "result": "PASS", "legacy_format_preserved": true},
+  "rollback": "revert notes_app/notes.py and tests/test_notes.py to the baseline commit content; no external effect",
+  "limitations": ["Spec Kit parity not exercised (no existing Spec Kit project available)", "change not archived because product T07 full scope is incomplete"],
+  "claim": "P02_PARTIAL_BROWNFIELD_OBSERVED"
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "pi-oaea/upstream-lock/1",
+  "updated_at": "2026-12-04",
+  "note": "Entries with commit=null are CANDIDATE_UNPINNED: they may inform references but may not be claimed as ACTIVE or adopted.",
+  "entries": [
+    {
+      "capability": "requirement-grilling-and-domain-modelling",
+      "upstream": "https://github.com/mattpocock/skills",
+      "source_path": "grilling, domain-modeling",
+      "integration": "ADAPTED_REFERENCE",
+      "commit": null,
+      "content_sha256": null,
+      "license": "UNVERIFIED",
+      "dependencies": null,
+      "required_permissions": null,
+      "host_compatibility": "REFERENCE_ONLY",
+      "parity_loss_and_fallback": "paraphrased method; interactive entry points not adopted; fallback = native PI checklist",
+      "qualification": "NOT_EXECUTED",
+      "adoption_state": "CANDIDATE_UNPINNED"
+    },
+    {
+      "capability": "engineering-review-criteria",
+      "upstream": "https://github.com/garrytan/gstack",
+      "source_path": "plan-eng-review",
+      "integration": "ADAPTED_REFERENCE",
+      "commit": null,
+      "content_sha256": null,
+      "license": "UNVERIFIED",
+      "dependencies": null,
+      "required_permissions": null,
+      "host_compatibility": "REFERENCE_ONLY",
+      "parity_loss_and_fallback": "criteria only; no gate ledger, ship step or hooks; fallback = native review checklist",
+      "qualification": "NOT_EXECUTED",
+      "adoption_state": "CANDIDATE_UNPINNED"
+    },
+    {
+      "capability": "systematic-debugging-and-verification",
+      "upstream": "https://github.com/obra/superpowers",
+      "source_path": "skills/systematic-debugging, skills/verification-before-completion",
+      "integration": "ADAPTED_REFERENCE",
+      "commit": null,
+      "content_sha256": null,
+      "license": "UNVERIFIED",
+      "dependencies": null,
+      "required_permissions": null,
+      "host_compatibility": "REFERENCE_ONLY",
+      "parity_loss_and_fallback": "loop and checklist paraphrased; no global bootstrap or forced TDD; fallback = RED/repair loop in engineering-contract",
+      "qualification": "NOT_EXECUTED",
+      "adoption_state": "CANDIDATE_UNPINNED"
+    },
+    {
+      "capability": "openspec-cli",
+      "upstream": "https://github.com/Fission-AI/OpenSpec",
+      "source_path": "npm package @fission-ai/openspec",
+      "integration": "CONDITIONAL_TOOL",
+      "commit": null,
+      "version": "2.0.0",
+      "content_sha256": null,
+      "license": "UNVERIFIED",
+      "dependencies": "node >= 18 (host: v24.19.0)",
+      "required_permissions": null,
+      "host_compatibility": "OBSERVED_WORKING",
+      "parity_loss_and_fallback": "used for construction projection only; PI baseline remains the semantic writer",
+      "qualification": "TOOL_OBSERVED",
+      "adoption_state": "ACTIVE_TOOL_CONDITIONAL"
+    }
+  ]
+}

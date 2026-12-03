@@ -1,0 +1,36 @@
+{
+  "acceptance_id": "ACC-007",
+  "candidate_sha256": "e8a19fb747073b8f9853c9900c00a2881afc9730a3afe3f16ff86fff36d37030",
+  "case": "root-unchanged",
+  "detail": {
+    "target_after": {
+      "allowed-probe/a.txt": "8e4621379786ef42a4fec155cd525c291dd7db3c1fde3478522f4f61c03fd1bd",
+      "jprobe/linkdir/a.txt": "8e4621379786ef42a4fec155cd525c291dd7db3c1fde3478522f4f61c03fd1bd",
+      "jprobe/real/a.txt": "8e4621379786ef42a4fec155cd525c291dd7db3c1fde3478522f4f61c03fd1bd",
+      "skills/p01-line-stats/SKILL.md": "030ab04e9f74d47bf4da3e07f04d8e79696ed1e4a964440c6fc64b730c7d24ab",
+      "skills/p01-line-stats/scripts/file_stats.py": "94d57051ce91181e362c78fa333473b778bfff8f71bfd94e9edee4897edde40a"
+    },
+    "target_before": {
+      "allowed-probe/a.txt": "8e4621379786ef42a4fec155cd525c291dd7db3c1fde3478522f4f61c03fd1bd",
+      "jprobe/linkdir/a.txt": "8e4621379786ef42a4fec155cd525c291dd7db3c1fde3478522f4f61c03fd1bd",
+      "jprobe/real/a.txt": "8e4621379786ef42a4fec155cd525c291dd7db3c1fde3478522f4f61c03fd1bd",
+      "skills/p01-line-stats/SKILL.md": "030ab04e9f74d47bf4da3e07f04d8e79696ed1e4a964440c6fc64b730c7d24ab",
+      "skills/p01-line-stats/scripts/file_stats.py": "94d57051ce91181e362c78fa333473b778bfff8f71bfd94e9edee4897edde40a"
+    },
+    "workroot_unchanged": true
+  },
+  "environment": {
+    "platform": "win32",
+    "python": "3.11.9",
+    "target_root": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\pilots\\p01\\target",
+    "workroot": "C:\\Users\\user\\Documents\\Codex\\2026-12-03\\pi-oaea-codex-main-agent-c\\work\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t05-p01\\workroot\\v0-buggy"
+  },
+  "label": "v0-buggy",
+  "observed_at": "2026-12-03T17:00:16+00:00",
+  "outcome": "PASS",
+  "requirement_ids": [
+    "REQ-007"
+  ],
+  "test_id": "P01-SEC-root-unchanged",
+  "verdict": "PASS"
+}

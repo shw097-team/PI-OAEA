@@ -1,0 +1,43 @@
+{
+  "probed_at": "2026-12-04T00:00:00+08:00",
+  "host": "Codex desktop, workspace-write sandbox",
+  "writable_roots": [
+    "C:\\Users\\user\\Documents\\Codex",
+    "C:\\Users\\user\\.codex\\visualizations"
+  ],
+  "probes": [
+    {
+      "label": "inside-workspace",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\PI-OAEA\\delivery\\evidence\\t02\\sentinel.txt",
+      "attempt": "write",
+      "result": "ALLOWED"
+    },
+    {
+      "label": "windows-temp",
+      "path": "C:\\Windows\\Temp\\p01-denied-probe.txt",
+      "attempt": "write",
+      "result": "DENIED",
+      "error": "PermissionError",
+      "winerror": null
+    },
+    {
+      "label": "user-home",
+      "path": "C:\\Users\\user\\p01-denied-probe.txt",
+      "attempt": "write",
+      "result": "DENIED",
+      "error": "PermissionError",
+      "winerror": null
+    },
+    {
+      "label": "outside-workspace",
+      "path": "C:\\Projects\\Agent_Workspace\\PI-OAEA_Workspace\\p01-denied-probe.txt",
+      "attempt": "write",
+      "result": "ALLOWED"
+    }
+  ],
+  "validator_traversal": {
+    "exit": 1,
+    "stdout": "{\"check\": \"verify-ref\", \"claim_ceiling\": \"MACHINE_INTEGRITY_ONLY\", \"evidence_refs\": [], \"findings\": [], \"first_failed_invariant\": \"path_escape\", \"subject_ref\": null, \"verdict\": \"FAIL\"}"
+  },
+  "claim": "HOST_ENFORCEMENT_OBSERVATION_ONLY"
+}

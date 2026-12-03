@@ -1,0 +1,11 @@
+{
+  "drill": "remove-then-reinstall",
+  "plugin": "implementation-readiness-review@pi-oaea-local",
+  "steps": [
+    {"action": "remove", "exit": 0, "cache_present_after": false},
+    {"action": "add", "exit": 0, "skill_present_after": true},
+    {"action": "hash-compare", "installed_sha256": "104608f39d1648be36732d914df63bf3dfce6cfec2a46f5e39c0f7f8379426ac", "match_source": true}
+  ],
+  "residue": "cache directory recreated by install; no other plugin touched",
+  "claim": "LOCAL_ROLLBACK_OBSERVED"
+}
