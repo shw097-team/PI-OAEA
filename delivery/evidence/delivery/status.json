@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-03T13:11:49.086962+00:00",
+  "recorded_at": "2026-12-03T13:18:02.359379+00:00",
   "status": "HOLD_GITHUB_CREATE_HTTP_403",
   "direct_human_authorization": "RECEIVED_AND_USED_WITH_EXECUTION_APPROVAL",
   "token_read": true,
@@ -22,9 +22,15 @@
       "interface": "POST user/repos; private true",
       "result": "HTTP_403",
       "reconciliation": "authenticated lookup HTTP 404 at 2026-12-03T13:09:30.3192645Z"
+    },
+    {
+      "timestamp": "2026-12-03T13:16:43.4044930Z",
+      "interface": "POST user/repos; private true",
+      "result": "HTTP_403; TOKEN_PERMISSION_DENIED",
+      "reconciliation": "authenticated lookup HTTP 404 at 2026-12-03T13:16:43.9908877Z"
     }
   ],
-  "specific_403_cause": "NOT_DETERMINED; do not infer token expiry, scope, policy or account restriction",
+  "specific_403_cause": "GitHub response matched Resource not accessible by personal access token; fixed classification TOKEN_PERMISSION_DENIED. Exact missing permission/account policy not determined.",
   "repository_created": "NOT_CONFIRMED; authenticated lookup returned HTTP 404",
   "push_attempted": false,
   "remote_commit": null,
@@ -32,5 +38,6 @@
   "remote_markdown_blobs_verified": false,
   "git_remote_configured": false,
   "engineering_status": "FAIL_CLOSED / HOLD; unchanged",
-  "next_action": "Account Owner must resolve GitHub creation denial; no alternate credentials, account or public repository"
+  "next_action": "Account Owner resolves the designated token's GitHub authorization to create the target private repository; do not paste token. Repeated human authorization does not change remote token permissions.",
+  "renewed_direct_authorization": "RECEIVED; actual retry executed"
 }

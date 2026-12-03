@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-03T13:13:04.740615+00:00",
+  "recorded_at": "2026-12-03T13:18:02.359379+00:00",
   "items": [
     {
       "locator": "evidence/claim-repair.json",
@@ -27,6 +27,13 @@
       "sha256": "ac94a1f2c7d03c00a39972d6c050445c8724267e47449086f0e15d941af74ea2",
       "bytes": 339,
       "mtime_utc_observed": "2026-12-03T13:08:35.853871+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/create-intent-437ce557-8d58-43ab-825f-2dec06602d3e.json",
+      "sha256": "f6aa587635eb7da406750c518401bca5806f4be2e4de546696e87e97d14583e2",
+      "bytes": 272,
+      "mtime_utc_observed": "2026-12-03T13:16:42.791044+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -65,6 +72,13 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
+      "locator": "evidence/delivery/failure-d5fd99cb-6142-4ad8-8452-b0ed8856357f.json",
+      "sha256": "a86af64678d1be27c56ae2d00c54e9abb2fe1f79b4e6ae21d48b2962b96d9294",
+      "bytes": 204,
+      "mtime_utc_observed": "2026-12-03T13:16:43.407105+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
       "locator": "evidence/delivery/local-receipt-before-direct-authorization.json",
       "sha256": "5b98523d8e94ef9ec5ac3e039be4fd8b05e7f59317b160a87c8046686a53c66d",
       "bytes": 1230,
@@ -79,6 +93,13 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
+      "locator": "evidence/delivery/precommit-final-report-export-review.json",
+      "sha256": "b178afdc6ee65042d61de750cf18c3406ae98f22e2332a3ae87188f92b686466",
+      "bytes": 28837,
+      "mtime_utc_observed": "2026-12-03T13:13:35.176843+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
       "locator": "evidence/delivery/preflight-76ca8072-74bd-4f71-90c4-622b100350ff.json",
       "sha256": "08fffd8c13dad0087529b0fd8aa56f674ba0b98fef5a91d17117d43ac79deb9f",
       "bytes": 212,
@@ -86,10 +107,31 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
-      "locator": "evidence/delivery/preflight.json",
-      "sha256": "08fffd8c13dad0087529b0fd8aa56f674ba0b98fef5a91d17117d43ac79deb9f",
+      "locator": "evidence/delivery/preflight-a525cf78-7191-4083-a6e7-da0ac330e492.json",
+      "sha256": "f122061facde61e01d9c0a8a0b6042d998a394401ac98879e9485cc220f098c8",
       "bytes": 212,
-      "mtime_utc_observed": "2026-12-03T13:09:30.825857+00:00",
+      "mtime_utc_observed": "2026-12-03T13:16:08.407848+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/preflight-fdaffa6f-c155-408d-9503-ce4e32bcc187.json",
+      "sha256": "84434c251c800cb48a8cf98eb03903913af9b61af8af2061606e2e05d018c0aa",
+      "bytes": 212,
+      "mtime_utc_observed": "2026-12-03T13:16:44.552379+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/preflight.json",
+      "sha256": "84434c251c800cb48a8cf98eb03903913af9b61af8af2061606e2e05d018c0aa",
+      "bytes": 212,
+      "mtime_utc_observed": "2026-12-03T13:16:44.550379+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/renewed-authorization.json",
+      "sha256": "09751fab3950b422c49a952ce451b03e476481df3cc09b947f18a738be7046db",
+      "bytes": 349,
+      "mtime_utc_observed": "2026-12-03T13:16:07.108556+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -100,10 +142,17 @@
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
-      "locator": "evidence/delivery/status.json",
+      "locator": "evidence/delivery/status-before-renewed-attempt.json",
       "sha256": "80e6bc9911b85a786b51a6460b304a07cce61bde8b656bb239ffe931a4d86379",
       "bytes": 1355,
       "mtime_utc_observed": "2026-12-03T13:11:49.093485+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery/status.json",
+      "sha256": "7cee76a96a25073b16643c298d8d10594a62807ae657058241acc2ca7b495983",
+      "bytes": 1834,
+      "mtime_utc_observed": "2026-12-03T13:18:02.374381+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -717,9 +766,9 @@
     },
     {
       "locator": "evidence/run.json",
-      "sha256": "69abd8f9105f2884fca4851d9acc484d0fe67967bf07560bcbca38996e8f9a38",
-      "bytes": 4912,
-      "mtime_utc_observed": "2026-12-03T13:11:49.095482+00:00",
+      "sha256": "ad9ab10be6bf5d2723cc82f3467308fc230cab9f399650048da0845f8fd0779e",
+      "bytes": 5335,
+      "mtime_utc_observed": "2026-12-03T13:18:02.374381+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -754,5 +803,5 @@
   "mutable_external_views_excluded": [
     "evidence/export-review.json"
   ],
-  "exclusion_reason": "Post-commit audit is an external view; immutable pre-update snapshot is indexed"
+  "exclusion_reason": "Post-commit audit is external; immutable earlier snapshots indexed"
 }

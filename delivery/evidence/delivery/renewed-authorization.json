@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-12-03T13:16:07.0781646Z",
+  "source": "Direct human renewal in current chat",
+  "instruction": "Use designated credential, create a new private PI-OAEA repo and push reviewed checkpoint",
+  "token_disclosure": false,
+  "token_persistence": false,
+  "token_commit": false,
+  "engineering_status": "HOLD unchanged"
+}

@@ -70,7 +70,7 @@ Markdown checkpoint、普通 resume 或本次多 agent 都不自動滿足。
 標準 REST `POST user/repos` 的私人 Repo 建立嘗試回傳 **HTTP 403**；
 最後 authenticated lookup（`2026-12-03T13:09:30.3192645Z`）仍 HTTP 404。
 未確認 Repo 建立、未 push、沒有 remote commit/ref 或文件讀回。
-403 的具體 scope/policy/帳號原因未查明，不可宣稱 token invalid 或已過期。
+後續重試已確認 TOKEN_PERMISSION_DENIED，見文末；具體缺少的 scope/policy 仍未查明，不能宣稱 token invalid 或已過期。
 
 由帳號 Owner 檢查並解決此 credential 的 GitHub 建立操作拒絕。
 **不要把 token 值貼入聊天。** 不需要重複已給的同一句直接授權；
@@ -160,3 +160,10 @@ W-local profile、portable工具及 marker 候選原位保留供證據，不自�
 Reopen 條件：Host provisioning/PEP 有真實證據、必要 approval/currentness 有效，
 再重讀 checkpoint 與 actual effects、remaining budget，進行 affected-only
 re-admission/requalification。GitHub 直接明示授權已收到，但 create HTTP 403 仍阻擋交付；即使交付成功，也不能代替工程准入。
+
+## 補記：使用者再次授權後的實際重試
+
+- `2026-12-03T13:16:43.4044930Z`：直接使用同一指定憑證再次呼叫私人建立 API；回傳 **HTTP 403 / TOKEN_PERMISSION_DENIED**。
+- 此固定分類只在回應符合 `Resource not accessible by personal access token` 時產生；沒有輸出或保存任意外部錯誤正文或 token。確切缺少的 permission／帳號政策仍未判定。
+- `2026-12-03T13:16:43.9908877Z`：authenticated lookup 再次 HTTP 404；未確認建立、未 push。
+- 當前所需是帳號 Owner 解決指定 token 的 GitHub 操作權限，不是重複使用者授權。不換帳號、不用 public、不改其他 Repo；工程與交付仍為 HOLD。

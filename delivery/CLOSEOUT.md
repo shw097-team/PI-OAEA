@@ -132,7 +132,7 @@ finally 清除。** 沒有登入持久化、全域 helper 修改或替代帳號�
 - 第一次 `gh repo create --private` 非零；外部 diagnostics 未輸出或保存。
   先重新查詢得到 HTTP 404，才切換標準 REST 建立介面，未盲目重試未知效果。
 - `POST user/repos`（`name=PI-OAEA`、`private=true`）實際回傳 **HTTP 403**。
-  未確定具體 scope、policy、expiry 或帳號限制原因，不猜測。
+  當時未確定具體原因；後續授權重試確認 TOKEN_PERMISSION_DENIED，見文末補記。
 - 最後 authenticated lookup（`2026-12-03T13:09:30.3192645Z`）仍為 HTTP 404；
   **沒有確認建立 Repo，沒有 push 嘗試、remote commit/ref 或文件 blob 讀回。**
   不提供猜測 Repo/permalink；403 後停止建立，不改用 public/其他帳號。
@@ -177,3 +177,10 @@ export audit。非秘密 receipts：`evidence/delivery/status.json` 與同目錄
 
 **最終：工程 HOLD；原生 PEP HOLD；OpenSpec 工具子集已實證；
 GitHub delivery HOLD。不能接受結案。**
+
+## 補記：使用者再次授權後的實際重試
+
+- `2026-12-03T13:16:43.4044930Z`：直接使用同一指定憑證再次呼叫私人建立 API；回傳 **HTTP 403 / TOKEN_PERMISSION_DENIED**。
+- 此固定分類只在回應符合 `Resource not accessible by personal access token` 時產生；沒有輸出或保存任意外部錯誤正文或 token。確切缺少的 permission／帳號政策仍未判定。
+- `2026-12-03T13:16:43.9908877Z`：authenticated lookup 再次 HTTP 404；未確認建立、未 push。
+- 當前所需是帳號 Owner 解決指定 token 的 GitHub 操作權限，不是重複使用者授權。不換帳號、不用 public、不改其他 Repo；工程與交付仍為 HOLD。
