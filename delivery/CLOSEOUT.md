@@ -6,6 +6,21 @@
 沒有宣稱 `CLOSED_ACCEPTED`、完整 MVP、三端私人部署、IV&V、正式 release
 或 production。尚無可用的四實體產品包或 P01/P02 成果。
 
+## 當前交付狀態（取代下方較早目標的交付裁決）
+
+使用者已指定 **`shw097-team/PI-OAEA`**，並在確認其為 Public 後
+直接授權向該公開 Repo 交付。這只改變本次交付位置／可見性，
+不變更工程准入、原驗收、第三方權利或正式 release 裁決。
+
+- Repo ID `1482169343`；organization ID `261346351`；default branch `main`。
+- 已實讀 Public、可 push/admin、未 archived/disabled；乾淨 preflight 未見任何 heads。
+- 不再嘗試個人 `shw097/PI-OAEA`，不建立新 Repo、不改可見性、不強制覆寫。
+- **目前：公開交付已核定，等待 reviewed checkpoint push／exact ref 與兩份文件 blob 讀回。**
+- 工程仍 **FAIL_CLOSED / HOLD**；四功能包及 P01/P02 尚未合格。
+
+下方個人 Repo 的 403、較早「僅私人／未 push」記錄是歷史，不能當目前目標的
+permission 結論。當前機器可讀交付 view：`evidence/delivery-target/status.json`。
+
 ## 1. 任務、來源與實際範圍
 
 - 執行使用者指定的啟動 PROMPT，讀取完整 MP，採其限定 W 的工作及 fail-closed 邊界。
@@ -43,7 +58,7 @@
 | G2 Native capability/policy | HOLD | `preflight/pep-attempt-1.txt` 至 `pep-attempt-4.txt`、`host-review.md` |
 | G3 Machine regression | NOT_EXECUTED | 沒有產品 validator/schema/test suite，零產品 PASS |
 | G4 Four skills + actual slice | NOT_EXECUTED | 沒有 qualified route 或實際 target outcome |
-| G5 Tool/delivery | PARTIAL/HOLD | 原生 delegation、實際 OpenSpec 成立；直接授權後身分確認成功，但 GitHub create HTTP 403，未上推 |
+| G5 Tool/delivery | PARTIAL/HOLD | 原生 delegation、實際 OpenSpec 成立；指定組織 Public 目標已核定並實讀，pending push/readback |
 
 Skeleton、T03-full、MVP、external release **分別全部未合格**。
 GitHub CI 未配置、未啟用、未驗證 protection；沒有把 local tooling PASS 代替 required CI。
@@ -114,7 +129,7 @@ service error 是兩條不同失敗，不能混用根因。
 - `openspec status` 的 planning `isComplete=true` 不代表施工 tasks 完成；
   原 tasks 仍保留未勾項。未 archive，避免把未完成施工包裝成完成。
 
-### GitHub 交付：直接授權後實跑，遠端 create HTTP 403
+### GitHub 歷史：先前個人目標 create HTTP 403（非當前目標）
 
 GH CLI `2.106.0` 由官方固定版本 ZIP 下載到 W，checksum 與官方 metadata/清冊一致；
 archive SHA-256 `d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844`。
@@ -158,7 +173,7 @@ export audit。非秘密 receipts：`evidence/delivery/status.json` 與同目錄
 
 ## 6. 交付、候選身份與恢復
 
-- 這個 repo 仍僅為本地 checkpoint；GitHub 未確認建立、未 push。local commit 由 Git 實際 `rev-parse HEAD` 讀回，
+- 這個 repo 是工程 HOLD checkpoint，當前將交付到已核定 Public 組織 Repo。local commit 由 Git 實際 `rev-parse HEAD` 讀回，
   不在同一被提交文件內寫自己的 SHA。
 - `evidence/evidence-index.json` 保留 raw file identities；
   W 下原始證據原位保存，repo `delivery/evidence/` 是 allowlisted 副本。
@@ -172,15 +187,15 @@ export audit。非秘密 receipts：`evidence/delivery/status.json` 與同目錄
 - 最後 bounded logical review 的 FR-01 已由Main修正交接措辭：
   hash還原紀錄不含exit；exit 0屬還原後validate。
   原審查snapshot及finding保留，後續文字修改不冒稱已取得新的獨立背書。
-- 需要的 Host 恢復、GitHub create 403 處理、後續 T06–T09 與精確 MVP r2
+- 需要的 Host 恢復、當前公開交付讀回、後續 T06–T09 與精確 MVP r2
   回寫矩陣見 `HANDOFF.md`。
 
 **最終：工程 HOLD；原生 PEP HOLD；OpenSpec 工具子集已實證；
-GitHub delivery HOLD。不能接受結案。**
+GitHub 公開交付 pending readback。不能宣稱產品接受結案。**
 
 ## 補記：使用者再次授權後的實際重試
 
 - `2026-12-03T13:16:43.4044930Z`：直接使用同一指定憑證再次呼叫私人建立 API；回傳 **HTTP 403 / TOKEN_PERMISSION_DENIED**。
 - 此固定分類只在回應符合 `Resource not accessible by personal access token` 時產生；沒有輸出或保存任意外部錯誤正文或 token。確切缺少的 permission／帳號政策仍未判定。
 - `2026-12-03T13:16:43.9908877Z`：authenticated lookup 再次 HTTP 404；未確認建立、未 push。
-- 當前所需是帳號 Owner 解決指定 token 的 GitHub 操作權限，不是重複使用者授權。不換帳號、不用 public、不改其他 Repo；工程與交付仍為 HOLD。
+- 該次舊個人目標需解決的 token 建立權限，不等於目前指定組織 Repo 的 push 權限。該次未換帳號或擅自改用 public；之後使用者另行明示核定本文頂端的公開目標。工程仍 HOLD。

@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-12-03T13:27:58.6705472Z",
+  "source": "Direct human instruction in current chat",
+  "target": "shw097-team/PI-OAEA",
+  "repository_id": 1482169343,
+  "organization_id": 261346351,
+  "allow_public_delivery": true,
+  "change_visibility": false,
+  "scope": "Publish reviewed construction checkpoint, reports and nonsecret evidence to this existing public repository",
+  "supersedes": "Prior private-only delivery restriction for this exact target only",
+  "credential": "Same designated credential, restricted process only",
+  "forbidden": "Token disclosure/persistence/commit; source corpus or donor raw redistribution; force overwrite; other repositories",
+  "engineering_claim": "HOLD unchanged"
+}

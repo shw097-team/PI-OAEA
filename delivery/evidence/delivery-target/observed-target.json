@@ -1,0 +1,21 @@
+{
+  "archived": false,
+  "default_branch": "main",
+  "disabled": false,
+  "full_name": "shw097-team/PI-OAEA",
+  "html_url": "https://github.com/shw097-team/PI-OAEA",
+  "id": 1482169343,
+  "owner": {
+    "id": 261346351,
+    "login": "shw097-team",
+    "type": "Organization"
+  },
+  "permissions": {
+    "admin": true,
+    "maintain": true,
+    "pull": true,
+    "push": true,
+    "triage": true
+  },
+  "private": false
+}

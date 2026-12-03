@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-03T13:18:02.359379+00:00",
+  "recorded_at": "2026-12-03T13:32:21.090174+00:00",
   "items": [
     {
       "locator": "evidence/claim-repair.json",
@@ -153,6 +153,69 @@
       "sha256": "7cee76a96a25073b16643c298d8d10594a62807ae657058241acc2ca7b495983",
       "bytes": 1834,
       "mtime_utc_observed": "2026-12-03T13:18:02.374381+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/authorized-target.json",
+      "sha256": "4f349bba44294e9365e9884734613f071c9ae812788c42adaf0352d4c02eaa47",
+      "bytes": 980,
+      "mtime_utc_observed": "2026-12-03T13:29:19.957007+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/failure-91595146-aa4c-4045-b326-2dbf9d2f8895.json",
+      "sha256": "c05a3a6e13c975cf5aa917a76bea78ee3f84c2ee6d6084767679971146a4153d",
+      "bytes": 714,
+      "mtime_utc_observed": "2026-12-03T13:25:48.313988+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/failure-9d1399aa-a3fd-41fd-af76-9ebc05a29be7.json",
+      "sha256": "464077eaa0f31c739c679cac0385da0b10777bf435646bea42de750499baa395",
+      "bytes": 217,
+      "mtime_utc_observed": "2026-12-03T13:25:15.761770+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/observed-target.json",
+      "sha256": "f2043ad39c4fda1c19273d3b0a360df206c4b8c4b8d50499479b8c54eaf2f15f",
+      "bytes": 442,
+      "mtime_utc_observed": "2026-12-03T13:29:19.312168+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/preflight-968862cf-6939-4b2b-aa76-1d56b705dde5.json",
+      "sha256": "38eb0ef193b4d9d72f5d156511d5fb94fdb2c11147a4381fafea16802486faae",
+      "bytes": 10166,
+      "mtime_utc_observed": "2026-12-03T13:28:31.756327+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/preflight-9d338e80-6c55-4922-aaee-a362408e5a30.json",
+      "sha256": "4f349bba44294e9365e9884734613f071c9ae812788c42adaf0352d4c02eaa47",
+      "bytes": 980,
+      "mtime_utc_observed": "2026-12-03T13:29:19.971676+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/preflight.json",
+      "sha256": "4f349bba44294e9365e9884734613f071c9ae812788c42adaf0352d4c02eaa47",
+      "bytes": 980,
+      "mtime_utc_observed": "2026-12-03T13:29:19.967637+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/public-delivery-authorization.json",
+      "sha256": "5753a543e3e56caa85b87edc0ce897296393f4b26206d1c9654e5c25a05a2402",
+      "bytes": 737,
+      "mtime_utc_observed": "2026-12-03T13:27:58.693972+00:00",
+      "time_interpretation": "file metadata, not an invented command start time"
+    },
+    {
+      "locator": "evidence/delivery-target/status.json",
+      "sha256": "c00daa0d14b9bf761220abfc31aaa296736635c3b14915b92d5932a08c6da582",
+      "bytes": 817,
+      "mtime_utc_observed": "2026-12-03T13:32:21.100823+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -766,9 +829,9 @@
     },
     {
       "locator": "evidence/run.json",
-      "sha256": "ad9ab10be6bf5d2723cc82f3467308fc230cab9f399650048da0845f8fd0779e",
-      "bytes": 5335,
-      "mtime_utc_observed": "2026-12-03T13:18:02.374381+00:00",
+      "sha256": "7213660267bdbbc719c0c86c256834f5c9922ffcee4f0c2a8fed116c8e4d2a7c",
+      "bytes": 4280,
+      "mtime_utc_observed": "2026-12-03T13:32:21.101823+00:00",
       "time_interpretation": "file metadata, not an invented command start time"
     },
     {
@@ -801,7 +864,8 @@
     }
   ],
   "mutable_external_views_excluded": [
-    "evidence/export-review.json"
+    "evidence/export-review.json",
+    "evidence/public-export-review.json"
   ],
-  "exclusion_reason": "Post-commit audit is external; immutable earlier snapshots indexed"
+  "trace_export_policy": "Local network traces indexed by digest only; not copied to public candidate"
 }

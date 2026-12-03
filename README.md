@@ -18,3 +18,14 @@ from export. `docs/source-index.json` records their exact hashes and original
 locators. No legacy plugin was modified or disabled.
 
 Do not run the Pilot or claim admission based on these files.
+
+## Authorized public checkpoint delivery
+
+The human explicitly authorized delivery to the existing PUBLIC repository
+`shw097-team/PI-OAEA` after its visibility was read back. This authorization
+supersedes only the earlier private-target delivery restriction. No repository
+settings are changed. Engineering remains HOLD, not MVP/release acceptance.
+See `delivery/PUBLIC_DELIVERY.md` and the current
+`delivery/evidence/delivery-target/status.json`.
+Earlier personal-repository creation failures are preserved historical evidence,
+not a current claim that this organization repository lacks push access.

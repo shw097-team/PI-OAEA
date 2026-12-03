@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-03T13:29:19.9525506Z",
+  "mode": "preflight",
+  "authorization": "Human explicitly authorized public delivery to this existing organization repository",
+  "visibility": "PUBLIC",
+  "authenticated_identity": {
+    "id": 219498218,
+    "login": "shw097"
+  },
+  "repository": {
+    "archived": false,
+    "default_branch": "main",
+    "disabled": false,
+    "full_name": "shw097-team/PI-OAEA",
+    "html_url": "https://github.com/shw097-team/PI-OAEA",
+    "id": 1482169343,
+    "owner": {
+      "id": 261346351,
+      "login": "shw097-team",
+      "type": "Organization"
+    },
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "private": false
+  },
+  "local_commit": "893f22db1378aa1cdb5698da017c5f6bd04e52a3",
+  "remote_heads_before": "",
+  "token_persisted": false,
+  "engineering_status": "HOLD unchanged; delivery is separate"
+}

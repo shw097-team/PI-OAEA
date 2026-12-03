@@ -1,0 +1,24 @@
+{
+  "recorded_at": "2026-12-03T13:32:21.090174+00:00",
+  "status": "PUBLIC_DELIVERY_AUTHORIZED_PENDING_PUSH_READBACK",
+  "target": "shw097-team/PI-OAEA",
+  "repository_id": 1482169343,
+  "organization_id": 261346351,
+  "visibility": "PUBLIC",
+  "branch": "main",
+  "authenticated_identity": {
+    "login": "shw097",
+    "id": 219498218
+  },
+  "explicit_public_authorization": true,
+  "visibility_changed": false,
+  "preflight": "Clean Git refs empty; metadata identity/privacy/push/default branch read back",
+  "push_attempted": false,
+  "remote_commit": null,
+  "remote_report_blobs_verified": false,
+  "historical_personal_target_status": "../delivery/status.json",
+  "token_disclosed": false,
+  "token_persisted": false,
+  "token_committed": false,
+  "engineering": "HOLD; T01/T02 partial; T03-T05 NOT_EXECUTED"
+}
