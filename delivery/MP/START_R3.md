@@ -5,10 +5,10 @@
 | Item | Value |
 |---|---|
 | MP | `delivery/MP/PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md` |
-| MP SHA-256 | `49dd9be5e0eb8b0cdf5f697ae421a96aa746bef27f3bdc14eaa2dfc46e3bfdc3` |
-| MP bytes | 94,505 |
+| MP SHA-256 | `05cf62f75ed6dde828238716e622124857007fa7d5178221715ca097b0cc9312` |
+| MP bytes | 94,588 |
 | Audit | `delivery/MP/MP_AUDIT_EVIDENCE_v2026.12.03-r3.md` |
-| Audit SHA-256 | `3f33511f8475e90b2a72a200d79d0685d441a3acf363bf12ab53c7d0fa64cb94` |
+| Audit SHA-256 | `59ba6d2e3c7d22e543e64a7fc41bec2eadc1c73ec9a2cb3e5b741da245e79a80` |
 | Owner authorization | `PI-OAEA_MVP_OAEA-MP_FINALIZATION_THIN_PROMPT.md` |
 | Authorization SHA-256 | `08b78649a65a7ff1736564cab8fa4ff95b30bf3ee9fb89b3a9cb13755f0eb9d8` |
 | Active scope | T01–T05 (P01 preferred); T06–T09 auto-continue only when §6.5 holds |
@@ -19,7 +19,7 @@
 ```text
 Read and execute:
   C:\Projects\Agent_Workspace\PI-OAEA_Workspace\PI-OAEA\delivery\MP\PI-OAEA_MVP_OAEA-MP_v2026.12.03-r3.md
-Verify SHA-256 = 49dd9be5e0eb8b0cdf5f697ae421a96aa746bef27f3bdc14eaa2dfc46e3bfdc3.
+Verify SHA-256 = 05cf62f75ed6dde828238716e622124857007fa7d5178221715ca097b0cc9312.
 
 Start at MP §5.0 Recovery 0. Then follow §3 lanes and §5/§6.
 Authorization envelope: A READ / B CANDIDATE / C LOCAL_EXEC are executable now.

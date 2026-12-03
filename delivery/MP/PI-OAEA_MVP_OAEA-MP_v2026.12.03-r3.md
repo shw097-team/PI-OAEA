@@ -439,7 +439,7 @@ git remote -v
 
 ### 5.5 T04｜四個實質功能 Plugin
 
-**前提：** T03 scoped 必要 machine gate、actual Creator/package/route 能力、合法隔離/依賴。四個 stable slug 必須保全，實體包與角色不合併。Source shared 一份；`dist/` 只是 projection，不得手改四份。
+**前提：** **T04 candidate 依 §3.1 的 L1 可直接建立**；只有 **T04 EXIT** 才需要 T03 scoped 必要 machine gate、actual Creator/package/route 能力、合法隔離/依賴。四個 stable slug 必須保全，實體包與角色不合併。Source shared 一份；`dist/` 只是 projection，不得手改四份。
 
 | 實體 Plugin 主 Skill slug | 實際 IO／主責任 | 必驗 |
 |---|---|---|

@@ -121,7 +121,7 @@
 | 23 K 情境 disposition | 23/23 |
 | 全部 checks | 28 checks、0 FAIL、14 STATIC_PASS、10 REHEARSAL_PASS、4 HOLD_CAPABILITY |
 
-MP 檔案：944 行、94,505 bytes（此為檢修中版本；最終 hash 由外置 receipt 記）。
+MP 檔案：944 行、94,588 bytes（此為檢修中版本；最終 hash 由外置 receipt 記）。
 
 ---
 
