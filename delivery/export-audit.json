@@ -1,25 +1,16 @@
 {
   "audit": "PUBLIC_EXPORT_PRE_PUSH",
-  "commit": "aaec8f47b32afc5c624a036dd73e9066dc72ff34",
-  "files": 285,
-  "extensions": {
-    ".json": 142,
-    "(none)": 6,
-    ".yml": 1,
-    ".md": 63,
-    ".txt": 55,
-    ".yaml": 3,
-    ".py": 14,
-    ".lock": 1
-  },
+  "commit": "3511a43aef82569daeb53cf5534b624d62acb0c2",
+  "files": 288,
   "blocked_path_hits": [],
   "secret_value_hits": [],
   "binary_or_large": [],
-  "absolute_home_reference_count": 45,
+  "absolute_home_reference_count": 46,
   "notes": [
     "docs/sources is git-ignored and absent from the tree",
-    "absolute paths in evidence are local locators, not secrets; no credential values found",
-    "no binaries or archives >1MB tracked"
+    "absolute paths in evidence are local locators, not secrets",
+    "no binaries or archives >1MB tracked",
+    "disposable workroot and __pycache__ removed before this audit"
   ],
   "verdict": "PASS"
 }
