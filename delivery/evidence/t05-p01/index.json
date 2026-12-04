@@ -13,6 +13,11 @@
       "bytes": 360
     },
     {
+      "path": "delivery/evidence/t05-p01/index.json",
+      "sha256": "c74e58908fc6ff61db6db79ee0d8c13cf8f9306a394c6f6e4ef72c368dd97271",
+      "bytes": 9372
+    },
+    {
       "path": "delivery/evidence/t05-p01/raw/v0-buggy-P01-NEG-bare-cr.json",
       "sha256": "2e05f50371960a5adb232e2e02437a4193bf710c1bffdf13232f7aa1660b3555",
       "bytes": 1353
@@ -213,6 +218,11 @@
       "bytes": 18136
     },
     {
+      "path": "delivery/evidence/t05-p01/reviews/pi-review-0.2.0-full-fail.md",
+      "sha256": "61026643fbb8a823207ec0c047aaa4523d812fa8d679f0fb0b86404e4c2cb59d",
+      "bytes": 20799
+    },
+    {
       "path": "delivery/evidence/t05-p01/reviews/pi-review-0.2.0.md",
       "sha256": "11bd0a553951a0c1378c91954894cf4bda1d1f70d7a70efdcfcac93c9262d277",
       "bytes": 7215
@@ -238,6 +248,6 @@
       "bytes": 612
     }
   ],
-  "count": 47,
+  "count": 49,
   "claim": "EVIDENCE_INDEX"
 }

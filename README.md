@@ -47,6 +47,7 @@ PASS; P01 runner 19/19 PASS; OpenSpec strict valid.
 - Closeout: `delivery/CLOSEOUT.md`; recovery: `delivery/HANDOFF.md`.
 - Freeze: `delivery/T01_FREEZE.json`; policy: `delivery/policy/owner-policy-p01.json`.
 - Run: `delivery/runs/run-2026-12-04-p01/run.json`.
+- Layers/promotion: `delivery/LAYERS.md`.
 
 Original source copies, if present under `docs/sources/`, stay local and are
 git-ignored; they are not part of the public export.

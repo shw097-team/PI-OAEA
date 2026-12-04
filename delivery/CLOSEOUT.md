@@ -86,8 +86,9 @@ The full 36-row matrix with original IDs and evidence columns remains in
   `P01-POS-empty`, `P01-NEG-bare-cr`, `P01-NEG-symlink`.
 - `delivery/evidence/t05-p01/raw/` — one receipt per case with command, exit,
   stdout, input hash and requirement/acceptance mapping.
-- `delivery/evidence/t05-p01/reviews/` — source review, both PI reviews,
-  contract review r1, result qualification r1.
+- `delivery/evidence/t05-p01/reviews/` — source review, PI review 0.1.0 (FAIL),
+  PI review 0.2.0 delta (PASS), PI review 0.2.0 full (FAIL, the basis for HOLD),
+  contract review r1 (FAIL), result qualification r1 (HOLD).
 - `delivery/evidence/t02/host-enforcement.json` — allow/deny probes.
 - `delivery/evidence/t03/regression.json` — validator/package/OpenSpec results.
 - `delivery/evidence/t07/p02-pilot.json` — brownfield pilot.
@@ -117,3 +118,14 @@ remove `pilots/p01/candidates/v0-buggy`, delete
 `delivery/evidence/t05-p01/workroot` and any `__pycache__`, and remove the
 `pi-oaea-local` marketplace only if the owner wants the install undone
 (`codex plugin remove <slug>@pi-oaea-local`, `codex plugin marketplace remove pi-oaea-local`).
+## 10. Layer hygiene (2026-12-04)
+
+- Layer matrix and promotion rules: `delivery/LAYERS.md`.
+- Deleted as disposable: `delivery/evidence/t05-p01/workroot/`, all
+  `__pycache__/`, the throwaway `delivery/evidence/t02/traversal.json` probe
+  input (its observed result stays in `host-enforcement.json`).
+- Kept as CANDIDATE: `pilots/p01/target/` and `pilots/p01/candidates/v0-buggy/`
+  (the latter is known-bad calibration evidence, with a README).
+- Marked read-only at the OS level: `tests/fixtures/p01/acceptance.json`.
+- No PASS item is stranded outside `main`; the installed plugin cache matches
+  the tracked `plugins/` bytes.

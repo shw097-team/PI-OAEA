@@ -52,7 +52,7 @@ Push-Location pilots/p02; openspec validate add-note-updated-at --strict --json 
 
 ## 4. Why the gates stop
 
-1. **PI review contested.** `delivery/evidence/t05-p01/reviews/pi-review-0.2.0.md`
+1. **PI review contested.** `delivery/evidence/t05-p01/reviews/pi-review-0.2.0.md` (delta PASS) and `pi-review-0.2.0-full-fail.md` (full FAIL)
    is a PASS on the eight 0.1.0 findings. `pi-review.md` (Hegel) is a FAIL on
    freeze authority, oracle edits after the freeze, and ACC-007 wording.
    A conflict in the same domain must not be silently resolved by the maker.
@@ -101,3 +101,19 @@ codex plugin marketplace remove pi-oaea-local
 
 Only the local cache and the marketplace entry are affected; the product repo
 and the evidence are untouched.
+## 8. New-session start checklist
+
+1. `cd` to the product repo; run `git status`, `git log -3 --oneline`,
+   `git ls-remote origin refs/heads/main` and confirm `main` is
+   `ba2bd72d5918b532810294d862286c232d4d5a3f` or a later commit.
+2. Read `delivery/LAYERS.md` first: it says which artifact is PRIMARY, FROZEN,
+   CANDIDATE or DISPOSABLE, so nothing gets promoted by accident.
+3. Read `delivery/CLOSEOUT.md` §7 (claim ceiling) and §8 (open blockers).
+4. Re-run the four gate commands in §3 above; all must still be green before
+   touching the baseline.
+5. If you intend to change the oracle, clear the read-only attribute first and
+   create a new freeze record; never edit it in place.
+6. The reparse fixture lives at `W\.local\p01-reparse-fixture`; recreate with
+   `cmd /c mklink /J ...\linkdir ...\real` if missing (needs an unsandboxed
+   shell).
+7. Disposable paths (`workroot`, `__pycache__`) are safe to delete at any time.
